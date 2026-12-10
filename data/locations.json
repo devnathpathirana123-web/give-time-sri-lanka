@@ -1,0 +1,2973 @@
+{
+  "locations": [
+    {
+      "id": "sri-lanka-red-cross-society-ampara-district-branch",
+      "organisation": "sri-lanka-red-cross-society",
+      "organisationName": "Sri Lanka Red Cross Society",
+      "name": "Ampara district branch",
+      "kind": "District branch",
+      "precision": "area",
+      "source": "https://www.redcross.lk/contact-us/",
+      "locality": "Ampara",
+      "address": "Iginiyagala Road, Ampara",
+      "point": [
+        7.29754,
+        81.68202
+      ],
+      "pinSource": "https://www.geonames.org/1251459"
+    },
+    {
+      "id": "sri-lanka-red-cross-society-anuradhapura-district-branch",
+      "organisation": "sri-lanka-red-cross-society",
+      "organisationName": "Sri Lanka Red Cross Society",
+      "name": "Anuradhapura district branch",
+      "kind": "District branch",
+      "precision": "area",
+      "source": "https://www.redcross.lk/contact-us/",
+      "locality": "Talawa",
+      "address": "Moragoda, Thalawa",
+      "point": [
+        8.2364,
+        80.3476
+      ],
+      "pinSource": "https://www.geonames.org/1227303"
+    },
+    {
+      "id": "sri-lanka-red-cross-society-badulla-district-branch",
+      "organisation": "sri-lanka-red-cross-society",
+      "organisationName": "Sri Lanka Red Cross Society",
+      "name": "Badulla district branch",
+      "kind": "District branch",
+      "precision": "area",
+      "source": "https://www.redcross.lk/contact-us/",
+      "locality": "Badulla",
+      "address": "2/43, Kumarasinghe Road, Badulla",
+      "point": [
+        6.9802,
+        81.0577
+      ],
+      "pinSource": "https://www.geonames.org/1250615"
+    },
+    {
+      "id": "sri-lanka-red-cross-society-batticaloa-district-branch",
+      "organisation": "sri-lanka-red-cross-society",
+      "organisationName": "Sri Lanka Red Cross Society",
+      "name": "Batticaloa district branch",
+      "kind": "District branch",
+      "precision": "area",
+      "source": "https://www.redcross.lk/contact-us/",
+      "locality": "Batticaloa",
+      "address": "Manresa Road, Kothukulam, Pillayaredi, Batticaloa",
+      "point": [
+        7.7102,
+        81.6924
+      ],
+      "pinSource": "https://www.geonames.org/1250161"
+    },
+    {
+      "id": "sri-lanka-red-cross-society-colombo-district-branch",
+      "organisation": "sri-lanka-red-cross-society",
+      "organisationName": "Sri Lanka Red Cross Society",
+      "name": "Colombo district branch",
+      "kind": "District branch",
+      "precision": "area",
+      "source": "https://www.redcross.lk/contact-us/",
+      "locality": "Kottawa",
+      "address": "132A, High Level Road, Kottawa, Pannipitiya",
+      "point": [
+        6.8408,
+        79.9664
+      ],
+      "pinSource": "https://www.geonames.org/1238999"
+    },
+    {
+      "id": "sri-lanka-red-cross-society-galle-district-branch",
+      "organisation": "sri-lanka-red-cross-society",
+      "organisationName": "Sri Lanka Red Cross Society",
+      "name": "Galle district branch",
+      "kind": "District branch",
+      "precision": "area",
+      "source": "https://www.redcross.lk/contact-us/",
+      "locality": "Dadalla",
+      "address": "388G, Colombo Road, Dadella, Galle",
+      "point": [
+        6.0466,
+        80.1916
+      ],
+      "pinSource": "https://www.geonames.org/1248931"
+    },
+    {
+      "id": "sri-lanka-red-cross-society-gampaha-district-branch",
+      "organisation": "sri-lanka-red-cross-society",
+      "organisationName": "Sri Lanka Red Cross Society",
+      "name": "Gampaha district branch",
+      "kind": "District branch",
+      "precision": "area",
+      "source": "https://www.redcross.lk/contact-us/",
+      "locality": "Katana",
+      "address": "Red Cross Building, 24, Divulapitiya Road, Demanhandiya, Katana",
+      "point": [
+        7.2503,
+        79.8957
+      ],
+      "pinSource": "https://www.geonames.org/1241080"
+    },
+    {
+      "id": "sri-lanka-red-cross-society-hambantota-district-branch",
+      "organisation": "sri-lanka-red-cross-society",
+      "organisationName": "Sri Lanka Red Cross Society",
+      "name": "Hambantota district branch",
+      "kind": "District branch",
+      "precision": "area",
+      "source": "https://www.redcross.lk/contact-us/",
+      "locality": "Hambantota",
+      "address": "58, Old Tangalle Road, Hambantota",
+      "point": [
+        6.1241,
+        81.1185
+      ],
+      "pinSource": "https://www.geonames.org/1244926"
+    },
+    {
+      "id": "sri-lanka-red-cross-society-jaffna-district-branch",
+      "organisation": "sri-lanka-red-cross-society",
+      "organisationName": "Sri Lanka Red Cross Society",
+      "name": "Jaffna district branch",
+      "kind": "District branch",
+      "precision": "area",
+      "source": "https://www.redcross.lk/contact-us/",
+      "locality": "Jaffna",
+      "address": "468, Navalar Road, Jaffna",
+      "point": [
+        9.66845,
+        80.00742
+      ],
+      "pinSource": "https://www.geonames.org/1242833"
+    },
+    {
+      "id": "sri-lanka-red-cross-society-kalutara-district-branch",
+      "organisation": "sri-lanka-red-cross-society",
+      "organisationName": "Sri Lanka Red Cross Society",
+      "name": "Kalutara district branch",
+      "kind": "District branch",
+      "precision": "area",
+      "source": "https://www.redcross.lk/contact-us/",
+      "locality": "Waskaduwa",
+      "address": "225, Galle Road, Kudawaskaduwa, Waskaduwa",
+      "point": [
+        6.6355,
+        79.9472
+      ],
+      "pinSource": "https://www.geonames.org/1238579"
+    },
+    {
+      "id": "sri-lanka-red-cross-society-kandy-district-branch",
+      "organisation": "sri-lanka-red-cross-society",
+      "organisationName": "Sri Lanka Red Cross Society",
+      "name": "Kandy district branch",
+      "kind": "District branch",
+      "precision": "venue",
+      "source": "https://www.redcross.lk/contact-us/",
+      "locality": "Kandy",
+      "address": "68, Sangaraja Mawatha, Kandy",
+      "point": [
+        7.29187,
+        80.64292
+      ],
+      "pinSource": "https://www.openstreetmap.org/node/6370311705"
+    },
+    {
+      "id": "sri-lanka-red-cross-society-kegalle-district-branch",
+      "organisation": "sri-lanka-red-cross-society",
+      "organisationName": "Sri Lanka Red Cross Society",
+      "name": "Kegalle district branch",
+      "kind": "District branch",
+      "precision": "area",
+      "source": "https://www.redcross.lk/contact-us/",
+      "locality": "Kegalle",
+      "address": "Kalugalla Mawatha, Kegalle",
+      "point": [
+        7.2523,
+        80.3436
+      ],
+      "pinSource": "https://www.geonames.org/1240723"
+    },
+    {
+      "id": "sri-lanka-red-cross-society-kilinochchi-district-branch",
+      "organisation": "sri-lanka-red-cross-society",
+      "organisationName": "Sri Lanka Red Cross Society",
+      "name": "Kilinochchi district branch",
+      "kind": "District branch",
+      "precision": "area",
+      "source": "https://www.redcross.lk/contact-us/",
+      "locality": "Kilinochchi",
+      "address": "155th Milepost, A9 Road, Kilinochchi",
+      "point": [
+        9.3961,
+        80.3982
+      ],
+      "pinSource": "https://www.geonames.org/1240372"
+    },
+    {
+      "id": "sri-lanka-red-cross-society-kurunegala-district-branch",
+      "organisation": "sri-lanka-red-cross-society",
+      "organisationName": "Sri Lanka Red Cross Society",
+      "name": "Kurunegala district branch",
+      "kind": "District branch",
+      "precision": "area",
+      "source": "https://www.redcross.lk/contact-us/",
+      "locality": "Kurunegala",
+      "address": "Kachcheri Road, Kurunegala",
+      "point": [
+        7.4839,
+        80.3683
+      ],
+      "pinSource": "https://www.geonames.org/1237980"
+    },
+    {
+      "id": "sri-lanka-red-cross-society-mannar-district-branch",
+      "organisation": "sri-lanka-red-cross-society",
+      "organisationName": "Sri Lanka Red Cross Society",
+      "name": "Mannar district branch",
+      "kind": "District branch",
+      "precision": "area",
+      "source": "https://www.redcross.lk/contact-us/",
+      "locality": "Mannar",
+      "address": "6, Thalaimannar Road, Chavatkattu, Mannar Island",
+      "point": [
+        8.98945,
+        79.87842
+      ],
+      "pinSource": "https://www.geonames.org/1236150"
+    },
+    {
+      "id": "sri-lanka-red-cross-society-matale-district-branch",
+      "organisation": "sri-lanka-red-cross-society",
+      "organisationName": "Sri Lanka Red Cross Society",
+      "name": "Matale district branch",
+      "kind": "District branch",
+      "precision": "area",
+      "source": "https://www.redcross.lk/contact-us/",
+      "locality": "Aluvihare",
+      "address": "978/1/1, Aluwiharaya, Matale",
+      "point": [
+        7.5001,
+        80.6212
+      ],
+      "pinSource": "https://www.geonames.org/1251713"
+    },
+    {
+      "id": "sri-lanka-red-cross-society-matara-district-branch",
+      "organisation": "sri-lanka-red-cross-society",
+      "organisationName": "Sri Lanka Red Cross Society",
+      "name": "Matara district branch",
+      "kind": "District branch",
+      "precision": "area",
+      "source": "https://www.redcross.lk/contact-us/",
+      "locality": "Polhena",
+      "address": "7, Madiha Road, Polhena, Matara",
+      "point": [
+        5.93333,
+        80.53333
+      ],
+      "pinSource": "https://www.geonames.org/1229926"
+    },
+    {
+      "id": "sri-lanka-red-cross-society-monaragala-district-branch",
+      "organisation": "sri-lanka-red-cross-society",
+      "organisationName": "Sri Lanka Red Cross Society",
+      "name": "Monaragala district branch",
+      "kind": "District branch",
+      "precision": "area",
+      "source": "https://www.redcross.lk/contact-us/",
+      "locality": "Monaragala",
+      "address": "464A, Wellawaya Road, Monaragala",
+      "point": [
+        6.8714,
+        81.3487
+      ],
+      "pinSource": "https://www.geonames.org/1234808"
+    },
+    {
+      "id": "sri-lanka-red-cross-society-mullaitivu-district-branch",
+      "organisation": "sri-lanka-red-cross-society",
+      "organisationName": "Sri Lanka Red Cross Society",
+      "name": "Mullaitivu district branch",
+      "kind": "District branch",
+      "precision": "area",
+      "source": "https://www.redcross.lk/contact-us/",
+      "locality": "Mullaitivu",
+      "address": "Mankulam Road, Mullaitivu Town",
+      "point": [
+        9.268,
+        80.815
+      ],
+      "pinSource": "https://www.geonames.org/1234393"
+    },
+    {
+      "id": "sri-lanka-red-cross-society-nuwara-eliya-district-branch",
+      "organisation": "sri-lanka-red-cross-society",
+      "organisationName": "Sri Lanka Red Cross Society",
+      "name": "Nuwara Eliya district branch",
+      "kind": "District branch",
+      "precision": "area",
+      "source": "https://www.redcross.lk/contact-us/",
+      "locality": "Nuwara Eliya",
+      "address": "37, Glean Fall Road, Nuwara Eliya",
+      "point": [
+        6.97078,
+        80.78286
+      ],
+      "pinSource": "https://www.geonames.org/1232783"
+    },
+    {
+      "id": "sri-lanka-red-cross-society-polonnaruwa-district-branch",
+      "organisation": "sri-lanka-red-cross-society",
+      "organisationName": "Sri Lanka Red Cross Society",
+      "name": "Polonnaruwa district branch",
+      "kind": "District branch",
+      "precision": "area",
+      "source": "https://www.redcross.lk/contact-us/",
+      "locality": "Polonnaruwa",
+      "address": "Dharmapala Mawatha, New Town, Polonnaruwa",
+      "point": [
+        7.93965,
+        81.00274
+      ],
+      "pinSource": "https://www.geonames.org/1229901"
+    },
+    {
+      "id": "sri-lanka-red-cross-society-puttalam-district-branch",
+      "organisation": "sri-lanka-red-cross-society",
+      "organisationName": "Sri Lanka Red Cross Society",
+      "name": "Puttalam district branch",
+      "kind": "District branch",
+      "precision": "area",
+      "source": "https://www.redcross.lk/contact-us/",
+      "locality": "Chilaw",
+      "address": "Colombo Road, Mikkulama, Chilaw",
+      "point": [
+        7.57583,
+        79.79528
+      ],
+      "pinSource": "https://www.geonames.org/1249145"
+    },
+    {
+      "id": "sri-lanka-red-cross-society-ratnapura-district-branch",
+      "organisation": "sri-lanka-red-cross-society",
+      "organisationName": "Sri Lanka Red Cross Society",
+      "name": "Ratnapura district branch",
+      "kind": "District branch",
+      "precision": "area",
+      "source": "https://www.redcross.lk/contact-us/",
+      "locality": "Ratnapura",
+      "address": "2nd Lane, Eksath Mawatha, New Town, Ratnapura",
+      "point": [
+        6.6858,
+        80.4036
+      ],
+      "pinSource": "https://www.geonames.org/1228730"
+    },
+    {
+      "id": "sri-lanka-red-cross-society-trincomalee-district-branch",
+      "organisation": "sri-lanka-red-cross-society",
+      "organisationName": "Sri Lanka Red Cross Society",
+      "name": "Trincomalee district branch",
+      "kind": "District branch",
+      "precision": "area",
+      "source": "https://www.redcross.lk/contact-us/",
+      "locality": "Trincomalee",
+      "address": "250, Inner Harbour Road, Trincomalee",
+      "point": [
+        8.5778,
+        81.2289
+      ],
+      "pinSource": "https://www.geonames.org/1226260"
+    },
+    {
+      "id": "sri-lanka-red-cross-society-vavuniya-district-branch",
+      "organisation": "sri-lanka-red-cross-society",
+      "organisationName": "Sri Lanka Red Cross Society",
+      "name": "Vavuniya district branch",
+      "kind": "District branch",
+      "precision": "area",
+      "source": "https://www.redcross.lk/contact-us/",
+      "locality": "Vavuniya",
+      "address": "Off Park Road, Vavuniya",
+      "point": [
+        8.7514,
+        80.4971
+      ],
+      "pinSource": "https://www.geonames.org/1225018"
+    },
+    {
+      "id": "sarvodaya-shramadana-movement-moratuwa-headquarters",
+      "organisation": "sarvodaya-shramadana-movement",
+      "organisationName": "Sarvodaya Shramadana Movement",
+      "name": "Moratuwa headquarters",
+      "kind": "Centre",
+      "precision": "area",
+      "source": "https://www.sarvodayaleisure.lk/contact/",
+      "locality": "Moratuwa",
+      "address": "98, Rawatawatta Road, Moratuwa",
+      "point": [
+        6.773,
+        79.8816
+      ],
+      "pinSource": "https://www.geonames.org/1234633"
+    },
+    {
+      "id": "sarvodaya-shramadana-movement-kandy-samma-vaasa",
+      "organisation": "sarvodaya-shramadana-movement",
+      "organisationName": "Sarvodaya Shramadana Movement",
+      "name": "Kandy — Samma Vaasa",
+      "kind": "Centre",
+      "precision": "area",
+      "source": "https://www.sarvodayaleisure.lk/contact/",
+      "locality": "Kandy",
+      "address": "12, Anagarika Dharmapala Mawatha, Kandy",
+      "point": [
+        7.2906,
+        80.6336
+      ],
+      "pinSource": "https://www.geonames.org/1241622"
+    },
+    {
+      "id": "sarvodaya-shramadana-movement-batticaloa-neyaham",
+      "organisation": "sarvodaya-shramadana-movement",
+      "organisationName": "Sarvodaya Shramadana Movement",
+      "name": "Batticaloa — Neyaham",
+      "kind": "Centre",
+      "precision": "area",
+      "source": "https://www.sarvodayaleisure.lk/contact/",
+      "locality": "Batticaloa",
+      "address": "Sarvodaya Road, Sathurulondam, Batticaloa",
+      "point": [
+        7.7102,
+        81.6924
+      ],
+      "pinSource": "https://www.geonames.org/1250161"
+    },
+    {
+      "id": "sarvodaya-shramadana-movement-jaffna-neyaham",
+      "organisation": "sarvodaya-shramadana-movement",
+      "organisationName": "Sarvodaya Shramadana Movement",
+      "name": "Jaffna — Neyaham",
+      "kind": "Centre",
+      "precision": "area",
+      "source": "https://www.sarvodayaleisure.lk/contact/",
+      "locality": "Jaffna",
+      "address": "568, Nedunkulam Junction, Kandy Road, Jaffna",
+      "point": [
+        9.66845,
+        80.00742
+      ],
+      "pinSource": "https://www.geonames.org/1242833"
+    },
+    {
+      "id": "sarvodaya-shramadana-movement-matara-district-centre",
+      "organisation": "sarvodaya-shramadana-movement",
+      "organisationName": "Sarvodaya Shramadana Movement",
+      "name": "Matara district centre",
+      "kind": "Centre",
+      "precision": "area",
+      "source": "https://www.sarvodayaleisure.lk/contact/",
+      "locality": "Pallimulla",
+      "address": "229, Pallimulla, Matara",
+      "point": [
+        5.95,
+        80.55
+      ],
+      "pinSource": "https://www.geonames.org/1231644"
+    },
+    {
+      "id": "sarvodaya-shramadana-movement-bandaragama-institute-of-higher-learning",
+      "organisation": "sarvodaya-shramadana-movement",
+      "organisationName": "Sarvodaya Shramadana Movement",
+      "name": "Bandaragama — Institute of Higher Learning",
+      "kind": "Centre",
+      "precision": "area",
+      "source": "https://www.sarvodayaleisure.lk/contact/",
+      "locality": "Bandaragama",
+      "address": "Thothupala Road, Aluthgama, Bandaragama",
+      "point": [
+        6.7144,
+        79.988
+      ],
+      "pinSource": "https://www.geonames.org/1250329"
+    },
+    {
+      "id": "sarvodaya-shramadana-movement-thanamalwila-development-education-centre",
+      "organisation": "sarvodaya-shramadana-movement",
+      "organisationName": "Sarvodaya Shramadana Movement",
+      "name": "Thanamalwila — Development Education Centre",
+      "kind": "Centre",
+      "precision": "area",
+      "source": "https://www.sarvodayaleisure.lk/contact/",
+      "locality": "Tanamalwila",
+      "point": [
+        6.4331,
+        81.1285
+      ],
+      "pinSource": "https://www.geonames.org/1227046",
+      "note": "Request the street address and current meeting point."
+    },
+    {
+      "id": "foundation-of-goodness-seenigama-centre-of-excellence",
+      "organisation": "foundation-of-goodness",
+      "organisationName": "Foundation of Goodness",
+      "name": "Seenigama Centre of Excellence",
+      "kind": "Centre",
+      "precision": "area",
+      "source": "https://www.unconditionalcompassion.org/contact-us/",
+      "locality": "Seenigama",
+      "address": "Temple Road, Seenigama, Hikkaduwa",
+      "point": [
+        6.1574,
+        80.0912
+      ],
+      "pinSource": "https://www.geonames.org/1227990"
+    },
+    {
+      "id": "foundation-of-goodness-colombo-coordination-office",
+      "organisation": "foundation-of-goodness",
+      "organisationName": "Foundation of Goodness",
+      "name": "Colombo coordination office",
+      "kind": "Contact office",
+      "precision": "area",
+      "source": "https://www.unconditionalcompassion.org/contact-us/",
+      "locality": "Colombo 7",
+      "address": "30/32, Longden Place, Colombo 7",
+      "point": [
+        6.9098,
+        79.8691
+      ],
+      "pinSource": "https://www.geonames.org/1249028"
+    },
+    {
+      "id": "foundation-of-goodness-village-heartbeat-udumulla",
+      "organisation": "foundation-of-goodness",
+      "organisationName": "Foundation of Goodness",
+      "name": "Village Heartbeat · Udumulla",
+      "kind": "Education centre",
+      "precision": "area",
+      "source": "https://www.unconditionalcompassion.org/village-heart/",
+      "locality": "Udumulla",
+      "point": [
+        6.1512,
+        80.1032
+      ],
+      "pinSource": "https://www.geonames.org/1225766",
+      "note": "Ask the foundation for the individual centre address."
+    },
+    {
+      "id": "foundation-of-goodness-village-heartbeat-rathgama",
+      "organisation": "foundation-of-goodness",
+      "organisationName": "Foundation of Goodness",
+      "name": "Village Heartbeat · Rathgama",
+      "kind": "Education centre",
+      "precision": "area",
+      "source": "https://www.unconditionalcompassion.org/village-heart/",
+      "locality": "Rathgama",
+      "point": [
+        6.0941,
+        80.1429
+      ],
+      "pinSource": "https://www.geonames.org/8303383",
+      "note": "Ask the foundation for the individual centre address."
+    },
+    {
+      "id": "foundation-of-goodness-village-heartbeat-monaragala",
+      "organisation": "foundation-of-goodness",
+      "organisationName": "Foundation of Goodness",
+      "name": "Village Heartbeat · Monaragala",
+      "kind": "Education centre",
+      "precision": "area",
+      "source": "https://www.unconditionalcompassion.org/village-heart/",
+      "locality": "Monaragala",
+      "point": [
+        6.8714,
+        81.3487
+      ],
+      "pinSource": "https://www.geonames.org/1234808",
+      "note": "Ask the foundation for the individual centre address."
+    },
+    {
+      "id": "foundation-of-goodness-village-heartbeat-sittandy",
+      "organisation": "foundation-of-goodness",
+      "organisationName": "Foundation of Goodness",
+      "name": "Village Heartbeat · Sittandy",
+      "kind": "Education centre",
+      "precision": "area",
+      "source": "https://www.unconditionalcompassion.org/village-heart/",
+      "locality": "Sittandy",
+      "point": [
+        7.8212,
+        81.5481
+      ],
+      "pinSource": "https://www.geonames.org/1227853",
+      "note": "Ask the foundation for the individual centre address."
+    },
+    {
+      "id": "foundation-of-goodness-village-heartbeat-thirukkovil",
+      "organisation": "foundation-of-goodness",
+      "organisationName": "Foundation of Goodness",
+      "name": "Village Heartbeat · Thirukkovil",
+      "kind": "Education centre",
+      "precision": "area",
+      "source": "https://www.unconditionalcompassion.org/village-heart/",
+      "locality": "Thirukkovil",
+      "point": [
+        7.1203,
+        81.849
+      ],
+      "pinSource": "https://www.geonames.org/1226394",
+      "note": "Ask the foundation for the individual centre address."
+    },
+    {
+      "id": "foundation-of-goodness-village-heartbeat-mathagal",
+      "organisation": "foundation-of-goodness",
+      "organisationName": "Foundation of Goodness",
+      "name": "Village Heartbeat · Mathagal",
+      "kind": "Education centre",
+      "precision": "area",
+      "source": "https://www.unconditionalcompassion.org/village-heart/",
+      "locality": "Mathagal",
+      "point": [
+        9.7912,
+        79.9687
+      ],
+      "pinSource": "https://www.geonames.org/1235839",
+      "note": "Ask the foundation for the individual centre address."
+    },
+    {
+      "id": "foundation-of-goodness-village-heartbeat-oddusuddan",
+      "organisation": "foundation-of-goodness",
+      "organisationName": "Foundation of Goodness",
+      "name": "Village Heartbeat · Oddusuddan",
+      "kind": "Education centre",
+      "precision": "area",
+      "source": "https://www.unconditionalcompassion.org/village-heart/",
+      "locality": "Oddusuddan",
+      "point": [
+        9.1513,
+        80.6526
+      ],
+      "pinSource": "https://www.geonames.org/1232725",
+      "note": "Ask the foundation for the individual centre address."
+    },
+    {
+      "id": "foundation-of-goodness-village-heartbeat-pallai",
+      "organisation": "foundation-of-goodness",
+      "organisationName": "Foundation of Goodness",
+      "name": "Village Heartbeat · Pallai",
+      "kind": "Education centre",
+      "precision": "area",
+      "source": "https://www.unconditionalcompassion.org/village-heart/",
+      "locality": "Pallai",
+      "point": [
+        9.6119,
+        80.3258
+      ],
+      "pinSource": "https://www.geonames.org/1231838",
+      "note": "Ask the foundation for the individual centre address."
+    },
+    {
+      "id": "foundation-of-goodness-village-heartbeat-bandarawela",
+      "organisation": "foundation-of-goodness",
+      "organisationName": "Foundation of Goodness",
+      "name": "Village Heartbeat · Bandarawela",
+      "kind": "Education centre",
+      "precision": "area",
+      "source": "https://www.unconditionalcompassion.org/village-heart/",
+      "locality": "Bandarawela",
+      "point": [
+        6.8334,
+        80.9853
+      ],
+      "pinSource": "https://www.geonames.org/1250308",
+      "note": "Ask the foundation for the individual centre address."
+    },
+    {
+      "id": "foundation-of-goodness-village-heartbeat-vavuniya",
+      "organisation": "foundation-of-goodness",
+      "organisationName": "Foundation of Goodness",
+      "name": "Village Heartbeat · Vavuniya",
+      "kind": "Education centre",
+      "precision": "area",
+      "source": "https://www.unconditionalcompassion.org/village-heart/",
+      "locality": "Vavuniya",
+      "point": [
+        8.7514,
+        80.4971
+      ],
+      "pinSource": "https://www.geonames.org/1225018",
+      "note": "Ask the foundation for the individual centre address."
+    },
+    {
+      "id": "foundation-of-goodness-village-heartbeat-dambulla",
+      "organisation": "foundation-of-goodness",
+      "organisationName": "Foundation of Goodness",
+      "name": "Village Heartbeat · Dambulla",
+      "kind": "Education centre",
+      "precision": "area",
+      "source": "https://www.unconditionalcompassion.org/village-heart/",
+      "locality": "Dambulla",
+      "point": [
+        7.86,
+        80.65167
+      ],
+      "pinSource": "https://www.geonames.org/1248749",
+      "note": "Ask the foundation for the individual centre address."
+    },
+    {
+      "id": "foundation-of-goodness-village-heartbeat-kothmale",
+      "organisation": "foundation-of-goodness",
+      "organisationName": "Foundation of Goodness",
+      "name": "Village Heartbeat · Kothmale",
+      "kind": "Education centre",
+      "precision": "area",
+      "source": "https://www.unconditionalcompassion.org/village-heart/",
+      "locality": "Kothmale",
+      "point": [
+        7.0142,
+        80.5897
+      ],
+      "pinSource": "https://www.geonames.org/1239040",
+      "note": "Ask the foundation for the individual centre address."
+    },
+    {
+      "id": "foundation-of-goodness-village-heartbeat-ragala",
+      "organisation": "foundation-of-goodness",
+      "organisationName": "Foundation of Goodness",
+      "name": "Village Heartbeat · Ragala",
+      "kind": "Education centre",
+      "precision": "area",
+      "source": "https://www.unconditionalcompassion.org/village-heart/",
+      "locality": "Ragala",
+      "point": [
+        7.0047,
+        80.8661
+      ],
+      "pinSource": "https://www.geonames.org/1229131",
+      "note": "Ask the foundation for the individual centre address."
+    },
+    {
+      "id": "foundation-of-goodness-village-heartbeat-hatton",
+      "organisation": "foundation-of-goodness",
+      "organisationName": "Foundation of Goodness",
+      "name": "Village Heartbeat · Hatton",
+      "kind": "Education centre",
+      "precision": "area",
+      "source": "https://www.unconditionalcompassion.org/village-heart/",
+      "locality": "Hatton",
+      "point": [
+        6.8916,
+        80.5955
+      ],
+      "pinSource": "https://www.geonames.org/1244596",
+      "note": "Ask the foundation for the individual centre address."
+    },
+    {
+      "id": "foundation-of-goodness-village-heartbeat-mahiyanganaya",
+      "organisation": "foundation-of-goodness",
+      "organisationName": "Foundation of Goodness",
+      "name": "Village Heartbeat · Mahiyanganaya",
+      "kind": "Education centre",
+      "precision": "area",
+      "source": "https://www.unconditionalcompassion.org/village-heart/",
+      "locality": "Mahiyanganaya",
+      "point": [
+        7.31667,
+        80.98333
+      ],
+      "pinSource": "https://www.geonames.org/1236696",
+      "note": "Ask the foundation for the individual centre address."
+    },
+    {
+      "id": "foundation-of-goodness-village-heartbeat-trincomalee",
+      "organisation": "foundation-of-goodness",
+      "organisationName": "Foundation of Goodness",
+      "name": "Village Heartbeat · Trincomalee",
+      "kind": "Education centre",
+      "precision": "area",
+      "source": "https://www.unconditionalcompassion.org/village-heart/",
+      "locality": "Trincomalee",
+      "point": [
+        8.5778,
+        81.2289
+      ],
+      "pinSource": "https://www.geonames.org/1226260",
+      "note": "Ask the foundation for the individual centre address."
+    },
+    {
+      "id": "foundation-of-goodness-village-heartbeat-polonnaruwa",
+      "organisation": "foundation-of-goodness",
+      "organisationName": "Foundation of Goodness",
+      "name": "Village Heartbeat · Polonnaruwa",
+      "kind": "Education centre",
+      "precision": "area",
+      "source": "https://www.unconditionalcompassion.org/village-heart/",
+      "locality": "Polonnaruwa",
+      "point": [
+        7.93965,
+        81.00274
+      ],
+      "pinSource": "https://www.geonames.org/1229901",
+      "note": "Ask the foundation for the individual centre address."
+    },
+    {
+      "id": "foundation-of-goodness-village-heartbeat-ahangama",
+      "organisation": "foundation-of-goodness",
+      "organisationName": "Foundation of Goodness",
+      "name": "Village Heartbeat · Ahangama",
+      "kind": "Education centre",
+      "precision": "area",
+      "source": "https://www.unconditionalcompassion.org/village-heart/",
+      "locality": "Ahangama",
+      "point": [
+        5.9896,
+        80.3598
+      ],
+      "pinSource": "https://www.geonames.org/1252208",
+      "note": "Ask the foundation for the individual centre address."
+    },
+    {
+      "id": "foundation-of-goodness-village-heartbeat-maskeliya",
+      "organisation": "foundation-of-goodness",
+      "organisationName": "Foundation of Goodness",
+      "name": "Village Heartbeat · Maskeliya",
+      "kind": "Education centre",
+      "precision": "area",
+      "source": "https://www.unconditionalcompassion.org/village-heart/",
+      "locality": "Maskeliya",
+      "point": [
+        6.8343,
+        80.5676
+      ],
+      "pinSource": "https://www.geonames.org/1235879",
+      "note": "Ask the foundation for the individual centre address."
+    },
+    {
+      "id": "foundation-of-goodness-village-heartbeat-kandy",
+      "organisation": "foundation-of-goodness",
+      "organisationName": "Foundation of Goodness",
+      "name": "Village Heartbeat · Kandy",
+      "kind": "Education centre",
+      "precision": "area",
+      "source": "https://www.unconditionalcompassion.org/village-heart/",
+      "locality": "Kandy",
+      "point": [
+        7.2906,
+        80.6336
+      ],
+      "pinSource": "https://www.geonames.org/1241622",
+      "note": "Ask the foundation for the individual centre address."
+    },
+    {
+      "id": "foundation-of-goodness-village-heartbeat-delft",
+      "organisation": "foundation-of-goodness",
+      "organisationName": "Foundation of Goodness",
+      "name": "Village Heartbeat · Delft",
+      "kind": "Education centre",
+      "precision": "area",
+      "source": "https://www.unconditionalcompassion.org/village-heart/",
+      "locality": "Delft",
+      "point": [
+        9.51034,
+        79.68754
+      ],
+      "pinSource": "https://www.geonames.org/11983814",
+      "note": "Ask the foundation for the individual centre address."
+    },
+    {
+      "id": "child-action-lanka-colombo-experience-centre",
+      "organisation": "child-action-lanka",
+      "organisationName": "Child Action Lanka",
+      "name": "Colombo Experience Centre",
+      "kind": "Contact office",
+      "precision": "area",
+      "source": "https://www.childactionlanka.org/contact-us/",
+      "locality": "Colombo 8",
+      "address": "20, Shady Grove Avenue, Colombo 8",
+      "point": [
+        6.9177,
+        79.8742
+      ],
+      "pinSource": "https://www.geonames.org/7545331"
+    },
+    {
+      "id": "child-action-lanka-kandy-regional-office",
+      "organisation": "child-action-lanka",
+      "organisationName": "Child Action Lanka",
+      "name": "Kandy regional office",
+      "kind": "Contact office",
+      "precision": "area",
+      "source": "https://www.childactionlanka.org/contact-us/",
+      "locality": "Kandy",
+      "address": "37, Lake Drive, Katukelle, Kandy",
+      "point": [
+        7.2906,
+        80.6336
+      ],
+      "pinSource": "https://www.geonames.org/1241622"
+    },
+    {
+      "id": "child-action-lanka-kandy-main-contact-address",
+      "organisation": "child-action-lanka",
+      "organisationName": "Child Action Lanka",
+      "name": "Kandy main contact address",
+      "kind": "Contact office",
+      "precision": "area",
+      "source": "https://www.childactionlanka.org/contact-us/",
+      "locality": "Kandy",
+      "address": "6, Power Station Road, Kandy",
+      "point": [
+        7.2906,
+        80.6336
+      ],
+      "pinSource": "https://www.geonames.org/1241622"
+    },
+    {
+      "id": "child-action-lanka-akkarayan-child-development-centre",
+      "organisation": "child-action-lanka",
+      "organisationName": "Child Action Lanka",
+      "name": "Akkarayan Child Development Centre",
+      "kind": "Programme site",
+      "precision": "area",
+      "source": "https://www.childactionlanka.org/where-we-work/",
+      "locality": "Akkarayan",
+      "point": [
+        9.3127,
+        80.3112
+      ],
+      "pinSource": "https://mapcarta.com/36325076",
+      "note": "Street address and volunteer access require confirmation."
+    },
+    {
+      "id": "child-action-lanka-batticaloa-child-development-centre",
+      "organisation": "child-action-lanka",
+      "organisationName": "Child Action Lanka",
+      "name": "Batticaloa Child Development Centre",
+      "kind": "Programme site",
+      "precision": "area",
+      "source": "https://www.childactionlanka.org/where-we-work/",
+      "locality": "Batticaloa",
+      "point": [
+        7.7102,
+        81.6924
+      ],
+      "pinSource": "https://www.geonames.org/1250161",
+      "note": "Street address and volunteer access require confirmation."
+    },
+    {
+      "id": "child-action-lanka-galle-child-development-centre",
+      "organisation": "child-action-lanka",
+      "organisationName": "Child Action Lanka",
+      "name": "Galle Child Development Centre",
+      "kind": "Programme site",
+      "precision": "area",
+      "source": "https://www.childactionlanka.org/where-we-work/",
+      "locality": "Galle",
+      "point": [
+        6.0461,
+        80.2103
+      ],
+      "pinSource": "https://www.geonames.org/1246294",
+      "note": "Street address and volunteer access require confirmation."
+    },
+    {
+      "id": "child-action-lanka-gampola-special-needs-centre",
+      "organisation": "child-action-lanka",
+      "organisationName": "Child Action Lanka",
+      "name": "Gampola Special Needs Centre",
+      "kind": "Programme site",
+      "precision": "area",
+      "source": "https://www.childactionlanka.org/where-we-work/",
+      "locality": "Gampola",
+      "point": [
+        7.1643,
+        80.5696
+      ],
+      "pinSource": "https://www.geonames.org/1246000",
+      "note": "Street address and volunteer access require confirmation."
+    },
+    {
+      "id": "child-action-lanka-kilinochchi-child-development-centre",
+      "organisation": "child-action-lanka",
+      "organisationName": "Child Action Lanka",
+      "name": "Kilinochchi Child Development Centre",
+      "kind": "Programme site",
+      "precision": "area",
+      "source": "https://www.childactionlanka.org/where-we-work/",
+      "locality": "Kilinochchi",
+      "point": [
+        9.3961,
+        80.3982
+      ],
+      "pinSource": "https://www.geonames.org/1240372",
+      "note": "Street address and volunteer access require confirmation."
+    },
+    {
+      "id": "child-action-lanka-mullaitivu-child-development-centre",
+      "organisation": "child-action-lanka",
+      "organisationName": "Child Action Lanka",
+      "name": "Mullaitivu Child Development Centre",
+      "kind": "Programme site",
+      "precision": "area",
+      "source": "https://www.childactionlanka.org/where-we-work/",
+      "locality": "Mullaitivu",
+      "point": [
+        9.268,
+        80.815
+      ],
+      "pinSource": "https://www.geonames.org/1234393",
+      "note": "Street address and volunteer access require confirmation."
+    },
+    {
+      "id": "child-action-lanka-nuwara-eliya-child-development-centre",
+      "organisation": "child-action-lanka",
+      "organisationName": "Child Action Lanka",
+      "name": "Nuwara Eliya Child Development Centre",
+      "kind": "Programme site",
+      "precision": "area",
+      "source": "https://www.childactionlanka.org/where-we-work/",
+      "locality": "Nuwara Eliya",
+      "point": [
+        6.97078,
+        80.78286
+      ],
+      "pinSource": "https://www.geonames.org/1232783",
+      "note": "Street address and volunteer access require confirmation."
+    },
+    {
+      "id": "child-action-lanka-jaffna-youth-development-centre",
+      "organisation": "child-action-lanka",
+      "organisationName": "Child Action Lanka",
+      "name": "Jaffna Youth Development Centre",
+      "kind": "Programme site",
+      "precision": "area",
+      "source": "https://www.childactionlanka.org/where-we-work/",
+      "locality": "Jaffna",
+      "point": [
+        9.66845,
+        80.00742
+      ],
+      "pinSource": "https://www.geonames.org/1242833",
+      "note": "Street address and volunteer access require confirmation."
+    },
+    {
+      "id": "child-action-lanka-ambewala-school-project-ambewala-sinhala-vidyalaya",
+      "organisation": "child-action-lanka",
+      "organisationName": "Child Action Lanka",
+      "name": "Ambewala School Project — Ambewala Sinhala Vidyalaya",
+      "kind": "Programme site",
+      "precision": "area",
+      "source": "https://www.childactionlanka.org/where-we-work/",
+      "locality": "Ambewela",
+      "point": [
+        6.89806,
+        80.80222
+      ],
+      "pinSource": "https://en.wikipedia.org/wiki/Ambewela",
+      "note": "Street address and volunteer access require confirmation."
+    },
+    {
+      "id": "caritas-sri-lanka-sedec-national-office",
+      "organisation": "caritas-sri-lanka-sedec",
+      "organisationName": "Caritas Sri Lanka / SEDEC",
+      "name": "National office",
+      "kind": "Coordination site",
+      "precision": "area",
+      "source": "https://caritaslk.org/en/contact/",
+      "locality": "Colombo 8",
+      "address": "133, Kynsey Road, Colombo 8",
+      "point": [
+        6.9177,
+        79.8742
+      ],
+      "pinSource": "https://www.geonames.org/7545331"
+    },
+    {
+      "id": "caritas-sri-lanka-sedec-anuradhapura-sethsaviya",
+      "organisation": "caritas-sri-lanka-sedec",
+      "organisationName": "Caritas Sri Lanka / SEDEC",
+      "name": "Anuradhapura — Sethsaviya",
+      "kind": "Coordination site",
+      "precision": "area",
+      "source": "https://caritaslk.org/en/contact/",
+      "locality": "Maradankadawala",
+      "address": "A9 Road, Maradankadawala",
+      "point": [
+        8.1268,
+        80.5621
+      ],
+      "pinSource": "https://www.geonames.org/1236090"
+    },
+    {
+      "id": "caritas-sri-lanka-sedec-badulla-uscod",
+      "organisation": "caritas-sri-lanka-sedec",
+      "organisationName": "Caritas Sri Lanka / SEDEC",
+      "name": "Badulla — USCOD",
+      "kind": "Coordination site",
+      "precision": "area",
+      "source": "https://caritaslk.org/en/contact/",
+      "locality": "Badulla",
+      "address": "Bishop Leo Technical Institute, Peelipothagama Road, Badulla",
+      "point": [
+        6.9802,
+        81.0577
+      ],
+      "pinSource": "https://www.geonames.org/1250615"
+    },
+    {
+      "id": "caritas-sri-lanka-sedec-batticaloa-ehed",
+      "organisation": "caritas-sri-lanka-sedec",
+      "organisationName": "Caritas Sri Lanka / SEDEC",
+      "name": "Batticaloa — EHED",
+      "kind": "Coordination site",
+      "precision": "area",
+      "source": "https://caritaslk.org/en/contact/",
+      "locality": "Batticaloa",
+      "address": "Jeyanthipuram, Kumarathan Kovil Road, Iruthayapuram, Batticaloa",
+      "point": [
+        7.7102,
+        81.6924
+      ],
+      "pinSource": "https://www.geonames.org/1250161"
+    },
+    {
+      "id": "caritas-sri-lanka-sedec-chilaw-sedec",
+      "organisation": "caritas-sri-lanka-sedec",
+      "organisationName": "Caritas Sri Lanka / SEDEC",
+      "name": "Chilaw — SEDEC",
+      "kind": "Coordination site",
+      "precision": "area",
+      "source": "https://caritaslk.org/en/contact/",
+      "locality": "Madampe",
+      "address": "Kurunegala Road, Old Town, Madampe",
+      "point": [
+        7.4979,
+        79.8381
+      ],
+      "pinSource": "https://www.geonames.org/1237463"
+    },
+    {
+      "id": "caritas-sri-lanka-sedec-colombo-sethsarana",
+      "organisation": "caritas-sri-lanka-sedec",
+      "organisationName": "Caritas Sri Lanka / SEDEC",
+      "name": "Colombo — Sethsarana",
+      "kind": "Coordination site",
+      "precision": "area",
+      "source": "https://caritaslk.org/en/contact/",
+      "locality": "Colombo 8",
+      "address": "Jubilee Hall, Archbishop’s House, 20, Gnanartha Pradeepaya Mawatha, Colombo 8",
+      "point": [
+        6.9177,
+        79.8742
+      ],
+      "pinSource": "https://www.geonames.org/7545331"
+    },
+    {
+      "id": "caritas-sri-lanka-sedec-galle-sed",
+      "organisation": "caritas-sri-lanka-sedec",
+      "organisationName": "Caritas Sri Lanka / SEDEC",
+      "name": "Galle — SED",
+      "kind": "Coordination site",
+      "precision": "area",
+      "source": "https://caritaslk.org/en/contact/",
+      "locality": "Galle",
+      "address": "2/1, Templers Road, Mount Calvary, Kaluwella, Galle",
+      "point": [
+        6.0461,
+        80.2103
+      ],
+      "pinSource": "https://www.geonames.org/1246294"
+    },
+    {
+      "id": "caritas-sri-lanka-sedec-jaffna-hudec",
+      "organisation": "caritas-sri-lanka-sedec",
+      "organisationName": "Caritas Sri Lanka / SEDEC",
+      "name": "Jaffna — HUDEC",
+      "kind": "Coordination site",
+      "precision": "area",
+      "source": "https://caritaslk.org/en/contact/",
+      "locality": "Jaffna",
+      "address": "14, Deogue Street, Mathew’s Road, Jaffna",
+      "point": [
+        9.66845,
+        80.00742
+      ],
+      "pinSource": "https://www.geonames.org/1242833"
+    },
+    {
+      "id": "caritas-sri-lanka-sedec-kandy-setik",
+      "organisation": "caritas-sri-lanka-sedec",
+      "organisationName": "Caritas Sri Lanka / SEDEC",
+      "name": "Kandy — SETIK",
+      "kind": "Coordination site",
+      "precision": "area",
+      "source": "https://caritaslk.org/en/contact/",
+      "locality": "Katugastota",
+      "address": "255/50, R. C. D. L. Fernando Mawatha, Katugastota Road, Kandy",
+      "point": [
+        7.3276,
+        80.6212
+      ],
+      "pinSource": "https://www.geonames.org/1240994"
+    },
+    {
+      "id": "caritas-sri-lanka-sedec-kurunegala-janasetha",
+      "organisation": "caritas-sri-lanka-sedec",
+      "organisationName": "Caritas Sri Lanka / SEDEC",
+      "name": "Kurunegala — Janasetha",
+      "kind": "Coordination site",
+      "precision": "area",
+      "source": "https://caritaslk.org/en/contact/",
+      "locality": "Maspota",
+      "address": "St Anthony’s Church, Pallandeniya, Maspotha, Kurunegala",
+      "point": [
+        7.5414,
+        80.309
+      ],
+      "pinSource": "https://www.geonames.org/1235869"
+    },
+    {
+      "id": "caritas-sri-lanka-sedec-mannar-valvuthayam",
+      "organisation": "caritas-sri-lanka-sedec",
+      "organisationName": "Caritas Sri Lanka / SEDEC",
+      "name": "Mannar — Valvuthayam",
+      "kind": "Coordination site",
+      "precision": "area",
+      "source": "https://caritaslk.org/en/contact/",
+      "locality": "Mannar",
+      "address": "180, Main Street, Mannar",
+      "point": [
+        8.98945,
+        79.87842
+      ],
+      "pinSource": "https://www.geonames.org/1236150"
+    },
+    {
+      "id": "caritas-sri-lanka-sedec-ratnapura-sethmini",
+      "organisation": "caritas-sri-lanka-sedec",
+      "organisationName": "Caritas Sri Lanka / SEDEC",
+      "name": "Ratnapura — Sethmini",
+      "kind": "Coordination site",
+      "precision": "area",
+      "source": "https://caritaslk.org/en/contact/",
+      "locality": "Eheliyagoda",
+      "address": "Hospital Road, Eheliyagoda",
+      "point": [
+        6.8502,
+        80.2624
+      ],
+      "pinSource": "https://www.geonames.org/1247311"
+    },
+    {
+      "id": "caritas-sri-lanka-sedec-trincomalee-ehed",
+      "organisation": "caritas-sri-lanka-sedec",
+      "organisationName": "Caritas Sri Lanka / SEDEC",
+      "name": "Trincomalee — EHED",
+      "kind": "Coordination site",
+      "precision": "area",
+      "source": "https://caritaslk.org/en/contact/",
+      "locality": "Trincomalee",
+      "address": "78, Cathedral Road, Trincomalee",
+      "point": [
+        8.5778,
+        81.2289
+      ],
+      "pinSource": "https://www.geonames.org/1226260"
+    },
+    {
+      "id": "caritas-sri-lanka-sedec-vanni-hudec",
+      "organisation": "caritas-sri-lanka-sedec",
+      "organisationName": "Caritas Sri Lanka / SEDEC",
+      "name": "Vanni — HUDEC",
+      "kind": "Coordination site",
+      "precision": "area",
+      "source": "https://caritaslk.org/en/contact/",
+      "locality": "Kilinochchi",
+      "address": "33, Thirunagar, Kilinochchi",
+      "point": [
+        9.3961,
+        80.3982
+      ],
+      "pinSource": "https://www.geonames.org/1240372"
+    },
+    {
+      "id": "cord-sri-lanka-paranthan-office-project-base",
+      "organisation": "cord-sri-lanka",
+      "organisationName": "CORD Sri Lanka",
+      "name": "Paranthan office/project base",
+      "kind": "Office",
+      "precision": "area",
+      "source": "https://cordsrilanka.org.lk/contact-us/",
+      "locality": "Parantan",
+      "point": [
+        9.4413,
+        80.4002
+      ],
+      "pinSource": "https://www.geonames.org/1230953"
+    },
+    {
+      "id": "cord-sri-lanka-visuvamadu-office",
+      "organisation": "cord-sri-lanka",
+      "organisationName": "CORD Sri Lanka",
+      "name": "Visuvamadu office",
+      "kind": "Office",
+      "precision": "area",
+      "source": "https://cordsrilanka.org.lk/contact-us/",
+      "locality": "Visuvamadu",
+      "address": "9GXR+C9, Visuvamadu",
+      "point": [
+        9.38433,
+        80.54773
+      ],
+      "pinSource": "https://mapcarta.com/N4568772490",
+      "note": "The on-site map shows the town. Open the plus code in Google Maps for the listed office."
+    },
+    {
+      "id": "cord-sri-lanka-colombo-coordination-office",
+      "organisation": "cord-sri-lanka",
+      "organisationName": "CORD Sri Lanka",
+      "name": "Colombo coordination office",
+      "kind": "Office",
+      "precision": "area",
+      "source": "https://cordsrilanka.org.lk/contact-us/",
+      "locality": "Colombo 3",
+      "address": "32, 10th Lane, Colombo 3",
+      "point": [
+        6.90056,
+        79.85333
+      ],
+      "pinSource": "https://www.geonames.org/1239613"
+    },
+    {
+      "id": "cord-sri-lanka-jaffna-programme-office",
+      "organisation": "cord-sri-lanka",
+      "organisationName": "CORD Sri Lanka",
+      "name": "Jaffna programme office",
+      "kind": "Office",
+      "precision": "area",
+      "source": "https://cordsrilanka.org.lk/contact-us/",
+      "locality": "Jaffna",
+      "point": [
+        9.66845,
+        80.00742
+      ],
+      "pinSource": "https://www.geonames.org/1242833",
+      "note": "The contact page lists Jaffna. Confirm the street address."
+    },
+    {
+      "id": "cord-sri-lanka-ulavanoor-project-area",
+      "organisation": "cord-sri-lanka",
+      "organisationName": "CORD Sri Lanka",
+      "name": "Ulavanoor project area",
+      "kind": "Project area",
+      "precision": "unmapped",
+      "source": "https://cordsrilanka.org.lk/contact-us/",
+      "locality": "Ulavanoor",
+      "note": "The contact page lists Ulavanoor. Ask the team for the project map pin."
+    },
+    {
+      "id": "tea-leaf-trust-tea-leaf-vision-maskeliya-school",
+      "organisation": "tea-leaf-trust-tea-leaf-vision",
+      "organisationName": "Tea Leaf Trust / Tea Leaf Vision",
+      "name": "Maskeliya school",
+      "kind": "Education centre",
+      "precision": "area",
+      "source": "https://tealeaftrust.com/visit-us/",
+      "locality": "Maskeliya",
+      "address": "Off Upcot Road, between Maskeliya and Bloomfield",
+      "point": [
+        6.8343,
+        80.5676
+      ],
+      "pinSource": "https://www.geonames.org/1235879",
+      "note": "Official directions: pass Ananda Motors, cross the bridge, then turn right towards the signposted school."
+    },
+    {
+      "id": "tea-leaf-trust-tea-leaf-vision-palmerston-centre",
+      "organisation": "tea-leaf-trust-tea-leaf-vision",
+      "organisationName": "Tea Leaf Trust / Tea Leaf Vision",
+      "name": "Palmerston centre",
+      "kind": "Education centre",
+      "precision": "area",
+      "source": "https://tealeaftrust.com/visit-us/",
+      "locality": "Talawakelle area (Palmerston)",
+      "point": [
+        6.93333,
+        80.65
+      ],
+      "pinSource": "https://en.wikipedia.org/wiki/Talawakelle",
+      "note": "Palmerston centre. Ask for its exact address."
+    },
+    {
+      "id": "tea-leaf-trust-tea-leaf-vision-nuwara-eliya-centre",
+      "organisation": "tea-leaf-trust-tea-leaf-vision",
+      "organisationName": "Tea Leaf Trust / Tea Leaf Vision",
+      "name": "Nuwara Eliya centre",
+      "kind": "Education centre",
+      "precision": "area",
+      "source": "https://tealeaftrust.com/visit-us/",
+      "locality": "Nuwara Eliya",
+      "address": "170/1, New Colony, Windy Corner, Nuwara Eliya",
+      "point": [
+        6.97078,
+        80.78286
+      ],
+      "pinSource": "https://www.geonames.org/1232783",
+      "note": "The NGO register lists this address. Confirm the current volunteer venue."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-viveganantha-pattipalai",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "Viveganantha · Pattipalai",
+      "kind": "Supported preschool",
+      "precision": "area",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Pattipalai",
+      "point": [
+        7.595,
+        81.7101
+      ],
+      "pinSource": "https://mapcarta.com/36325362",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-little-star-thantha",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "Little Star · Thantha",
+      "kind": "Supported preschool",
+      "precision": "unmapped",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Thantha",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-shining-star-ampilanthurai",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "Shining Star · Ampilanthurai",
+      "kind": "Supported preschool",
+      "precision": "area",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Ampilanthurai",
+      "point": [
+        7.58333,
+        81.75
+      ],
+      "pinSource": "https://www.geonames.org/1251451",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-thevilamunai-preschool-thevilamunai",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "Thevilamunai Preschool · Thevilamunai",
+      "kind": "Supported preschool",
+      "precision": "unmapped",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Thevilamunai",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-barathi-naripulthottam",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "Barathi · Naripulthottam",
+      "kind": "Supported preschool",
+      "precision": "area",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Naripulthottam",
+      "point": [
+        7.7229,
+        81.5758
+      ],
+      "pinSource": "https://www.geonames.org/1233632",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-vinayagar-karavetty",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "Vinayagar · Karavetty",
+      "kind": "Supported preschool",
+      "precision": "unmapped",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Karavetty",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-soruwamunai-preschool",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "Soruwamunai Preschool",
+      "kind": "Supported preschool",
+      "precision": "unmapped",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Soruwamunai",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-kalaivani-kanchirankudah",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "Kalaivani · Kanchirankudah",
+      "kind": "Supported preschool",
+      "precision": "area",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Kanchirankudah",
+      "point": [
+        7.61667,
+        81.68333
+      ],
+      "pinSource": "https://www.geonames.org/1241790",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-srimurukan-mahilavettuvan",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "Srimurukan · Mahilavettuvan",
+      "kind": "Supported preschool",
+      "precision": "area",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Mahilavettuvan",
+      "point": [
+        7.71041,
+        81.58996
+      ],
+      "pinSource": "https://www.geonames.org/11983956",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-pari-panchenai",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "Pari · Panchenai",
+      "kind": "Supported preschool",
+      "precision": "area",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Panchenai",
+      "point": [
+        7.58333,
+        81.6
+      ],
+      "pinSource": "https://www.geonames.org/1231304",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-deaf-link-batticaloa-town",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "Deaf Link · Batticaloa Town",
+      "kind": "Supported preschool",
+      "precision": "area",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Batticaloa",
+      "point": [
+        7.7102,
+        81.6924
+      ],
+      "pinSource": "https://www.geonames.org/1250161",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-tharisanama-kirankulam",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "Tharisanama · Kirankulam",
+      "kind": "Supported preschool",
+      "precision": "area",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Kirankulam",
+      "point": [
+        7.6,
+        81.76667
+      ],
+      "pinSource": "https://www.geonames.org/1240244",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-micheal-chenkalady-1",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "Micheal · Chenkalady 1",
+      "kind": "Supported preschool",
+      "precision": "area",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Chenkalady",
+      "point": [
+        7.786,
+        81.591
+      ],
+      "pinSource": "https://www.geonames.org/1249170",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-micheal-chenkalady-2",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "Micheal · Chenkalady 2",
+      "kind": "Supported preschool",
+      "precision": "area",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Chenkalady",
+      "point": [
+        7.786,
+        81.591
+      ],
+      "pinSource": "https://www.geonames.org/1249170",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-samathanam-chenkalady",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "Samathanam · Chenkalady",
+      "kind": "Supported preschool",
+      "precision": "area",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Chenkalady",
+      "point": [
+        7.786,
+        81.591
+      ],
+      "pinSource": "https://www.geonames.org/1249170",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-kilakanoli-vellaveli",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "Kilakanoli · Vellaveli",
+      "kind": "Supported preschool",
+      "precision": "area",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Vellaveli",
+      "point": [
+        7.5,
+        81.73333
+      ],
+      "pinSource": "https://www.geonames.org/1224899",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-mm-preschool-karadiyanaaru",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "MM Preschool · Karadiyanaaru",
+      "kind": "Supported preschool",
+      "precision": "area",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Karadiyan Aru",
+      "point": [
+        7.7024,
+        81.5372
+      ],
+      "pinSource": "https://mapcarta.com/27228750",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-silvarbell-thirukovil-1",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "Silvarbell · Thirukovil 1",
+      "kind": "Supported preschool",
+      "precision": "area",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Tirukkovil",
+      "point": [
+        7.1203,
+        81.849
+      ],
+      "pinSource": "https://www.geonames.org/1226394",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-methodist-thirukovil-2",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "Methodist · Thirukovil 2",
+      "kind": "Supported preschool",
+      "precision": "area",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Tirukkovil",
+      "point": [
+        7.1203,
+        81.849
+      ],
+      "pinSource": "https://www.geonames.org/1226394",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-epinesar-mandoor-1",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "Epinesar · Mandoor 1",
+      "kind": "Supported preschool",
+      "precision": "area",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Mandur",
+      "point": [
+        7.48333,
+        81.75
+      ],
+      "pinSource": "https://www.geonames.org/1236225",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-ymca-mandoor-2",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "YMCA · Mandoor 2",
+      "kind": "Supported preschool",
+      "precision": "area",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Mandur",
+      "point": [
+        7.48333,
+        81.75
+      ],
+      "pinSource": "https://www.geonames.org/1236225",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-amman-ammankulam",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "Amman · Ammankulam",
+      "kind": "Supported preschool",
+      "precision": "unmapped",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Ammankulam",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-selvapuram-vellaveli",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "Selvapuram · Vellaveli",
+      "kind": "Supported preschool",
+      "precision": "area",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Vellaveli",
+      "point": [
+        7.5,
+        81.73333
+      ],
+      "pinSource": "https://www.geonames.org/1224899",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-nagar-vellaveli",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "Nagar · Vellaveli",
+      "kind": "Supported preschool",
+      "precision": "area",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Vellaveli",
+      "point": [
+        7.5,
+        81.73333
+      ],
+      "pinSource": "https://www.geonames.org/1224899",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-jeyams-vellaveli",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "Jeyams · Vellaveli",
+      "kind": "Supported preschool",
+      "precision": "area",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Vellaveli",
+      "point": [
+        7.5,
+        81.73333
+      ],
+      "pinSource": "https://www.geonames.org/1224899",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-methodist-kurumenveli",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "Methodist · Kurumenveli",
+      "kind": "Supported preschool",
+      "precision": "area",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Kurumenveli",
+      "point": [
+        7.48333,
+        81.76667
+      ],
+      "pinSource": "https://www.geonames.org/1238033",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-kurukualam-jeyanthinagar-kilinochchi",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "Kurukualam · Jeyanthinagar, Kilinochchi",
+      "kind": "Supported preschool",
+      "precision": "area",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Kilinochchi",
+      "point": [
+        9.3961,
+        80.3982
+      ],
+      "pinSource": "https://www.geonames.org/1240372",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-puthmurrippu-preschool-kilinochchi",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "Puthmurrippu Preschool · Kilinochchi",
+      "kind": "Supported preschool",
+      "precision": "area",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Kilinochchi",
+      "point": [
+        9.3961,
+        80.3982
+      ],
+      "pinSource": "https://www.geonames.org/1240372",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-karumalaiyouthu-vellaimanal",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "Karumalaiyouthu · Vellaimanal",
+      "kind": "Supported preschool",
+      "precision": "area",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Vellaimanal",
+      "point": [
+        8.5164,
+        81.1891
+      ],
+      "pinSource": "https://www.geonames.org/1224914",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "ocean-stars-lanka-ocean-stars-trust-blue-angels-wellawatta-colombo",
+      "organisation": "ocean-stars-lanka-ocean-stars-trust",
+      "organisationName": "Ocean Stars Lanka / Ocean Stars Trust",
+      "name": "Blue Angels · Wellawatta, Colombo",
+      "kind": "Supported preschool",
+      "precision": "area",
+      "source": "https://oceanstarssrilanka.lk/details-of-oceanstars-preschools/",
+      "locality": "Wellawatta",
+      "point": [
+        6.8753,
+        79.8611
+      ],
+      "pinSource": "https://www.geonames.org/1223573",
+      "note": "Site name and locality are supplied. Confirm the exact street address with Ocean Stars."
+    },
+    {
+      "id": "indira-cancer-trust-patient-support-and-suwa-arana-site",
+      "organisation": "indira-cancer-trust",
+      "organisationName": "Indira Cancer Trust",
+      "name": "Patient-support and Suwa Arana site",
+      "kind": "Patient support",
+      "precision": "area",
+      "source": "https://suwaarana.org/",
+      "locality": "Maharagama",
+      "address": "63, Hospital Road, Maharagama",
+      "point": [
+        6.848,
+        79.9265
+      ],
+      "pinSource": "https://www.geonames.org/1236854"
+    },
+    {
+      "id": "sri-lanka-cancer-society-shantha-sevana-hospice",
+      "organisation": "sri-lanka-cancer-society",
+      "organisationName": "Sri Lanka Cancer Society",
+      "name": "Shantha Sevana Hospice",
+      "kind": "Patient support",
+      "precision": "area",
+      "source": "https://www.slcs.lk/help/",
+      "locality": "Maharagama",
+      "address": "65, Hospital Road, Maharagama",
+      "point": [
+        6.848,
+        79.9265
+      ],
+      "pinSource": "https://www.geonames.org/1236854"
+    },
+    {
+      "id": "sri-lanka-cancer-society-bandaranaike-memorial-homes",
+      "organisation": "sri-lanka-cancer-society",
+      "organisationName": "Sri Lanka Cancer Society",
+      "name": "Bandaranaike Memorial Homes",
+      "kind": "Patient support",
+      "precision": "unmapped",
+      "source": "https://www.slcs.lk/help/",
+      "note": "The society lists this as a separate facility. Confirm the address with its team."
+    },
+    {
+      "id": "sri-lanka-cancer-society-coordination-office",
+      "organisation": "sri-lanka-cancer-society",
+      "organisationName": "Sri Lanka Cancer Society",
+      "name": "Coordination office",
+      "kind": "Contact office",
+      "precision": "area",
+      "source": "https://www.slcs.lk/help/",
+      "locality": "Colombo 7",
+      "address": "37/25, Bullers Lane, Colombo 7",
+      "point": [
+        6.9098,
+        79.8691
+      ],
+      "pinSource": "https://www.geonames.org/1249028"
+    },
+    {
+      "id": "cancer-care-association-ipm-matara-matara-hospice",
+      "organisation": "cancer-care-association-ipm-matara",
+      "organisationName": "Cancer Care Association / IPM Matara",
+      "name": "Matara hospice",
+      "kind": "Hospice",
+      "precision": "area",
+      "source": "https://ipm.lk/contact",
+      "locality": "Matara",
+      "address": "27, Akuressa Road, Matara",
+      "point": [
+        5.94851,
+        80.53528
+      ],
+      "pinSource": "https://www.geonames.org/1235846"
+    },
+    {
+      "id": "ccc-foundation-maharagama-location",
+      "organisation": "ccc-foundation",
+      "organisationName": "CCC Foundation",
+      "name": "Maharagama location",
+      "kind": "Contact location",
+      "precision": "area",
+      "source": "https://cccfoundationsl.lk/contact-us/",
+      "locality": "Maharagama",
+      "address": "171A, Daham Mawatha, Maharagama",
+      "point": [
+        6.848,
+        79.9265
+      ],
+      "pinSource": "https://www.geonames.org/1236854"
+    },
+    {
+      "id": "ccc-foundation-colombo-contact-office",
+      "organisation": "ccc-foundation",
+      "organisationName": "CCC Foundation",
+      "name": "Colombo contact office",
+      "kind": "Contact office",
+      "precision": "area",
+      "source": "https://cccfoundationsl.lk/contact-us/",
+      "locality": "Colombo 3",
+      "address": "466/9, Galle Road, Colombo 3",
+      "point": [
+        6.90056,
+        79.85333
+      ],
+      "pinSource": "https://www.geonames.org/1239613"
+    },
+    {
+      "id": "cancer-care-welfare-foundation-suwamansala-patient-accommodation-support-site",
+      "organisation": "cancer-care-welfare-foundation-suwamansala",
+      "organisationName": "Cancer Care Welfare Foundation / Suwamansala",
+      "name": "Patient accommodation/support site",
+      "kind": "Patient support",
+      "precision": "area",
+      "source": "https://ccwf.lk/index.html",
+      "locality": "Maharagama",
+      "address": "165, Nallawatta Road, Maharagama",
+      "point": [
+        6.848,
+        79.9265
+      ],
+      "pinSource": "https://www.geonames.org/1236854"
+    },
+    {
+      "id": "helpage-sri-lanka-elders-day-centre",
+      "organisation": "helpage-sri-lanka",
+      "organisationName": "HelpAge Sri Lanka",
+      "name": "Elders’ Day Centre",
+      "kind": "Support facility",
+      "precision": "area",
+      "source": "https://helpage.lk/",
+      "locality": "Ratmalana",
+      "address": "24, Dharmashrama Mawatha, Borupana, Ratmalana",
+      "point": [
+        6.8175,
+        79.8672
+      ],
+      "pinSource": "https://www.geonames.org/1228793"
+    },
+    {
+      "id": "helpage-sri-lanka-eye-hospital",
+      "organisation": "helpage-sri-lanka",
+      "organisationName": "HelpAge Sri Lanka",
+      "name": "Eye Hospital",
+      "kind": "Support facility",
+      "precision": "area",
+      "source": "https://helpage.lk/",
+      "locality": "Wellawatta",
+      "address": "14, Sinsapa Road, Wellawatta, Colombo 6",
+      "point": [
+        6.8753,
+        79.8611
+      ],
+      "pinSource": "https://www.geonames.org/1223573"
+    },
+    {
+      "id": "helpage-sri-lanka-current-published-contact-office",
+      "organisation": "helpage-sri-lanka",
+      "organisationName": "HelpAge Sri Lanka",
+      "name": "Current published contact office",
+      "kind": "Contact office",
+      "precision": "area",
+      "source": "https://helpage.lk/",
+      "locality": "Boralesgamuwa",
+      "address": "102, Pemananda Mawatha, Raththanapitiya, Boralesgamuwa",
+      "point": [
+        6.8382,
+        79.9104
+      ],
+      "pinSource": "https://www.geonames.org/1249605"
+    },
+    {
+      "id": "prithipura-communities-prithipura-infants-home",
+      "organisation": "prithipura-communities",
+      "organisationName": "Prithipura Communities",
+      "name": "Prithipura Infants Home",
+      "kind": "Support facility",
+      "precision": "area",
+      "source": "https://www.ngosec.gov.lk/about/registered-active-ngos",
+      "locality": "Hendala",
+      "address": "Beach Road, Hendala, Wattala 11300",
+      "point": [
+        6.9909,
+        79.883
+      ],
+      "pinSource": "https://www.geonames.org/1244397"
+    },
+    {
+      "id": "prithipura-communities-cotagala-school",
+      "organisation": "prithipura-communities",
+      "organisationName": "Prithipura Communities",
+      "name": "Cotagala School",
+      "kind": "Support facility",
+      "precision": "area",
+      "source": "https://www.ngosec.gov.lk/about/registered-active-ngos",
+      "locality": "Mawanella",
+      "point": [
+        7.2519,
+        80.4453
+      ],
+      "pinSource": "https://www.geonames.org/1235741",
+      "note": "Near Alpitiya, close to Mawanella; exact map pin needed."
+    },
+    {
+      "id": "prithipura-communities-asokapura-farm",
+      "organisation": "prithipura-communities",
+      "organisationName": "Prithipura Communities",
+      "name": "Asokapura Farm",
+      "kind": "Support facility",
+      "precision": "area",
+      "source": "https://www.ngosec.gov.lk/about/registered-active-ngos",
+      "locality": "Mawanella",
+      "point": [
+        7.2519,
+        80.4453
+      ],
+      "pinSource": "https://www.geonames.org/1235741",
+      "note": "Approximately 1.5 km from Cotagala School; exact map pin needed."
+    },
+    {
+      "id": "prithipura-communities-anandapura-farm",
+      "organisation": "prithipura-communities",
+      "organisationName": "Prithipura Communities",
+      "name": "Anandapura Farm",
+      "kind": "Support facility",
+      "precision": "area",
+      "source": "https://www.ngosec.gov.lk/about/registered-active-ngos",
+      "locality": "Katana",
+      "point": [
+        7.2503,
+        79.8957
+      ],
+      "pinSource": "https://www.geonames.org/1241080",
+      "note": "Katana, near Negombo; exact street address needed."
+    },
+    {
+      "id": "cfs-prithipura-home-home",
+      "organisation": "cfs-prithipura-home",
+      "organisationName": "CFS Prithipura Home",
+      "name": "Home",
+      "kind": "Care home",
+      "precision": "area",
+      "source": "https://cfsprithipurahome.com/contact-us",
+      "locality": "Hendala",
+      "address": "269, Prithipura Road, Hendala, Wattala",
+      "point": [
+        6.9909,
+        79.883
+      ],
+      "pinSource": "https://www.geonames.org/1244397"
+    },
+    {
+      "id": "centre-for-handicapped-rehabilitation-centre-workshop",
+      "organisation": "centre-for-handicapped",
+      "organisationName": "Centre for Handicapped",
+      "name": "Rehabilitation centre/workshop",
+      "kind": "Rehabilitation centre",
+      "precision": "area",
+      "source": "https://cfh.lk/contact/",
+      "locality": "Kundasale",
+      "address": "228, Digana Road, Kundasale",
+      "point": [
+        7.2737,
+        80.7001
+      ],
+      "pinSource": "https://www.geonames.org/1238178"
+    },
+    {
+      "id": "richard-foundation-published-contact-location",
+      "organisation": "richard-foundation",
+      "organisationName": "Richard Foundation",
+      "name": "Published contact location",
+      "kind": "Contact address",
+      "precision": "area",
+      "source": "https://richardfoundation.lk/contact/",
+      "locality": "Maharagama",
+      "address": "62, Neelammahara Road, Maharagama",
+      "point": [
+        6.848,
+        79.9265
+      ],
+      "pinSource": "https://www.geonames.org/1236854"
+    },
+    {
+      "id": "ease-foundation-educational-centre",
+      "organisation": "ease-foundation",
+      "organisationName": "EASE Foundation",
+      "name": "Educational centre",
+      "kind": "Education centre",
+      "precision": "area",
+      "source": "https://www.easesrilanka.org/",
+      "locality": "Battaramulla",
+      "address": "422/5, Robert Gunawardena Mawatha, Battaramulla",
+      "point": [
+        6.8964,
+        79.9181
+      ],
+      "pinSource": "https://www.geonames.org/1250164"
+    },
+    {
+      "id": "ease-foundation-office",
+      "organisation": "ease-foundation",
+      "organisationName": "EASE Foundation",
+      "name": "Office",
+      "kind": "Contact office",
+      "precision": "area",
+      "source": "https://www.easesrilanka.org/",
+      "locality": "Thalangama South",
+      "address": "523/16, Lake Road, Thalangama South, Battaramulla",
+      "point": [
+        6.8841,
+        79.9335
+      ],
+      "pinSource": "https://www.geonames.org/1227346"
+    },
+    {
+      "id": "wish-foundation-published-centre-contact-address",
+      "organisation": "wish-foundation",
+      "organisationName": "WISH Foundation",
+      "name": "Published centre/contact address",
+      "kind": "Contact address",
+      "precision": "area",
+      "source": "https://wishfoundation.lk/contact",
+      "locality": "Nugegoda",
+      "address": "436, High Level Road, Delkanda, Nugegoda",
+      "point": [
+        6.8735,
+        79.8899
+      ],
+      "pinSource": "https://www.geonames.org/1232807"
+    },
+    {
+      "id": "animal-sos-sri-lanka-sanctuary",
+      "organisation": "animal-sos-sri-lanka",
+      "organisationName": "Animal SOS Sri Lanka",
+      "name": "Sanctuary",
+      "kind": "Sanctuary",
+      "precision": "area",
+      "source": "https://www.animalsos-sl.com/get-in-touch-or-visit",
+      "locality": "Midigama",
+      "address": "Puwakwatta, Kongashena, Midigama, Ahangama",
+      "point": [
+        5.9719,
+        80.3918
+      ],
+      "pinSource": "https://www.geonames.org/8355529"
+    },
+    {
+      "id": "animal-welfare-protection-association-dehiwala-shelter",
+      "organisation": "animal-welfare-protection-association",
+      "organisationName": "Animal Welfare & Protection Association",
+      "name": "Dehiwala shelter",
+      "kind": "Shelter",
+      "precision": "area",
+      "source": "https://pulse.lk/charity/animal-shelters-in-sri-lanka/",
+      "locality": "Dehiwala",
+      "address": "107, Kadawatha Road, Dehiwala-Mount Lavinia",
+      "point": [
+        6.85626,
+        79.86159
+      ],
+      "pinSource": "https://www.geonames.org/1248423",
+      "note": "Published by Pulse. Confirm before travelling."
+    },
+    {
+      "id": "animal-welfare-protection-association-kahathuduwa-shelter",
+      "organisation": "animal-welfare-protection-association",
+      "organisationName": "Animal Welfare & Protection Association",
+      "name": "Kahathuduwa shelter",
+      "kind": "Shelter",
+      "precision": "area",
+      "source": "https://awpasl.org/shelters-kahathuduwa-dehiwala/",
+      "locality": "Kahathuduwa",
+      "point": [
+        6.7867,
+        79.9865
+      ],
+      "pinSource": "https://www.geonames.org/1242409",
+      "note": "Request the shelter’s exact address."
+    },
+    {
+      "id": "animal-welfare-protection-association-charity-shop-fundraising-venue",
+      "organisation": "animal-welfare-protection-association",
+      "organisationName": "Animal Welfare & Protection Association",
+      "name": "Charity-shop fundraising venue",
+      "kind": "Fundraising venue",
+      "precision": "area",
+      "source": "https://awpasl.org/",
+      "locality": "Colombo 2",
+      "address": "60/2, Park Street, Colombo 2",
+      "point": [
+        6.91667,
+        79.85
+      ],
+      "pinSource": "https://www.geonames.org/1227667"
+    },
+    {
+      "id": "animal-wellness-trust-sri-lanka-paragasthota-sanctuary",
+      "organisation": "animal-wellness-trust-sri-lanka",
+      "organisationName": "Animal Wellness Trust Sri Lanka",
+      "name": "Paragasthota sanctuary",
+      "kind": "Sanctuary",
+      "precision": "area",
+      "source": "https://pulse.lk/charity/animal-shelters-in-sri-lanka/",
+      "locality": "Moronthuduwa",
+      "address": "Mahadeniya Road, Kapuduwa, Paragasthota, Moronthuduwa",
+      "point": [
+        6.6594,
+        79.9726
+      ],
+      "pinSource": "https://www.geonames.org/1234605"
+    },
+    {
+      "id": "animal-wellness-trust-sri-lanka-pothupitiya-shelter",
+      "organisation": "animal-wellness-trust-sri-lanka",
+      "organisationName": "Animal Wellness Trust Sri Lanka",
+      "name": "Pothupitiya shelter",
+      "kind": "Sanctuary",
+      "precision": "area",
+      "source": "https://pulse.lk/charity/animal-shelters-in-sri-lanka/",
+      "locality": "Pothupitiya",
+      "point": [
+        6.63531,
+        79.94605
+      ],
+      "pinSource": "https://www.geonames.org/11986449",
+      "note": "Current operation and exact address require confirmation."
+    },
+    {
+      "id": "dogs-of-ella-sanctuary",
+      "organisation": "dogs-of-ella",
+      "organisationName": "Dogs of Ella",
+      "name": "Sanctuary",
+      "kind": "Sanctuary",
+      "precision": "area",
+      "source": "https://dogsofella.com/contact/",
+      "locality": "Kumbalwela",
+      "address": "Kottagaswatta, Kumbalwela, Ella",
+      "point": [
+        6.88333,
+        81.03333
+      ],
+      "pinSource": "https://www.geonames.org/1238368"
+    },
+    {
+      "id": "wecare-worldwide-veterinary-hospital",
+      "organisation": "wecare-worldwide",
+      "organisationName": "WECare Worldwide",
+      "name": "Veterinary hospital",
+      "kind": "Veterinary hospital",
+      "precision": "area",
+      "source": "https://wecareworldwide.org.uk/contact/",
+      "locality": "Devinuwara",
+      "address": "179A, Kurunduwatta Road, Thekkawatta, Kapugama, Devinuwara",
+      "point": [
+        5.92825,
+        80.5888
+      ],
+      "pinSource": "https://www.geonames.org/1248158"
+    },
+    {
+      "id": "rasee-rescue-shelter",
+      "organisation": "rasee-rescue",
+      "organisationName": "Rasee Rescue",
+      "name": "Shelter",
+      "kind": "Shelter",
+      "precision": "area",
+      "source": "https://www.raseerescue.com/contact",
+      "locality": "Maharambaikulam",
+      "address": "Arasadi Road, Maharambaikulam, Vavuniya",
+      "point": [
+        8.7856,
+        80.5043
+      ],
+      "pinSource": "https://www.geonames.org/8225178"
+    },
+    {
+      "id": "dog-passion-sri-lanka-bentota-beach-site",
+      "organisation": "dog-passion-sri-lanka",
+      "organisationName": "Dog Passion Sri Lanka",
+      "name": "Bentota Beach site",
+      "kind": "Animal-care site",
+      "precision": "area",
+      "source": "https://www.dogpassion-srilanka.com/en/",
+      "locality": "Bentota",
+      "point": [
+        6.42598,
+        79.99575
+      ],
+      "pinSource": "https://www.geonames.org/1249978",
+      "note": "Listed near Dharmadeepa Yogasramaya forest monastery. Arrange directions with the team."
+    },
+    {
+      "id": "dog-passion-sri-lanka-kalawila-shelter",
+      "organisation": "dog-passion-sri-lanka",
+      "organisationName": "Dog Passion Sri Lanka",
+      "name": "Kalawila shelter",
+      "kind": "Animal-care site",
+      "precision": "area",
+      "source": "https://www.dogpassion-srilanka.com/en/",
+      "locality": "Kalawila",
+      "point": [
+        6.4635,
+        80.0328
+      ],
+      "pinSource": "https://www.geonames.org/1242232",
+      "note": "Request the exact shelter address."
+    },
+    {
+      "id": "seasisters-sri-lanka-swimming-surfing-programme",
+      "organisation": "seasisters-sri-lanka",
+      "organisationName": "SeaSisters Sri Lanka",
+      "name": "Swimming/surfing programme",
+      "kind": "Programme area",
+      "precision": "area",
+      "source": "https://www.seasisterslk.com/contact",
+      "locality": "Weligama",
+      "point": [
+        5.97501,
+        80.42968
+      ],
+      "pinSource": "https://www.geonames.org/1223738",
+      "note": "The meeting point varies by season."
+    },
+    {
+      "id": "department-of-national-zoological-gardens-dehiwala-zoo",
+      "organisation": "department-of-national-zoological-gardens",
+      "organisationName": "Department of National Zoological Gardens",
+      "name": "Dehiwala Zoo",
+      "kind": "Public facility",
+      "precision": "venue",
+      "source": "https://nationalzoo.gov.lk/contact-us/",
+      "locality": "Dehiwala",
+      "address": "120, Anagarika Dharmapala Mawatha, Dehiwala-Mount Lavinia",
+      "point": [
+        6.85718,
+        79.8742
+      ],
+      "pinSource": "https://www.openstreetmap.org/way/48893708"
+    },
+    {
+      "id": "department-of-national-zoological-gardens-pinnawala-elephant-orphanage",
+      "organisation": "department-of-national-zoological-gardens",
+      "organisationName": "Department of National Zoological Gardens",
+      "name": "Pinnawala Elephant Orphanage",
+      "kind": "Public facility",
+      "precision": "venue",
+      "source": "https://nationalzoo.gov.lk/contact-us/",
+      "locality": "Pinnawala",
+      "address": "Pinnawala, Rambukkana",
+      "point": [
+        7.30051,
+        80.38719
+      ],
+      "pinSource": "https://www.openstreetmap.org/node/1105822183"
+    },
+    {
+      "id": "department-of-national-zoological-gardens-pinnawala-zoo",
+      "organisation": "department-of-national-zoological-gardens",
+      "organisationName": "Department of National Zoological Gardens",
+      "name": "Pinnawala Zoo",
+      "kind": "Public facility",
+      "precision": "venue",
+      "source": "https://nationalzoo.gov.lk/contact-us/",
+      "locality": "Pinnawala",
+      "address": "Pinnawala, Rambukkana",
+      "point": [
+        7.29631,
+        80.38706
+      ],
+      "pinSource": "https://www.openstreetmap.org/node/3497082508"
+    },
+    {
+      "id": "department-of-national-zoological-gardens-ridiyagama-safari-park",
+      "organisation": "department-of-national-zoological-gardens",
+      "organisationName": "Department of National Zoological Gardens",
+      "name": "Ridiyagama Safari Park",
+      "kind": "Public facility",
+      "precision": "venue",
+      "source": "https://nationalzoo.gov.lk/contact-us/",
+      "locality": "Ridiyagama",
+      "address": "Ruhunu Ridiyagama, Ambalantota",
+      "point": [
+        6.24148,
+        80.97636
+      ],
+      "pinSource": "https://www.openstreetmap.org/way/816769045"
+    },
+    {
+      "id": "rainforest-protectors-of-sri-lanka-balangoda-reforestation-base-camp-activities",
+      "organisation": "rainforest-protectors-of-sri-lanka",
+      "organisationName": "Rainforest Protectors of Sri Lanka",
+      "name": "Balangoda reforestation/base-camp activities",
+      "kind": "Conservation site",
+      "precision": "area",
+      "source": "https://rainforestprotectors.org/rainforest/JoinUs.aspx?MembershipType=Volunteer",
+      "locality": "Balangoda",
+      "point": [
+        6.6466,
+        80.7007
+      ],
+      "pinSource": "https://www.geonames.org/1250500",
+      "note": "Balangoda; exact meeting point needed."
+    },
+    {
+      "id": "rainforest-protectors-of-sri-lanka-rainforest-conservation-learning-centre",
+      "organisation": "rainforest-protectors-of-sri-lanka",
+      "organisationName": "Rainforest Protectors of Sri Lanka",
+      "name": "Rainforest Conservation & Learning Centre",
+      "kind": "Conservation site",
+      "precision": "area",
+      "source": "https://rainforestprotectors.org/rainforest/JoinUs.aspx?MembershipType=Volunteer",
+      "locality": "Weddagala",
+      "point": [
+        6.4574,
+        80.4381
+      ],
+      "pinSource": "https://www.geonames.org/1223948",
+      "note": "Near the Kudawa entrance to Sinharaja. The centre was described as under development in August 2026."
+    },
+    {
+      "id": "sri-lanka-wildlife-conservation-society-field-house-listing",
+      "organisation": "sri-lanka-wildlife-conservation-society",
+      "organisationName": "Sri Lanka Wildlife Conservation Society",
+      "name": "Field-house listing",
+      "kind": "Field house",
+      "precision": "venue",
+      "source": "https://mapcarta.com/N4986424325",
+      "locality": "Wilgamuwa",
+      "address": "Hettipola–Wasgamuwa Road, Wilgamuwa, Matale District",
+      "point": [
+        7.60381,
+        80.92952
+      ],
+      "pinSource": "https://mapcarta.com/N4986424325"
+    },
+    {
+      "id": "volunteer-sl-foundation-volunteer-sri-lanka-contact-office",
+      "organisation": "volunteer-sl-foundation-volunteer-sri-lanka",
+      "organisationName": "Volunteer SL Foundation / Volunteer Sri Lanka",
+      "name": "Contact office",
+      "kind": "Contact address",
+      "precision": "area",
+      "source": "https://volunteersrilanka.lk/",
+      "locality": "Colombo 2",
+      "address": "110, Sir James Pieris Mawatha, Colombo 2",
+      "point": [
+        6.91667,
+        79.85
+      ],
+      "pinSource": "https://www.geonames.org/1227667"
+    },
+    {
+      "id": "volunteer-sl-foundation-volunteer-sri-lanka-apeksha-hospital-activities",
+      "organisation": "volunteer-sl-foundation-volunteer-sri-lanka",
+      "organisationName": "Volunteer SL Foundation / Volunteer Sri Lanka",
+      "name": "Apeksha Hospital activities",
+      "kind": "Programme venue",
+      "precision": "venue",
+      "source": "https://volunteersrilanka.lk/",
+      "locality": "Maharagama",
+      "point": [
+        6.83731,
+        79.91997
+      ],
+      "pinSource": "https://www.openstreetmap.org/way/577626005",
+      "note": "Confirm the event and meeting point."
+    },
+    {
+      "id": "act-foundation-sri-lanka-hatton-contact-office",
+      "organisation": "act-foundation-sri-lanka",
+      "organisationName": "ACT Foundation Sri Lanka",
+      "name": "Hatton contact office",
+      "kind": "Contact address",
+      "precision": "area",
+      "source": "https://www.actfoundation.lk/contact-us/",
+      "locality": "Hatton",
+      "address": "55, 2nd Lane, off Dumburugiriya Road, Hatton",
+      "point": [
+        6.8916,
+        80.5955
+      ],
+      "pinSource": "https://www.geonames.org/1244596"
+    },
+    {
+      "id": "voice-foundation-sri-lanka-rajagiriya-contact-office",
+      "organisation": "voice-foundation-sri-lanka",
+      "organisationName": "Voice Foundation Sri Lanka",
+      "name": "Rajagiriya contact office",
+      "kind": "Contact address",
+      "precision": "area",
+      "source": "https://vforv.org/contact/?subject=Volunteer+-+Volunteer+Teacher",
+      "locality": "Rajagiriya",
+      "address": "465, Sri Jayawardenapura Road, Rajagiriya",
+      "point": [
+        6.9174,
+        79.8896
+      ],
+      "pinSource": "https://www.geonames.org/1229106"
+    },
+    {
+      "id": "jeewana-lanka-development-foundation-wewala-contact-address",
+      "organisation": "jeewana-lanka-development-foundation",
+      "organisationName": "Jeewana Lanka Development Foundation",
+      "name": "Wewala contact address",
+      "kind": "Contact address",
+      "precision": "area",
+      "source": "https://jeewanalanka.org.lk/contact/",
+      "locality": "Piliyandala",
+      "address": "27/2G, Polhena Watta, Gangabada Road, Wewala, Piliyandala",
+      "point": [
+        6.7999,
+        79.9249
+      ],
+      "pinSource": "https://www.geonames.org/1230224"
+    },
+    {
+      "id": "jeewana-lanka-development-foundation-registered-office",
+      "organisation": "jeewana-lanka-development-foundation",
+      "organisationName": "Jeewana Lanka Development Foundation",
+      "name": "Registered office",
+      "kind": "Registered office",
+      "precision": "area",
+      "source": "https://jeewanalanka.org.lk/contact/",
+      "locality": "Boralesgamuwa",
+      "address": "7, “Janaka”, Katuwawala, Boralesgamuwa",
+      "point": [
+        6.8382,
+        79.9104
+      ],
+      "pinSource": "https://www.geonames.org/1249605"
+    },
+    {
+      "id": "peoples-hands-pulmoddai-contact-office",
+      "organisation": "peoples-hands",
+      "organisationName": "Peoples Hands",
+      "name": "Pulmoddai contact office",
+      "kind": "Contact address",
+      "precision": "area",
+      "source": "https://www.peopleshands.org.lk/contact.html",
+      "locality": "Pulmoddai",
+      "address": "10, Main Street, Pulmoddai 01, Trincomalee District",
+      "point": [
+        8.9403,
+        80.981
+      ],
+      "pinSource": "https://www.geonames.org/1229462"
+    },
+    {
+      "id": "gamindi-foundation-kolambagama-contact-base",
+      "organisation": "gamindi-foundation",
+      "organisationName": "Gamindi Foundation",
+      "name": "Kolambagama contact base",
+      "kind": "Contact address",
+      "precision": "area",
+      "source": "https://gamindifoundation.org/",
+      "locality": "Kolambagama",
+      "address": "Kolambagama Miyugunarama Rajamaha Viharaya, Kolambagama, Kurunegala 60400",
+      "point": [
+        7.6047,
+        80.1855
+      ],
+      "pinSource": "https://www.geonames.org/8301532"
+    },
+    {
+      "id": "gamindi-foundation-colombo-office",
+      "organisation": "gamindi-foundation",
+      "organisationName": "Gamindi Foundation",
+      "name": "Colombo office",
+      "kind": "Contact office",
+      "precision": "area",
+      "source": "https://gamindifoundation.org/",
+      "locality": "Colombo 7",
+      "address": "29/5, Guildford Crescent, Colombo 7",
+      "point": [
+        6.9098,
+        79.8691
+      ],
+      "pinSource": "https://www.geonames.org/1249028"
+    },
+    {
+      "id": "chelvanayakam-memorial-trust-thanthai-chelva-auditorium",
+      "organisation": "chelvanayakam-memorial-trust",
+      "organisationName": "Chelvanayakam Memorial Trust",
+      "name": "Thanthai Chelva Auditorium",
+      "kind": "Contact address",
+      "precision": "area",
+      "source": "https://www.chelvatrust.org/",
+      "locality": "Jaffna",
+      "address": "Thanthai Chelva Auditorium, 114, Rajendra Prasad Road, Jaffna",
+      "point": [
+        9.66845,
+        80.00742
+      ],
+      "pinSource": "https://www.geonames.org/1242833"
+    },
+    {
+      "id": "save-a-life-jaffna-office",
+      "organisation": "save-a-life",
+      "organisationName": "Save a Life",
+      "name": "Jaffna office",
+      "kind": "Contact address",
+      "precision": "area",
+      "source": "https://www.savealife.ngo/contact",
+      "locality": "Jaffna",
+      "address": "460, Navalar Road, Jaffna",
+      "point": [
+        9.66845,
+        80.00742
+      ],
+      "pinSource": "https://www.geonames.org/1242833"
+    },
+    {
+      "id": "educate-lanka-foundation-kandy-contact-address",
+      "organisation": "educate-lanka-foundation",
+      "organisationName": "Educate Lanka Foundation",
+      "name": "Kandy contact address",
+      "kind": "Contact address",
+      "precision": "area",
+      "source": "https://dev.educatelanka.org/contact-us",
+      "locality": "Kandy",
+      "address": "554/6A, ICES Building, Peradeniya Road, Kandy",
+      "point": [
+        7.2906,
+        80.6336
+      ],
+      "pinSource": "https://www.geonames.org/1241622"
+    },
+    {
+      "id": "candleaid-lanka-moratuwa-contact-address",
+      "organisation": "candleaid-lanka",
+      "organisationName": "CandleAid Lanka",
+      "name": "Moratuwa contact address",
+      "kind": "Contact address",
+      "precision": "area",
+      "source": "https://www.candleaid.org/donate",
+      "locality": "Moratuwa",
+      "address": "21/4, Dharmaratne Avenue, Rawathawatte, Moratuwa",
+      "point": [
+        6.773,
+        79.8816
+      ],
+      "pinSource": "https://www.geonames.org/1234633"
+    },
+    {
+      "id": "lanka-hope-partners-colombo-office",
+      "organisation": "lanka-hope-partners",
+      "organisationName": "Lanka Hope Partners",
+      "name": "Colombo office",
+      "kind": "Contact address",
+      "precision": "area",
+      "source": "https://hopepartners.lk/contact/",
+      "locality": "Colombo 5",
+      "address": "6, Park Place, Colombo 5",
+      "point": [
+        6.8841,
+        79.8608
+      ],
+      "pinSource": "https://www.geonames.org/1244582"
+    },
+    {
+      "id": "lanka-hope-partners-norton-bridge-education-centre",
+      "organisation": "lanka-hope-partners",
+      "organisationName": "Lanka Hope Partners",
+      "name": "Norton Bridge education centre",
+      "kind": "Education centre",
+      "precision": "area",
+      "source": "https://hopepartners.lk/contact/",
+      "locality": "Norton Bridge",
+      "point": [
+        6.9134,
+        80.5182
+      ],
+      "pinSource": "https://www.geonames.org/1232858",
+      "note": "Confirm the exact venue with the organisation."
+    },
+    {
+      "id": "sed-trust-kebithigollewa-contact-address",
+      "organisation": "sed-trust",
+      "organisationName": "SED Trust",
+      "name": "Kebithigollewa contact address",
+      "kind": "Contact address",
+      "precision": "area",
+      "source": "https://sedtrust.lk/contact",
+      "locality": "Kebithigollewa",
+      "address": "Horowpothan Road, Kebithigollewa",
+      "point": [
+        8.6393,
+        80.6718
+      ],
+      "pinSource": "https://www.geonames.org/1240755"
+    },
+    {
+      "id": "centre-for-women-development-jaffna-contact-office",
+      "organisation": "centre-for-women-development",
+      "organisationName": "Centre for Women & Development",
+      "name": "Jaffna contact office",
+      "kind": "Contact address",
+      "precision": "area",
+      "source": "https://www.cwdjaffna.org/",
+      "locality": "Jaffna",
+      "address": "7, Ratnam Lane, KKS Road, Jaffna",
+      "point": [
+        9.66845,
+        80.00742
+      ],
+      "pinSource": "https://www.geonames.org/1242833"
+    },
+    {
+      "id": "stop-child-cruelty-trust-colombo-contact-office",
+      "organisation": "stop-child-cruelty-trust",
+      "organisationName": "Stop Child Cruelty Trust",
+      "name": "Colombo contact office",
+      "kind": "Contact address",
+      "precision": "area",
+      "source": "https://stopchildcruelty.com/protect-our-children/",
+      "locality": "Colombo 8",
+      "address": "115, Kynsey Road, Colombo 8",
+      "point": [
+        6.9177,
+        79.8742
+      ],
+      "pinSource": "https://www.geonames.org/7545331"
+    },
+    {
+      "id": "child-protection-force-battaramulla-contact-office",
+      "organisation": "child-protection-force",
+      "organisationName": "Child Protection Force",
+      "name": "Battaramulla contact office",
+      "kind": "Contact address",
+      "precision": "area",
+      "source": "https://www.childprotectionforce.org/contact.html",
+      "locality": "Battaramulla",
+      "address": "713, D. P. Wijesinghe Mawatha, Pelawatte, Battaramulla",
+      "point": [
+        6.8964,
+        79.9181
+      ],
+      "pinSource": "https://www.geonames.org/1250164"
+    },
+    {
+      "id": "women-s-education-research-centre-colombo-contact-office",
+      "organisation": "women-s-education-research-centre",
+      "organisationName": "Women's Education & Research Centre",
+      "name": "Colombo contact office",
+      "kind": "Contact address",
+      "precision": "area",
+      "source": "https://www.wercsl.org/contact-us/",
+      "locality": "Colombo 6",
+      "address": "58, Dharmarama Road, Colombo 6",
+      "point": [
+        6.8753,
+        79.8611
+      ],
+      "pinSource": "https://www.geonames.org/1223573"
+    },
+    {
+      "id": "wildlife-nature-protection-society-battaramulla-contact-office",
+      "organisation": "wildlife-nature-protection-society",
+      "organisationName": "Wildlife & Nature Protection Society",
+      "name": "Battaramulla contact office",
+      "kind": "Contact address",
+      "precision": "area",
+      "source": "https://www.wnpssl.org/contact-us/",
+      "locality": "Battaramulla",
+      "address": "86, Rajamalwatte Road, Battaramulla",
+      "point": [
+        6.8964,
+        79.9181
+      ],
+      "pinSource": "https://www.geonames.org/1250164"
+    },
+    {
+      "id": "environmental-foundation-limited-rajagiriya-contact-office",
+      "organisation": "environmental-foundation-limited",
+      "organisationName": "Environmental Foundation Limited",
+      "name": "Rajagiriya contact office",
+      "kind": "Contact address",
+      "precision": "area",
+      "source": "https://www.efl.lk/contacts/",
+      "locality": "Rajagiriya",
+      "address": "4/3 1/1, Welikadawatte Road, Nawala Road, Rajagiriya",
+      "point": [
+        6.9174,
+        79.8896
+      ],
+      "pinSource": "https://www.geonames.org/1229106"
+    },
+    {
+      "id": "wildreach-environmental-trust-koswatta-contact-address",
+      "organisation": "wildreach-environmental-trust",
+      "organisationName": "WildREACH Environmental Trust",
+      "name": "Koswatta contact address",
+      "kind": "Contact address",
+      "precision": "area",
+      "source": "https://www.wildreach.lk/",
+      "locality": "Battaramulla",
+      "address": "184/6, Dewala Road, Koswatta, Battaramulla",
+      "point": [
+        6.8964,
+        79.9181
+      ],
+      "pinSource": "https://www.geonames.org/1250164"
+    },
+    {
+      "id": "the-pearl-protectors-mailing-address",
+      "organisation": "the-pearl-protectors",
+      "organisationName": "The Pearl Protectors",
+      "name": "Mailing address",
+      "kind": "Contact address",
+      "precision": "area",
+      "source": "https://pearlprotectors.org/contact-us/",
+      "locality": "Boralesgamuwa",
+      "address": "656, Lake Road, Boralesgamuwa",
+      "point": [
+        6.8382,
+        79.9104
+      ],
+      "pinSource": "https://www.geonames.org/1249605"
+    },
+    {
+      "id": "lanka-environment-fund-ngo-register-contact-address",
+      "organisation": "lanka-environment-fund",
+      "organisationName": "Lanka Environment Fund",
+      "name": "NGO-register contact address",
+      "kind": "Contact address",
+      "precision": "area",
+      "source": "https://ngosec.gov.lk/about/registered-active-ngos",
+      "locality": "Galle",
+      "address": "58, Church Street, Fort, Galle",
+      "point": [
+        6.0461,
+        80.2103
+      ],
+      "pinSource": "https://www.geonames.org/1246294"
+    },
+    {
+      "id": "tails-of-freedom-administrative-office",
+      "organisation": "tails-of-freedom",
+      "organisationName": "Tails of Freedom",
+      "name": "Administrative office",
+      "kind": "Contact address",
+      "precision": "area",
+      "source": "https://tailsoffreedom.org/wp-content/uploads/2025/01/ToF_Independent-Auditors-Report_March-2023.pdf#page=5",
+      "locality": "Colombo 3",
+      "address": "6, Carlwill Place, Colombo 3",
+      "point": [
+        6.90056,
+        79.85333
+      ],
+      "pinSource": "https://www.geonames.org/1239613"
+    }
+  ],
+  "notes": {
+    "sri-lanka-red-cross-society": "These are the 25 listed district branches. Contact your branch for local activities and eligibility.",
+    "sarvodaya-shramadana-movement": "These are published Sarvodaya centres. Arrange volunteer access and the project location with Sarvodaya.",
+    "foundation-of-goodness": "Village Heartbeat centres are shown by locality where available. Ask the foundation for the exact centre address.",
+    "child-action-lanka": "Published offices and programme sites are listed below. Arrange placement and site access with Child Action Lanka.",
+    "caritas-sri-lanka-sedec": "These are branch contacts and coordination offices. Ask Caritas which projects currently accept volunteers.",
+    "cord-sri-lanka": "Confirm which field office or programme location you should visit before travelling.",
+    "tea-leaf-trust-tea-leaf-vision": "Ask Tea Leaf Trust which teaching centre hosts your role and confirm directions before travelling.",
+    "ocean-stars-lanka-ocean-stars-trust": "These are supported education sites. Some entries in the published directory conflict. Confirm the placement and exact address with Ocean Stars.",
+    "sri-lanka-cancer-society": "Confirm whether your role is based at the hospice, a separate facility or the coordination office.",
+    "helpage-sri-lanka": "Volunteer access must be arranged separately for each facility.",
+    "richard-foundation": "The contact address may differ from the location of a camp, event or volunteer assignment.",
+    "wish-foundation": "The address is for contacting the foundation. Outreach screening locations vary.",
+    "animal-sos-sri-lanka": "Arrange visits and volunteer assignments with the sanctuary.",
+    "animal-welfare-protection-association": "The charity shop is a fundraising venue. Ask the team about its shelter and event roles.",
+    "animal-wellness-trust-sri-lanka": "The sanctuary listings come from external sources. Confirm the current placement and directions with the trust.",
+    "dogs-of-ella": "Organise access with the sanctuary. Its volunteer programme lists a minimum age of 21.",
+    "wecare-worldwide": "The veterinary hospital operates by appointment. Arrange a visit with WECare.",
+    "rasee-rescue": "Contact the shelter and arrange a visit before travelling.",
+    "dog-passion-sri-lanka": "Arrange volunteering with the team before visiting either site.",
+    "seasisters-sri-lanka": "Ask the team for the current season’s pool or beach meeting point.",
+    "department-of-national-zoological-gardens": "Ask the department which facilities currently accept volunteers.",
+    "rainforest-protectors-of-sri-lanka": "Ask the team for the current meeting point and confirm whether the learning centre is operating.",
+    "sri-lanka-wildlife-conservation-society": "Ask the society whether the listed field house is the current base for your programme.",
+    "volunteer-sl-foundation-volunteer-sri-lanka": "Ask the foundation to confirm the event venue and meeting point.",
+    "voice-foundation-sri-lanka": "This is the contact office. Ask the foundation for directions to its elder-care and other project sites.",
+    "peoples-hands": "The published address is a contact location. Project venues vary.",
+    "educate-lanka-foundation": "This address appears on Educate Lanka’s development site. Confirm the current contact or placement before travelling.",
+    "candleaid-lanka": "Confirm current physical access and whether the role is remote before making arrangements.",
+    "wildlife-nature-protection-society": "The contact office is listed below. Field project locations vary.",
+    "wildreach-environmental-trust": "This is a contact location. Field project venues vary.",
+    "the-pearl-protectors": "This is a mailing address. Cleanup events have their own meeting points.",
+    "lanka-environment-fund": "The address comes from the NGO register. Ask the fund for project placement details.",
+    "tails-of-freedom": "The administrative office is listed here. Contact Tails of Freedom for the animal-care or volunteer venue.",
+    "embark": "Embark’s project venues vary. Ask its volunteer team for the assigned location.",
+    "sisters-at-law": "Published contact addresses conflict. Ask Sisters at Law for the location of your role.",
+    "no-hungry-kids": "Programme sites are in Colombo, but the reviewed material gives no school addresses. Ask the team for the venue.",
+    "vithu-trust-fund": "A current Sri Lankan volunteer-site address is unavailable. Ask the trust directly.",
+    "sahana": "Case-based activities take place at different sites. Ask SAHANA for the location of an approved assignment.",
+    "interact-clubs": "Meetings and projects are arranged by individual schools and clubs. Use Find a club to ask about local meetings.",
+    "alpha-leo-clubs": "Meetings and projects are arranged by individual clubs. Ask a local Leo club for its meeting and project venues."
+  }
+}

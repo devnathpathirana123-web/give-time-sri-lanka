@@ -7,14 +7,20 @@
   <meta name="theme-color" content="#2A363B">
   <title>Give Time · Sri Lanka Volunteer Directory</title>
   <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" integrity="sha384-pmjIAcz2bAn0xukfxADbZIb3t8oRT9Sv0rvO+BR5Csr6Dhqq+nZs59P0pPKQJkEV" crossorigin="anonymous">
+  <link rel="stylesheet" href="./map.css">
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin="anonymous" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" integrity="sha384-eXVCORTRlv4FUUgS/xmOyr66XBVraen8ATNLMESp92FKXLAMiKkerixTiBvXriZr" crossorigin="anonymous" defer></script>
   <script src="./directory.js" defer></script>
+  <script type="module" src="./landing.js"></script>
 </head>
 <body>
   <a class="skip" href="#directory">Skip to directory</a>
   <header class="site-header">
     <div class="shell bar">
       <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">✿</span> Give Time <span class="brand-region">/ Sri Lanka</span></a>
-      <nav aria-label="Main"><a href="#directory">Directory</a><a href="#about">About</a></nav>
+      <nav aria-label="Main"><a href="#map">Map</a><a href="#directory">Directory</a><a href="#about">About</a></nav>
     </div>
   </header>
   <main>
@@ -23,12 +29,46 @@
         <div class="eyebrow"><span></span> SRI LANKA VOLUNTEER DIRECTORY</div>
         <h1>Give your time.<br><em>Find your cause.</em></h1>
         <p>Explore 60 organisations and community programmes across Sri Lanka. Find a cause you care about and see how to get involved.</p>
-        <a class="hero-link" href="#directory">Browse opportunities</a>
+        <div class="hero-actions"><a class="hero-link" href="#map">Explore the map</a><a class="hero-directory" href="#directory">Browse opportunities</a></div>
       </div>
       <div class="hero-art" aria-hidden="true">
         <span class="art-petal petal-one"></span><span class="art-petal petal-two"></span>
         <span class="art-petal petal-three"></span><span class="art-petal petal-four"></span>
         <span class="art-center"></span>
+      </div>
+    </section>
+    <section class="shell map-section" id="map" aria-labelledby="map-heading">
+      <div class="section-heading"><h2 id="map-heading">Find volunteering near you</h2><a class="text-link" href="#directory">Browse all organisations</a></div>
+      <p class="map-intro">Search for a town or choose a pin to see which organisations work nearby.</p>
+      <div class="explorer" id="landing-explorer">
+        <div class="map-tools">
+          <form class="venue-search" role="search" aria-label="Find locations">
+            <label class="sr-only" for="venue-query">Town, address or organisation</label>
+            <input type="search" id="venue-query" placeholder="Town or organisation…" autocomplete="off">
+            <button class="button secondary" type="submit">Find places</button>
+          </form>
+          <button class="button outline" type="button" data-locate>Use my location</button>
+          <button class="button outline" type="button" data-area>Search this map area</button>
+          <button class="button outline" type="button" data-all>Show all</button>
+        </div>
+        <p class="map-status" role="status" data-status>Loading locations…</p>
+        <div class="map-layout">
+          <div class="map-station">
+            <a class="skip" href="#location-results">Skip map to location list</a>
+            <div class="live-map" aria-label="Interactive map of Sri Lanka" data-map></div>
+            <div class="layer-switch" role="group" aria-label="Map view" data-layers hidden>
+              <button type="button" data-layer="terrain" aria-pressed="true">Terrain</button>
+              <button type="button" data-layer="satellite" aria-pressed="false">Satellite</button>
+            </div>
+            <p class="tile-status" data-tile-status hidden></p>
+          </div>
+          <div class="venue-panel" id="location-results" tabindex="-1">
+            <h3>Locations</h3>
+            <ul class="venue-list" data-venues></ul>
+          </div>
+        </div>
+        <p class="map-key"><span><i class="pin-key venue-key"></i> Venue pin</span><span><i class="pin-key area-key"></i> Approximate area</span><span>Confirm placement and meeting point with the organisation. Locality data from <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a>.</span></p>
+        <noscript><p class="map-status">The interactive map requires JavaScript. Browse all organisations below.</p></noscript>
       </div>
     </section>
     <section class="directory shell" id="directory" aria-labelledby="directory-title">
@@ -44,7 +84,7 @@
       <div class="grid" id="results">
     <article class="card tone-0" id="sri-lanka-red-cross-society" data-category="relief-community" data-route="apply" data-search="Sri Lanka Red Cross Society Relief &amp; community Islandwide; district branches Islandwide Disaster relief, health, first aid and water projects. Local branch activities, awareness campaigns, relief support and first-aid training.">
       <div class="card-meta"><span class="pill">Relief &amp; community</span><span class="route">Apply</span></div>
-      <h3>Sri Lanka Red Cross Society</h3>
+      <h3><a href="./organisation.html?id=sri-lanka-red-cross-society">Sri Lanka Red Cross Society</a></h3>
       <p class="location">Islandwide</p>
       <p class="overview">Disaster relief, health, first aid and water projects.</p>
       <details>
@@ -58,11 +98,14 @@
         </dl>
         <a class="source" href="https://www.redcross.lk/" target="_blank" rel="noopener">Organisation website</a>
       </details>
-      <a class="cta" href="https://www.redcross.lk/volunteers/" target="_blank" rel="noopener" aria-label="Volunteer application for Sri Lanka Red Cross Society">Volunteer application</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=sri-lanka-red-cross-society" aria-label="View organisation Sri Lanka Red Cross Society">View organisation</a>
+        <a class="card-apply" href="https://www.redcross.lk/volunteers/" target="_blank" rel="noopener" aria-label="Volunteer application for Sri Lanka Red Cross Society">Volunteer application</a>
+      </div>
     </article>
     <article class="card tone-0" id="sarvodaya-shramadana-movement" data-category="relief-community" data-route="enquire" data-search="Sarvodaya Shramadana Movement Relief &amp; community Islandwide; HQ Moratuwa, Western Islandwide; based in Moratuwa Village development, livelihoods and humanitarian assistance. Community projects, practical work, administration and skills training.">
       <div class="card-meta"><span class="pill">Relief &amp; community</span><span class="route">Enquire</span></div>
-      <h3>Sarvodaya Shramadana Movement</h3>
+      <h3><a href="./organisation.html?id=sarvodaya-shramadana-movement">Sarvodaya Shramadana Movement</a></h3>
       <p class="location">Islandwide; based in Moratuwa</p>
       <p class="overview">Village development, livelihoods and humanitarian assistance.</p>
       <details>
@@ -76,11 +119,14 @@
         </dl>
         <a class="source" href="https://www.sarvodaya.org/donations/" target="_blank" rel="noopener">Organisation website</a>
       </details>
-      <a class="cta" href="https://www.sarvodaya.org/volunteering/" target="_blank" rel="noopener" aria-label="Volunteering page for Sarvodaya Shramadana Movement">Volunteering page</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=sarvodaya-shramadana-movement" aria-label="View organisation Sarvodaya Shramadana Movement">View organisation</a>
+        <a class="card-apply" href="https://www.sarvodaya.org/volunteering/" target="_blank" rel="noopener" aria-label="Volunteering page for Sarvodaya Shramadana Movement">Volunteering page</a>
+      </div>
     </article>
     <article class="card tone-1" id="foundation-of-goodness" data-category="education-youth" data-route="enquire" data-search="Foundation of Goodness Education &amp; youth Southern coast near Galle; centres islandwide; Colombo office Seenigama/Galle and centres islandwide Free education, vocational training, sport and rural development. Teaching, coaching, skills workshops and programme assistance.">
       <div class="card-meta"><span class="pill">Education &amp; youth</span><span class="route">Enquire</span></div>
-      <h3>Foundation of Goodness</h3>
+      <h3><a href="./organisation.html?id=foundation-of-goodness">Foundation of Goodness</a></h3>
       <p class="location">Seenigama/Galle and centres islandwide</p>
       <p class="overview">Free education, vocational training, sport and rural development.</p>
       <details>
@@ -94,11 +140,14 @@
         </dl>
         <a class="source" href="https://www.unconditionalcompassion.org/" target="_blank" rel="noopener">Organisation website</a>
       </details>
-      <a class="cta" href="https://www.unconditionalcompassion.org/volunteering/" target="_blank" rel="noopener" aria-label="Volunteering page for Foundation of Goodness">Volunteering page</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=foundation-of-goodness" aria-label="View organisation Foundation of Goodness">View organisation</a>
+        <a class="card-apply" href="https://www.unconditionalcompassion.org/volunteering/" target="_blank" rel="noopener" aria-label="Volunteering page for Foundation of Goodness">Volunteering page</a>
+      </div>
     </article>
     <article class="card tone-1" id="child-action-lanka" data-category="education-youth" data-route="apply" data-search="Child Action Lanka Education &amp; youth Kandy, Central; Colombo and other regional centres Kandy, Colombo and regional centres Supports disadvantaged children through education, nutrition, health and protection. Teaching, events, administration, technical support and approved centre activities.">
       <div class="card-meta"><span class="pill">Education &amp; youth</span><span class="route">Apply</span></div>
-      <h3>Child Action Lanka</h3>
+      <h3><a href="./organisation.html?id=child-action-lanka">Child Action Lanka</a></h3>
       <p class="location">Kandy, Colombo and regional centres</p>
       <p class="overview">Supports disadvantaged children through education, nutrition, health and protection.</p>
       <details>
@@ -112,11 +161,14 @@
         </dl>
         <a class="source" href="https://childactionlanka.charity/" target="_blank" rel="noopener">Organisation website</a>
       </details>
-      <a class="cta" href="mailto:volunteer@childactionlanka.org?subject=Volunteering" aria-label="Email to apply for Child Action Lanka">Email to apply</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=child-action-lanka" aria-label="View organisation Child Action Lanka">View organisation</a>
+        <a class="card-apply" href="mailto:volunteer@childactionlanka.org?subject=Volunteering" aria-label="Email to apply for Child Action Lanka">Email to apply</a>
+      </div>
     </article>
     <article class="card tone-0" id="cord-sri-lanka" data-category="relief-community" data-route="enquire" data-search="CORD Sri Lanka Relief &amp; community Jaffna and Kilinochchi, Northern; Batticaloa, Eastern; Colombo office Jaffna, Kilinochchi and Batticaloa Education, women’s livelihoods, nutrition and water access. English or IT teaching, workshops, livelihood training and communications.">
       <div class="card-meta"><span class="pill">Relief &amp; community</span><span class="route">Enquire</span></div>
-      <h3>CORD Sri Lanka</h3>
+      <h3><a href="./organisation.html?id=cord-sri-lanka">CORD Sri Lanka</a></h3>
       <p class="location">Jaffna, Kilinochchi and Batticaloa</p>
       <p class="overview">Education, women’s livelihoods, nutrition and water access.</p>
       <details>
@@ -130,11 +182,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://cordsrilanka.org.lk/get-involved/" target="_blank" rel="noopener" aria-label="Volunteering page for CORD Sri Lanka">Volunteering page</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=cord-sri-lanka" aria-label="View organisation CORD Sri Lanka">View organisation</a>
+        <a class="card-apply" href="https://cordsrilanka.org.lk/get-involved/" target="_blank" rel="noopener" aria-label="Volunteering page for CORD Sri Lanka">Volunteering page</a>
+      </div>
     </article>
     <article class="card tone-0" id="volunteer-sl-foundation-volunteer-sri-lanka" data-category="relief-community" data-route="apply" data-search="Volunteer SL Foundation / Volunteer Sri Lanka Relief &amp; community Projects across Sri Lanka; Kandy dialysis project; Western contact base Projects across Sri Lanka Community welfare, healthcare and humanitarian projects. Apply for current community activities and project support.">
       <div class="card-meta"><span class="pill">Relief &amp; community</span><span class="route">Apply</span></div>
-      <h3>Volunteer SL Foundation / Volunteer Sri Lanka</h3>
+      <h3><a href="./organisation.html?id=volunteer-sl-foundation-volunteer-sri-lanka">Volunteer SL Foundation / Volunteer Sri Lanka</a></h3>
       <p class="location">Projects across Sri Lanka</p>
       <p class="overview">Community welfare, healthcare and humanitarian projects.</p>
       <details>
@@ -148,11 +203,14 @@
         </dl>
         <a class="source" href="https://volunteersrilanka.lk/" target="_blank" rel="noopener">Organisation website</a>
       </details>
-      <a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSecDEv0iw7vRE2h8613qArnXrharDhyky-JEHW7RXYfxfXkKA/viewform" target="_blank" rel="noopener" aria-label="Volunteer application for Volunteer SL Foundation / Volunteer Sri Lanka">Volunteer application</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=volunteer-sl-foundation-volunteer-sri-lanka" aria-label="View organisation Volunteer SL Foundation / Volunteer Sri Lanka">View organisation</a>
+        <a class="card-apply" href="https://docs.google.com/forms/d/e/1FAIpQLSecDEv0iw7vRE2h8613qArnXrharDhyky-JEHW7RXYfxfXkKA/viewform" target="_blank" rel="noopener" aria-label="Volunteer application for Volunteer SL Foundation / Volunteer Sri Lanka">Volunteer application</a>
+      </div>
     </article>
     <article class="card tone-0" id="act-foundation-sri-lanka" data-category="relief-community" data-route="apply" data-search="ACT Foundation Sri Lanka Relief &amp; community Hatton, Central base; projects across Sri Lanka Hatton base; wider national projects Food, education, water, vision care and animal welfare. Join suitable programmes, fundraising and community service.">
       <div class="card-meta"><span class="pill">Relief &amp; community</span><span class="route">Apply</span></div>
-      <h3>ACT Foundation Sri Lanka</h3>
+      <h3><a href="./organisation.html?id=act-foundation-sri-lanka">ACT Foundation Sri Lanka</a></h3>
       <p class="location">Hatton base; wider national projects</p>
       <p class="overview">Food, education, water, vision care and animal welfare.</p>
       <details>
@@ -166,11 +224,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://www.actfoundation.lk/get-involved" target="_blank" rel="noopener" aria-label="Volunteer application for ACT Foundation Sri Lanka">Volunteer application</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=act-foundation-sri-lanka" aria-label="View organisation ACT Foundation Sri Lanka">View organisation</a>
+        <a class="card-apply" href="https://www.actfoundation.lk/get-involved" target="_blank" rel="noopener" aria-label="Volunteer application for ACT Foundation Sri Lanka">Volunteer application</a>
+      </div>
     </article>
     <article class="card tone-0" id="voice-foundation-sri-lanka" data-category="relief-community" data-route="enquire" data-search="Voice Foundation Sri Lanka Relief &amp; community Multiple Sri Lankan project locations; ask for current centre Multiple project locations Mobile education, elder care, safe housing and disability support. Teaching, outreach, administration and approved centre support.">
       <div class="card-meta"><span class="pill">Relief &amp; community</span><span class="route">Enquire</span></div>
-      <h3>Voice Foundation Sri Lanka</h3>
+      <h3><a href="./organisation.html?id=voice-foundation-sri-lanka">Voice Foundation Sri Lanka</a></h3>
       <p class="location">Multiple project locations</p>
       <p class="overview">Mobile education, elder care, safe housing and disability support.</p>
       <details>
@@ -184,11 +245,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://vforv.org/get-involved/" target="_blank" rel="noopener" aria-label="Volunteering page for Voice Foundation Sri Lanka">Volunteering page</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=voice-foundation-sri-lanka" aria-label="View organisation Voice Foundation Sri Lanka">View organisation</a>
+        <a class="card-apply" href="https://vforv.org/get-involved/" target="_blank" rel="noopener" aria-label="Volunteering page for Voice Foundation Sri Lanka">Volunteering page</a>
+      </div>
     </article>
     <article class="card tone-0" id="jeewana-lanka-development-foundation" data-category="relief-community" data-route="enquire" data-search="Jeewana Lanka Development Foundation Relief &amp; community Sri Lanka; NIMH-linked therapy farm and southern animal-care work Multiple locations Therapy farming, children’s welfare, education and animal care. Enquire about education, farming and animal-care projects.">
       <div class="card-meta"><span class="pill">Relief &amp; community</span><span class="route">Enquire</span></div>
-      <h3>Jeewana Lanka Development Foundation</h3>
+      <h3><a href="./organisation.html?id=jeewana-lanka-development-foundation">Jeewana Lanka Development Foundation</a></h3>
       <p class="location">Multiple locations</p>
       <p class="overview">Therapy farming, children’s welfare, education and animal care.</p>
       <details>
@@ -202,11 +266,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://jeewanalanka.org.lk/get-involved/" target="_blank" rel="noopener" aria-label="Volunteering page for Jeewana Lanka Development Foundation">Volunteering page</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=jeewana-lanka-development-foundation" aria-label="View organisation Jeewana Lanka Development Foundation">View organisation</a>
+        <a class="card-apply" href="https://jeewanalanka.org.lk/get-involved/" target="_blank" rel="noopener" aria-label="Volunteering page for Jeewana Lanka Development Foundation">Volunteering page</a>
+      </div>
     </article>
     <article class="card tone-0" id="peoples-hands" data-category="relief-community" data-route="enquire" data-search="Peoples Hands Relief &amp; community Sri Lankan community projects; district to confirm Project locations require confirmation Food, education, healthcare, livelihoods and clean water. Outreach, fundraising, communications, research and programme assistance.">
       <div class="card-meta"><span class="pill">Relief &amp; community</span><span class="route">Enquire</span></div>
-      <h3>Peoples Hands</h3>
+      <h3><a href="./organisation.html?id=peoples-hands">Peoples Hands</a></h3>
       <p class="location">Project locations require confirmation</p>
       <p class="overview">Food, education, healthcare, livelihoods and clean water.</p>
       <details>
@@ -220,11 +287,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://www.peopleshands.org.lk/volunteer-sri-lanka.html" target="_blank" rel="noopener" aria-label="Volunteering page for Peoples Hands">Volunteering page</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=peoples-hands" aria-label="View organisation Peoples Hands">View organisation</a>
+        <a class="card-apply" href="https://www.peopleshands.org.lk/volunteer-sri-lanka.html" target="_blank" rel="noopener" aria-label="Volunteering page for Peoples Hands">Volunteering page</a>
+      </div>
     </article>
     <article class="card tone-0" id="sahana" data-category="relief-community" data-route="apply" data-search="SAHANA Relief &amp; community Cases across Sri Lanka; confirm case location Cases across Sri Lanka A giving platform supporting vulnerable individuals and families. Register to help connect community needs with assistance.">
       <div class="card-meta"><span class="pill">Relief &amp; community</span><span class="route">Apply</span></div>
-      <h3>SAHANA</h3>
+      <h3><a href="./organisation.html?id=sahana">SAHANA</a></h3>
       <p class="location">Cases across Sri Lanka</p>
       <p class="overview">A giving platform supporting vulnerable individuals and families.</p>
       <details>
@@ -238,11 +308,14 @@
         </dl>
         <a class="source" href="https://sahanapeople.com/" target="_blank" rel="noopener">Organisation website</a>
       </details>
-      <a class="cta" href="https://sahanapeople.com/volunteer" target="_blank" rel="noopener" aria-label="Volunteer application for SAHANA">Volunteer application</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=sahana" aria-label="View organisation SAHANA">View organisation</a>
+        <a class="card-apply" href="https://sahanapeople.com/volunteer" target="_blank" rel="noopener" aria-label="Volunteer application for SAHANA">Volunteer application</a>
+      </div>
     </article>
     <article class="card tone-0" id="gamindi-foundation" data-category="relief-community" data-route="enquire" data-search="Gamindi Foundation Relief &amp; community Kolambagama, Kurunegala, North Western; Colombo office Kurunegala; Colombo office Invites donors and skilled partners for development work. Enquire about education, healthcare and project-support roles.">
       <div class="card-meta"><span class="pill">Relief &amp; community</span><span class="route">Enquire</span></div>
-      <h3>Gamindi Foundation</h3>
+      <h3><a href="./organisation.html?id=gamindi-foundation">Gamindi Foundation</a></h3>
       <p class="location">Kurunegala; Colombo office</p>
       <p class="overview">Invites donors and skilled partners for development work.</p>
       <details>
@@ -256,11 +329,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://gamindifoundation.org/" target="_blank" rel="noopener" aria-label="Enquire on website for Gamindi Foundation">Enquire on website</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=gamindi-foundation" aria-label="View organisation Gamindi Foundation">View organisation</a>
+        <a class="card-apply" href="https://gamindifoundation.org/" target="_blank" rel="noopener" aria-label="Enquire on website for Gamindi Foundation">Enquire on website</a>
+      </div>
     </article>
     <article class="card tone-0" id="caritas-sri-lanka-sedec" data-category="relief-community" data-route="apply" data-search="Caritas Sri Lanka / SEDEC Relief &amp; community Sri Lanka network; assignment district to confirm National network A faith-based humanitarian and development organisation. Apply for available community and programme roles.">
       <div class="card-meta"><span class="pill">Relief &amp; community</span><span class="route">Apply</span></div>
-      <h3>Caritas Sri Lanka / SEDEC</h3>
+      <h3><a href="./organisation.html?id=caritas-sri-lanka-sedec">Caritas Sri Lanka / SEDEC</a></h3>
       <p class="location">National network</p>
       <p class="overview">A faith-based humanitarian and development organisation.</p>
       <details>
@@ -274,11 +350,14 @@
         </dl>
         <a class="source" href="https://caritaslk.org/" target="_blank" rel="noopener">Organisation website</a>
       </details>
-      <a class="cta" href="https://caritaslk.org/en/careers/applications/" target="_blank" rel="noopener" aria-label="Volunteer application for Caritas Sri Lanka / SEDEC">Volunteer application</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=caritas-sri-lanka-sedec" aria-label="View organisation Caritas Sri Lanka / SEDEC">View organisation</a>
+        <a class="card-apply" href="https://caritaslk.org/en/careers/applications/" target="_blank" rel="noopener" aria-label="Volunteer application for Caritas Sri Lanka / SEDEC">Volunteer application</a>
+      </div>
     </article>
     <article class="card tone-1" id="tea-leaf-trust-tea-leaf-vision" data-category="education-youth" data-route="enquire" data-search="Tea Leaf Trust / Tea Leaf Vision Education &amp; youth Maskeliya, Nuwara Eliya and Talawakelle, Central Central Province tea-estate communities English, employability and personal-development education. Conversational English, mentoring, IT support and fundraising.">
       <div class="card-meta"><span class="pill">Education &amp; youth</span><span class="route">Enquire</span></div>
-      <h3>Tea Leaf Trust / Tea Leaf Vision</h3>
+      <h3><a href="./organisation.html?id=tea-leaf-trust-tea-leaf-vision">Tea Leaf Trust / Tea Leaf Vision</a></h3>
       <p class="location">Central Province tea-estate communities</p>
       <p class="overview">English, employability and personal-development education.</p>
       <details>
@@ -292,11 +371,14 @@
         </dl>
         <a class="source" href="https://tealeaftrust.com/donate/" target="_blank" rel="noopener">Organisation website</a>
       </details>
-      <a class="cta" href="https://tealeaftrust.com/volunteer/" target="_blank" rel="noopener" aria-label="Volunteering page for Tea Leaf Trust / Tea Leaf Vision">Volunteering page</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=tea-leaf-trust-tea-leaf-vision" aria-label="View organisation Tea Leaf Trust / Tea Leaf Vision">View organisation</a>
+        <a class="card-apply" href="https://tealeaftrust.com/volunteer/" target="_blank" rel="noopener" aria-label="Volunteering page for Tea Leaf Trust / Tea Leaf Vision">Volunteering page</a>
+      </div>
     </article>
     <article class="card tone-1" id="ocean-stars-lanka-ocean-stars-trust" data-category="education-youth" data-route="enquire" data-search="Ocean Stars Lanka / Ocean Stars Trust Education &amp; youth Batticaloa and Trincomalee, Eastern; Kilinochchi, Northern; Colombo; Yatiyantota, Sabaragamuwa Mainly Eastern Province; additional projects elsewhere Preschools, child sponsorship, teacher development and livelihoods. Arranged educational visits and programme support.">
       <div class="card-meta"><span class="pill">Education &amp; youth</span><span class="route">Enquire</span></div>
-      <h3>Ocean Stars Lanka / Ocean Stars Trust</h3>
+      <h3><a href="./organisation.html?id=ocean-stars-lanka-ocean-stars-trust">Ocean Stars Lanka / Ocean Stars Trust</a></h3>
       <p class="location">Mainly Eastern Province; additional projects elsewhere</p>
       <p class="overview">Preschools, child sponsorship, teacher development and livelihoods.</p>
       <details>
@@ -310,11 +392,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://oceanstarssrilanka.lk/contact-us/" target="_blank" rel="noopener" aria-label="Contact the team for Ocean Stars Lanka / Ocean Stars Trust">Contact the team</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=ocean-stars-lanka-ocean-stars-trust" aria-label="View organisation Ocean Stars Lanka / Ocean Stars Trust">View organisation</a>
+        <a class="card-apply" href="https://oceanstarssrilanka.lk/contact-us/" target="_blank" rel="noopener" aria-label="Contact the team for Ocean Stars Lanka / Ocean Stars Trust">Contact the team</a>
+      </div>
     </article>
     <article class="card tone-1" id="chelvanayakam-memorial-trust" data-category="education-youth" data-route="enquire" data-search="Chelvanayakam Memorial Trust Education &amp; youth Jaffna, Northern; wider Sri Lankan community work Jaffna and Northern communities Education, youth development, women’s empowerment and peacebuilding. Enquire about community and youth programmes.">
       <div class="card-meta"><span class="pill">Education &amp; youth</span><span class="route">Enquire</span></div>
-      <h3>Chelvanayakam Memorial Trust</h3>
+      <h3><a href="./organisation.html?id=chelvanayakam-memorial-trust">Chelvanayakam Memorial Trust</a></h3>
       <p class="location">Jaffna and Northern communities</p>
       <p class="overview">Education, youth development, women’s empowerment and peacebuilding.</p>
       <details>
@@ -328,11 +413,14 @@
         </dl>
         <a class="source" href="https://www.chelvatrust.org/" target="_blank" rel="noopener">Organisation website</a>
       </details>
-      <a class="cta" href="https://www.chelvatrust.org/contactus" target="_blank" rel="noopener" aria-label="Contact the team for Chelvanayakam Memorial Trust">Contact the team</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=chelvanayakam-memorial-trust" aria-label="View organisation Chelvanayakam Memorial Trust">View organisation</a>
+        <a class="card-apply" href="https://www.chelvatrust.org/contactus" target="_blank" rel="noopener" aria-label="Contact the team for Chelvanayakam Memorial Trust">Contact the team</a>
+      </div>
     </article>
     <article class="card tone-1" id="save-a-life" data-category="education-youth" data-route="apply" data-search="Save a Life Education &amp; youth Jaffna, Northern base; wider Sri Lankan projects Jaffna base; wider projects Youth-led climate action, health promotion and education. Environmental activities, awareness campaigns and community projects.">
       <div class="card-meta"><span class="pill">Education &amp; youth</span><span class="route">Apply</span></div>
-      <h3>Save a Life</h3>
+      <h3><a href="./organisation.html?id=save-a-life">Save a Life</a></h3>
       <p class="location">Jaffna base; wider projects</p>
       <p class="overview">Youth-led climate action, health promotion and education.</p>
       <details>
@@ -346,11 +434,14 @@
         </dl>
         <a class="source" href="https://www.savealife.ngo/get-involved" target="_blank" rel="noopener">Organisation website</a>
       </details>
-      <a class="cta" href="https://www.savealife.ngo/get-involved/volunteer" target="_blank" rel="noopener" aria-label="Volunteer application for Save a Life">Volunteer application</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=save-a-life" aria-label="View organisation Save a Life">View organisation</a>
+        <a class="card-apply" href="https://www.savealife.ngo/get-involved/volunteer" target="_blank" rel="noopener" aria-label="Volunteer application for Save a Life">Volunteer application</a>
+      </div>
     </article>
     <article class="card tone-1" id="educate-lanka-foundation" data-category="education-youth" data-route="enquire" data-search="Educate Lanka Foundation Education &amp; youth Sri Lanka; Kandy operations address appears on development site Sri Lankan student-support programmes Helps young people access education and development opportunities. Ask about current mentoring, fundraising and support roles; intake needs verification.">
       <div class="card-meta"><span class="pill">Education &amp; youth</span><span class="route">Enquire</span></div>
-      <h3>Educate Lanka Foundation</h3>
+      <h3><a href="./organisation.html?id=educate-lanka-foundation">Educate Lanka Foundation</a></h3>
       <p class="location">Sri Lankan student-support programmes</p>
       <p class="overview">Helps young people access education and development opportunities.</p>
       <details>
@@ -364,11 +455,14 @@
         </dl>
         <a class="source" href="https://educatelanka.org/" target="_blank" rel="noopener">Organisation website</a>
       </details>
-      <a class="cta" href="mailto:info@educatelanka.org?subject=Volunteer%20enquiry" aria-label="Email to enquire for Educate Lanka Foundation">Email to enquire</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=educate-lanka-foundation" aria-label="View organisation Educate Lanka Foundation">View organisation</a>
+        <a class="card-apply" href="mailto:info@educatelanka.org?subject=Volunteer%20enquiry" aria-label="Email to enquire for Educate Lanka Foundation">Email to enquire</a>
+      </div>
     </article>
     <article class="card tone-1" id="candleaid-lanka" data-category="education-youth" data-route="enquire" data-search="CandleAid Lanka Education &amp; youth Moratuwa historical base; remote Talkmate programme Remote programmes and community projects Education and selected humanitarian support. English conversation through its Talkmate programme; confirm availability following downsizing announcements.">
       <div class="card-meta"><span class="pill">Education &amp; youth</span><span class="route">Enquire</span></div>
-      <h3>CandleAid Lanka</h3>
+      <h3><a href="./organisation.html?id=candleaid-lanka">CandleAid Lanka</a></h3>
       <p class="location">Remote programmes and community projects</p>
       <p class="overview">Education and selected humanitarian support.</p>
       <details>
@@ -382,11 +476,14 @@
         </dl>
         <a class="source" href="https://www.candleaid.org/donate" target="_blank" rel="noopener">Organisation website</a>
       </details>
-      <a class="cta" href="https://www.candleaid.org/english-programme" target="_blank" rel="noopener" aria-label="Volunteering page for CandleAid Lanka">Volunteering page</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=candleaid-lanka" aria-label="View organisation CandleAid Lanka">View organisation</a>
+        <a class="card-apply" href="https://www.candleaid.org/english-programme" target="_blank" rel="noopener" aria-label="Volunteering page for CandleAid Lanka">Volunteering page</a>
+      </div>
     </article>
     <article class="card tone-1" id="lanka-hope-partners" data-category="education-youth" data-route="enquire" data-search="Lanka Hope Partners Education &amp; youth Sri Lankan Hope Center work; Norton Bridge, Central mentioned Sri Lankan education projects, including Norton Bridge Christian nonprofit supporting education and families. Tutoring, creative activities, events and qualified medical support.">
       <div class="card-meta"><span class="pill">Education &amp; youth</span><span class="route">Enquire</span></div>
-      <h3>Lanka Hope Partners</h3>
+      <h3><a href="./organisation.html?id=lanka-hope-partners">Lanka Hope Partners</a></h3>
       <p class="location">Sri Lankan education projects, including Norton Bridge</p>
       <p class="overview">Christian nonprofit supporting education and families.</p>
       <details>
@@ -400,11 +497,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://hopepartners.lk/get-involved/" target="_blank" rel="noopener" aria-label="Volunteering page for Lanka Hope Partners">Volunteering page</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=lanka-hope-partners" aria-label="View organisation Lanka Hope Partners">View organisation</a>
+        <a class="card-apply" href="https://hopepartners.lk/get-involved/" target="_blank" rel="noopener" aria-label="Volunteering page for Lanka Hope Partners">Volunteering page</a>
+      </div>
     </article>
     <article class="card tone-1" id="vithu-trust-fund" data-category="education-youth" data-route="enquire" data-search="Vithu Trust Fund Education &amp; youth Sri Lanka; current project district to confirm Project locations require confirmation Children’s welfare, poverty relief and community assistance. Contact the organisation for specific current duties.">
       <div class="card-meta"><span class="pill">Education &amp; youth</span><span class="route">Enquire</span></div>
-      <h3>Vithu Trust Fund</h3>
+      <h3><a href="./organisation.html?id=vithu-trust-fund">Vithu Trust Fund</a></h3>
       <p class="location">Project locations require confirmation</p>
       <p class="overview">Children’s welfare, poverty relief and community assistance.</p>
       <details>
@@ -418,11 +518,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://vithu.org/" target="_blank" rel="noopener" aria-label="Enquire on website for Vithu Trust Fund">Enquire on website</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=vithu-trust-fund" aria-label="View organisation Vithu Trust Fund">View organisation</a>
+        <a class="card-apply" href="https://vithu.org/" target="_blank" rel="noopener" aria-label="Enquire on website for Vithu Trust Fund">Enquire on website</a>
+      </div>
     </article>
     <article class="card tone-1" id="sed-trust" data-category="education-youth" data-route="enquire" data-search="SED Trust Education &amp; youth Sri Lanka; district to confirm Project locations require confirmation Education, health, livelihoods, disability support and gender equality. Enquire about available community programmes.">
       <div class="card-meta"><span class="pill">Education &amp; youth</span><span class="route">Enquire</span></div>
-      <h3>SED Trust</h3>
+      <h3><a href="./organisation.html?id=sed-trust">SED Trust</a></h3>
       <p class="location">Project locations require confirmation</p>
       <p class="overview">Education, health, livelihoods, disability support and gender equality.</p>
       <details>
@@ -436,11 +539,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://sedtrust.lk/" target="_blank" rel="noopener" aria-label="Enquire on website for SED Trust">Enquire on website</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=sed-trust" aria-label="View organisation SED Trust">View organisation</a>
+        <a class="card-apply" href="https://sedtrust.lk/" target="_blank" rel="noopener" aria-label="Enquire on website for SED Trust">Enquire on website</a>
+      </div>
     </article>
     <article class="card tone-2" id="no-hungry-kids" data-category="food-nutrition" data-route="enquire" data-search="No Hungry Kids Food &amp; nutrition Colombo volunteer/donation contact; beneficiary locations to confirm Colombo volunteer contact; beneficiary locations vary Volunteer-led support addressing children’s food needs. Contact the team about food-support activities and local assistance.">
       <div class="card-meta"><span class="pill">Food &amp; nutrition</span><span class="route">Enquire</span></div>
-      <h3>No Hungry Kids</h3>
+      <h3><a href="./organisation.html?id=no-hungry-kids">No Hungry Kids</a></h3>
       <p class="location">Colombo volunteer contact; beneficiary locations vary</p>
       <p class="overview">Volunteer-led support addressing children’s food needs.</p>
       <details>
@@ -454,11 +560,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://nohungrykidsproject.org/" target="_blank" rel="noopener" aria-label="Enquire on website for No Hungry Kids">Enquire on website</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=no-hungry-kids" aria-label="View organisation No Hungry Kids">View organisation</a>
+        <a class="card-apply" href="https://nohungrykidsproject.org/" target="_blank" rel="noopener" aria-label="Enquire on website for No Hungry Kids">Enquire on website</a>
+      </div>
     </article>
     <article class="card tone-3" id="indira-cancer-trust" data-category="health-cancer" data-route="apply" data-search="Indira Cancer Trust Health &amp; cancer Maharagama, Western; patients from across Sri Lanka Maharagama; supports patients nationwide Practical, educational and emotional assistance for patients and families. Creative sessions, teaching, day volunteering, administration and virtual support.">
       <div class="card-meta"><span class="pill">Health &amp; cancer</span><span class="route">Apply</span></div>
-      <h3>Indira Cancer Trust</h3>
+      <h3><a href="./organisation.html?id=indira-cancer-trust">Indira Cancer Trust</a></h3>
       <p class="location">Maharagama; supports patients nationwide</p>
       <p class="overview">Practical, educational and emotional assistance for patients and families.</p>
       <details>
@@ -472,11 +581,14 @@
         </dl>
         <a class="source" href="https://indiracancertrust.org/" target="_blank" rel="noopener">Organisation website</a>
       </details>
-      <a class="cta" href="https://indiracancertrust.org/volunteer-with-us/" target="_blank" rel="noopener" aria-label="Volunteer application for Indira Cancer Trust">Volunteer application</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=indira-cancer-trust" aria-label="View organisation Indira Cancer Trust">View organisation</a>
+        <a class="card-apply" href="https://indiracancertrust.org/volunteer-with-us/" target="_blank" rel="noopener" aria-label="Volunteer application for Indira Cancer Trust">Volunteer application</a>
+      </div>
     </article>
     <article class="card tone-3" id="sri-lanka-cancer-society" data-category="health-cancer" data-route="enquire" data-search="Sri Lanka Cancer Society Health &amp; cancer Colombo and Maharagama, Western; wider patient support Colombo and Maharagama Accommodation, hospice care, patient assistance and awareness. Public education, professional assistance and approved patient-support activities.">
       <div class="card-meta"><span class="pill">Health &amp; cancer</span><span class="route">Enquire</span></div>
-      <h3>Sri Lanka Cancer Society</h3>
+      <h3><a href="./organisation.html?id=sri-lanka-cancer-society">Sri Lanka Cancer Society</a></h3>
       <p class="location">Colombo and Maharagama</p>
       <p class="overview">Accommodation, hospice care, patient assistance and awareness.</p>
       <details>
@@ -490,11 +602,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://www.slcs.lk/help/" target="_blank" rel="noopener" aria-label="Volunteering page for Sri Lanka Cancer Society">Volunteering page</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=sri-lanka-cancer-society" aria-label="View organisation Sri Lanka Cancer Society">View organisation</a>
+        <a class="card-apply" href="https://www.slcs.lk/help/" target="_blank" rel="noopener" aria-label="Volunteering page for Sri Lanka Cancer Society">Volunteering page</a>
+      </div>
     </article>
     <article class="card tone-3" id="cancer-care-association-ipm-matara" data-category="health-cancer" data-route="enquire" data-search="Cancer Care Association / IPM Matara Health &amp; cancer Matara, Southern Matara Free hospice and palliative support. Qualified healthcare roles and approved practical support.">
       <div class="card-meta"><span class="pill">Health &amp; cancer</span><span class="route">Enquire</span></div>
-      <h3>Cancer Care Association / IPM Matara</h3>
+      <h3><a href="./organisation.html?id=cancer-care-association-ipm-matara">Cancer Care Association / IPM Matara</a></h3>
       <p class="location">Matara</p>
       <p class="overview">Free hospice and palliative support.</p>
       <details>
@@ -508,11 +623,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://ipm.lk/support" target="_blank" rel="noopener" aria-label="Volunteering page for Cancer Care Association / IPM Matara">Volunteering page</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=cancer-care-association-ipm-matara" aria-label="View organisation Cancer Care Association / IPM Matara">View organisation</a>
+        <a class="card-apply" href="https://ipm.lk/support" target="_blank" rel="noopener" aria-label="Volunteering page for Cancer Care Association / IPM Matara">Volunteering page</a>
+      </div>
     </article>
     <article class="card tone-3" id="ccc-foundation" data-category="health-cancer" data-route="enquire" data-search="CCC Foundation Health &amp; cancer Sri Lanka; exact volunteer facility to confirm Sri Lanka; placement location to confirm Cancer-care and mental-wellbeing initiatives. Ask about current non-clinical, fundraising and programme roles.">
       <div class="card-meta"><span class="pill">Health &amp; cancer</span><span class="route">Enquire</span></div>
-      <h3>CCC Foundation</h3>
+      <h3><a href="./organisation.html?id=ccc-foundation">CCC Foundation</a></h3>
       <p class="location">Sri Lanka; placement location to confirm</p>
       <p class="overview">Cancer-care and mental-wellbeing initiatives.</p>
       <details>
@@ -526,11 +644,14 @@
         </dl>
         <a class="source" href="https://cccfoundationsl.lk/" target="_blank" rel="noopener">Organisation website</a>
       </details>
-      <a class="cta" href="https://cccfoundationsl.lk/contact-us/" target="_blank" rel="noopener" aria-label="Contact the team for CCC Foundation">Contact the team</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=ccc-foundation" aria-label="View organisation CCC Foundation">View organisation</a>
+        <a class="card-apply" href="https://cccfoundationsl.lk/contact-us/" target="_blank" rel="noopener" aria-label="Contact the team for CCC Foundation">Contact the team</a>
+      </div>
     </article>
     <article class="card tone-3" id="cancer-care-welfare-foundation-suwamansala" data-category="health-cancer" data-route="enquire" data-search="Cancer Care Welfare Foundation / Suwamansala Health &amp; cancer Maharagama, Western Maharagama Accommodation and practical support during treatment. Enquire about current intake; being volunteer-driven does not guarantee vacancies.">
       <div class="card-meta"><span class="pill">Health &amp; cancer</span><span class="route">Enquire</span></div>
-      <h3>Cancer Care Welfare Foundation / Suwamansala</h3>
+      <h3><a href="./organisation.html?id=cancer-care-welfare-foundation-suwamansala">Cancer Care Welfare Foundation / Suwamansala</a></h3>
       <p class="location">Maharagama</p>
       <p class="overview">Accommodation and practical support during treatment.</p>
       <details>
@@ -544,11 +665,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://ccwf.lk/" target="_blank" rel="noopener" aria-label="Enquire on website for Cancer Care Welfare Foundation / Suwamansala">Enquire on website</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=cancer-care-welfare-foundation-suwamansala" aria-label="View organisation Cancer Care Welfare Foundation / Suwamansala">View organisation</a>
+        <a class="card-apply" href="https://ccwf.lk/" target="_blank" rel="noopener" aria-label="Enquire on website for Cancer Care Welfare Foundation / Suwamansala">Enquire on website</a>
+      </div>
     </article>
     <article class="card tone-4" id="helpage-sri-lanka" data-category="elders-disability" data-route="enquire" data-search="HelpAge Sri Lanka Elders &amp; disability Ratmalana, Western contact; services across Sri Lanka Ratmalana base; national services Eye care, medical outreach, mobility assistance and welfare. Ask about school fundraising, events and approved community activities.">
       <div class="card-meta"><span class="pill">Elders &amp; disability</span><span class="route">Enquire</span></div>
-      <h3>HelpAge Sri Lanka</h3>
+      <h3><a href="./organisation.html?id=helpage-sri-lanka">HelpAge Sri Lanka</a></h3>
       <p class="location">Ratmalana base; national services</p>
       <p class="overview">Eye care, medical outreach, mobility assistance and welfare.</p>
       <details>
@@ -562,11 +686,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://helpage.lk/" target="_blank" rel="noopener" aria-label="Enquire on website for HelpAge Sri Lanka">Enquire on website</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=helpage-sri-lanka" aria-label="View organisation HelpAge Sri Lanka">View organisation</a>
+        <a class="card-apply" href="https://helpage.lk/" target="_blank" rel="noopener" aria-label="Enquire on website for HelpAge Sri Lanka">Enquire on website</a>
+      </div>
     </article>
     <article class="card tone-4" id="prithipura-communities" data-category="elders-disability" data-route="enquire" data-search="Prithipura Communities Elders &amp; disability Four Sri Lankan sites: Infants Home, Cotagala School, Anandapura and Asokapura; confirm district Four residential, school and farm sites Homes, education and supported work for people with disabilities. Apply for suitable support roles; placement and commitment requirements vary.">
       <div class="card-meta"><span class="pill">Elders &amp; disability</span><span class="route">Enquire</span></div>
-      <h3>Prithipura Communities</h3>
+      <h3><a href="./organisation.html?id=prithipura-communities">Prithipura Communities</a></h3>
       <p class="location">Four residential, school and farm sites</p>
       <p class="overview">Homes, education and supported work for people with disabilities.</p>
       <details>
@@ -580,11 +707,14 @@
         </dl>
         <a class="source" href="https://www.prithipura.org/" target="_blank" rel="noopener">Organisation website</a>
       </details>
-      <a class="cta" href="https://www.prithipura.org/volunteer" target="_blank" rel="noopener" aria-label="Volunteering page for Prithipura Communities">Volunteering page</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=prithipura-communities" aria-label="View organisation Prithipura Communities">View organisation</a>
+        <a class="card-apply" href="https://www.prithipura.org/volunteer" target="_blank" rel="noopener" aria-label="Volunteering page for Prithipura Communities">Volunteering page</a>
+      </div>
     </article>
     <article class="card tone-4" id="cfs-prithipura-home" data-category="elders-disability" data-route="enquire" data-search="CFS Prithipura Home Elders &amp; disability Sri Lanka; confirm home location with team Confirm location directly Disability care supported through donations and volunteer time. Arrange approved assistance through its team.">
       <div class="card-meta"><span class="pill">Elders &amp; disability</span><span class="route">Enquire</span></div>
-      <h3>CFS Prithipura Home</h3>
+      <h3><a href="./organisation.html?id=cfs-prithipura-home">CFS Prithipura Home</a></h3>
       <p class="location">Confirm location directly</p>
       <p class="overview">Disability care supported through donations and volunteer time.</p>
       <details>
@@ -598,11 +728,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://cfsprithipurahome.com/support-us" target="_blank" rel="noopener" aria-label="Volunteering page for CFS Prithipura Home">Volunteering page</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=cfs-prithipura-home" aria-label="View organisation CFS Prithipura Home">View organisation</a>
+        <a class="card-apply" href="https://cfsprithipurahome.com/support-us" target="_blank" rel="noopener" aria-label="Volunteering page for CFS Prithipura Home">Volunteering page</a>
+      </div>
     </article>
     <article class="card tone-4" id="centre-for-handicapped" data-category="elders-disability" data-route="enquire" data-search="Centre for Handicapped Elders &amp; disability Kundasale near Kandy, Central; serves wider Sri Lanka Kundasale, near Kandy Prosthetic limbs, orthotics and rehabilitation. Individual support and skilled partnerships; clinical and workshop duties require appropriate skills.">
       <div class="card-meta"><span class="pill">Elders &amp; disability</span><span class="route">Enquire</span></div>
-      <h3>Centre for Handicapped</h3>
+      <h3><a href="./organisation.html?id=centre-for-handicapped">Centre for Handicapped</a></h3>
       <p class="location">Kundasale, near Kandy</p>
       <p class="overview">Prosthetic limbs, orthotics and rehabilitation.</p>
       <details>
@@ -616,11 +749,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://cfh.lk/contact/" target="_blank" rel="noopener" aria-label="Enquire on website for Centre for Handicapped">Enquire on website</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=centre-for-handicapped" aria-label="View organisation Centre for Handicapped">View organisation</a>
+        <a class="card-apply" href="https://cfh.lk/contact/" target="_blank" rel="noopener" aria-label="Enquire on website for Centre for Handicapped">Enquire on website</a>
+      </div>
     </article>
     <article class="card tone-4" id="richard-foundation" data-category="elders-disability" data-route="enquire" data-search="Richard Foundation Elders &amp; disability Sri Lanka; district to confirm Confirm current project location Disability-related assistance and awareness. Office work, events, camps and awareness activities.">
       <div class="card-meta"><span class="pill">Elders &amp; disability</span><span class="route">Enquire</span></div>
-      <h3>Richard Foundation</h3>
+      <h3><a href="./organisation.html?id=richard-foundation">Richard Foundation</a></h3>
       <p class="location">Confirm current project location</p>
       <p class="overview">Disability-related assistance and awareness.</p>
       <details>
@@ -634,11 +770,14 @@
         </dl>
         <a class="source" href="https://richardfoundation.lk/" target="_blank" rel="noopener">Organisation website</a>
       </details>
-      <a class="cta" href="https://richardfoundation.lk/volunteer-with-us/" target="_blank" rel="noopener" aria-label="Volunteering page for Richard Foundation">Volunteering page</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=richard-foundation" aria-label="View organisation Richard Foundation">View organisation</a>
+        <a class="card-apply" href="https://richardfoundation.lk/volunteer-with-us/" target="_blank" rel="noopener" aria-label="Volunteering page for Richard Foundation">Volunteering page</a>
+      </div>
     </article>
     <article class="card tone-4" id="ease-foundation" data-category="elders-disability" data-route="enquire" data-search="EASE Foundation Elders &amp; disability Battaramulla, Western education centre Battaramulla Autism-focused educational services. Office assistance, communications and other approved roles.">
       <div class="card-meta"><span class="pill">Elders &amp; disability</span><span class="route">Enquire</span></div>
-      <h3>EASE Foundation</h3>
+      <h3><a href="./organisation.html?id=ease-foundation">EASE Foundation</a></h3>
       <p class="location">Battaramulla</p>
       <p class="overview">Autism-focused educational services.</p>
       <details>
@@ -652,11 +791,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://www.easesrilanka.org/how-to-help/donate" target="_blank" rel="noopener" aria-label="Enquire on website for EASE Foundation">Enquire on website</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=ease-foundation" aria-label="View organisation EASE Foundation">View organisation</a>
+        <a class="card-apply" href="https://www.easesrilanka.org/how-to-help/donate" target="_blank" rel="noopener" aria-label="Enquire on website for EASE Foundation">Enquire on website</a>
+      </div>
     </article>
     <article class="card tone-4" id="wish-foundation" data-category="elders-disability" data-route="enquire" data-search="WISH Foundation Elders &amp; disability Sri Lanka outreach; centre/district to confirm Outreach locations vary Hearing care, vision care, therapy and screening. Enquire about outreach and programme assistance; specialist duties require qualifications.">
       <div class="card-meta"><span class="pill">Elders &amp; disability</span><span class="route">Enquire</span></div>
-      <h3>WISH Foundation</h3>
+      <h3><a href="./organisation.html?id=wish-foundation">WISH Foundation</a></h3>
       <p class="location">Outreach locations vary</p>
       <p class="overview">Hearing care, vision care, therapy and screening.</p>
       <details>
@@ -670,11 +812,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://wishfoundation.lk/donate" target="_blank" rel="noopener" aria-label="Enquire on website for WISH Foundation">Enquire on website</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=wish-foundation" aria-label="View organisation WISH Foundation">View organisation</a>
+        <a class="card-apply" href="https://wishfoundation.lk/donate" target="_blank" rel="noopener" aria-label="Enquire on website for WISH Foundation">Enquire on website</a>
+      </div>
     </article>
     <article class="card tone-0" id="centre-for-women-development" data-category="women-protection" data-route="enquire" data-search="Centre for Women &amp; Development Women &amp; protection Jaffna and Northern Sri Lanka Jaffna and Northern Sri Lanka Women’s and children’s development and empowerment. Offer relevant skills; ask about research, communications and programme support.">
       <div class="card-meta"><span class="pill">Women &amp; protection</span><span class="route">Enquire</span></div>
-      <h3>Centre for Women &amp; Development</h3>
+      <h3><a href="./organisation.html?id=centre-for-women-development">Centre for Women &amp; Development</a></h3>
       <p class="location">Jaffna and Northern Sri Lanka</p>
       <p class="overview">Women’s and children’s development and empowerment.</p>
       <details>
@@ -688,11 +833,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://www.cwdjaffna.org/support-us/" target="_blank" rel="noopener" aria-label="Volunteering page for Centre for Women &amp; Development">Volunteering page</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=centre-for-women-development" aria-label="View organisation Centre for Women &amp; Development">View organisation</a>
+        <a class="card-apply" href="https://www.cwdjaffna.org/support-us/" target="_blank" rel="noopener" aria-label="Volunteering page for Centre for Women &amp; Development">Volunteering page</a>
+      </div>
     </article>
     <article class="card tone-0" id="sisters-at-law" data-category="women-protection" data-route="enquire" data-search="Sisters at Law Women &amp; protection Sri Lanka; volunteer location to confirm Sri Lankan programmes; location to confirm Legal support, shelters and empowerment activities. Contact the team about suitable roles; legal work requires qualifications.">
       <div class="card-meta"><span class="pill">Women &amp; protection</span><span class="route">Enquire</span></div>
-      <h3>Sisters at Law</h3>
+      <h3><a href="./organisation.html?id=sisters-at-law">Sisters at Law</a></h3>
       <p class="location">Sri Lankan programmes; location to confirm</p>
       <p class="overview">Legal support, shelters and empowerment activities.</p>
       <details>
@@ -706,11 +854,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://sistersatlaw.org/support-us/donate/" target="_blank" rel="noopener" aria-label="Enquire on website for Sisters at Law">Enquire on website</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=sisters-at-law" aria-label="View organisation Sisters at Law">View organisation</a>
+        <a class="card-apply" href="https://sistersatlaw.org/support-us/donate/" target="_blank" rel="noopener" aria-label="Enquire on website for Sisters at Law">Enquire on website</a>
+      </div>
     </article>
     <article class="card tone-0" id="stop-child-cruelty-trust" data-category="women-protection" data-route="enquire" data-search="Stop Child Cruelty Trust Women &amp; protection Colombo, Western office; wider Sri Lankan advocacy Colombo base; national advocacy Child-protection advocacy and support. Awareness, fundraising and approved campaign activities.">
       <div class="card-meta"><span class="pill">Women &amp; protection</span><span class="route">Enquire</span></div>
-      <h3>Stop Child Cruelty Trust</h3>
+      <h3><a href="./organisation.html?id=stop-child-cruelty-trust">Stop Child Cruelty Trust</a></h3>
       <p class="location">Colombo base; national advocacy</p>
       <p class="overview">Child-protection advocacy and support.</p>
       <details>
@@ -724,11 +875,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://stopchildcruelty.com/support-us/" target="_blank" rel="noopener" aria-label="Volunteering page for Stop Child Cruelty Trust">Volunteering page</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=stop-child-cruelty-trust" aria-label="View organisation Stop Child Cruelty Trust">View organisation</a>
+        <a class="card-apply" href="https://stopchildcruelty.com/support-us/" target="_blank" rel="noopener" aria-label="Volunteering page for Stop Child Cruelty Trust">Volunteering page</a>
+      </div>
     </article>
     <article class="card tone-0" id="child-protection-force" data-category="women-protection" data-route="enquire" data-search="Child Protection Force Women &amp; protection Pelawatte, Battaramulla, Western contact Battaramulla contact base Child-protection services and advocacy. Volunteer or fundraise through the organisation; duties require confirmation.">
       <div class="card-meta"><span class="pill">Women &amp; protection</span><span class="route">Enquire</span></div>
-      <h3>Child Protection Force</h3>
+      <h3><a href="./organisation.html?id=child-protection-force">Child Protection Force</a></h3>
       <p class="location">Battaramulla contact base</p>
       <p class="overview">Child-protection services and advocacy.</p>
       <details>
@@ -742,11 +896,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://www.childprotectionforce.org/donate.html" target="_blank" rel="noopener" aria-label="Volunteering page for Child Protection Force">Volunteering page</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=child-protection-force" aria-label="View organisation Child Protection Force">View organisation</a>
+        <a class="card-apply" href="https://www.childprotectionforce.org/donate.html" target="_blank" rel="noopener" aria-label="Volunteering page for Child Protection Force">Volunteering page</a>
+      </div>
     </article>
     <article class="card tone-0" id="women-s-education-research-centre" data-category="women-protection" data-route="enquire" data-search="Women&#x27;s Education &amp; Research Centre Women &amp; protection Sri Lanka; placement location to confirm Placement arrangements vary Gender-focused research and advocacy. Research and NGO support, including some virtual arrangements; internships often require higher education.">
       <div class="card-meta"><span class="pill">Women &amp; protection</span><span class="route">Enquire</span></div>
-      <h3>Women&#x27;s Education &amp; Research Centre</h3>
+      <h3><a href="./organisation.html?id=women-s-education-research-centre">Women&#x27;s Education &amp; Research Centre</a></h3>
       <p class="location">Placement arrangements vary</p>
       <p class="overview">Gender-focused research and advocacy.</p>
       <details>
@@ -760,11 +917,14 @@
         </dl>
         <a class="source" href="https://www.wercsl.org/" target="_blank" rel="noopener">Organisation website</a>
       </details>
-      <a class="cta" href="https://www.wercsl.org/volunteers-and-internships/" target="_blank" rel="noopener" aria-label="Volunteering page for Women&#x27;s Education &amp; Research Centre">Volunteering page</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=women-s-education-research-centre" aria-label="View organisation Women&#x27;s Education &amp; Research Centre">View organisation</a>
+        <a class="card-apply" href="https://www.wercsl.org/volunteers-and-internships/" target="_blank" rel="noopener" aria-label="Volunteering page for Women&#x27;s Education &amp; Research Centre">Volunteering page</a>
+      </div>
     </article>
     <article class="card tone-1" id="the-pearl-protectors" data-category="environment-wildlife" data-route="apply" data-search="The Pearl Protectors Environment &amp; wildlife Sri Lankan coasts; event location varies Coastal projects around Sri Lanka Marine conservation, ocean awareness and coastal protection. Coastal activities, awareness campaigns and project support.">
       <div class="card-meta"><span class="pill">Environment &amp; wildlife</span><span class="route">Apply</span></div>
-      <h3>The Pearl Protectors</h3>
+      <h3><a href="./organisation.html?id=the-pearl-protectors">The Pearl Protectors</a></h3>
       <p class="location">Coastal projects around Sri Lanka</p>
       <p class="overview">Marine conservation, ocean awareness and coastal protection.</p>
       <details>
@@ -778,11 +938,14 @@
         </dl>
         <a class="source" href="https://pearlprotectors.org/support-us/" target="_blank" rel="noopener">Organisation website</a>
       </details>
-      <a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSccFd3FJBkbns3HuMSg-OQibPMFDyFTaQSuUuEg7fbvgmWGdQ/viewform" target="_blank" rel="noopener" aria-label="Volunteer registration for The Pearl Protectors">Volunteer registration</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=the-pearl-protectors" aria-label="View organisation The Pearl Protectors">View organisation</a>
+        <a class="card-apply" href="https://docs.google.com/forms/d/e/1FAIpQLSccFd3FJBkbns3HuMSg-OQibPMFDyFTaQSuUuEg7fbvgmWGdQ/viewform" target="_blank" rel="noopener" aria-label="Volunteer registration for The Pearl Protectors">Volunteer registration</a>
+      </div>
     </article>
     <article class="card tone-1" id="wildlife-nature-protection-society" data-category="environment-wildlife" data-route="apply" data-search="Wildlife &amp; Nature Protection Society Environment &amp; wildlife Sri Lanka; head-office internships and field projects National projects Conservation, education, research and policy engagement. Apply for suitable projects or student internships.">
       <div class="card-meta"><span class="pill">Environment &amp; wildlife</span><span class="route">Apply</span></div>
-      <h3>Wildlife &amp; Nature Protection Society</h3>
+      <h3><a href="./organisation.html?id=wildlife-nature-protection-society">Wildlife &amp; Nature Protection Society</a></h3>
       <p class="location">National projects</p>
       <p class="overview">Conservation, education, research and policy engagement.</p>
       <details>
@@ -796,11 +959,14 @@
         </dl>
         <a class="source" href="https://www.wnpssl.org/" target="_blank" rel="noopener">Organisation website</a>
       </details>
-      <a class="cta" href="https://www.wnpssl.org/volunteer/" target="_blank" rel="noopener" aria-label="Volunteer application for Wildlife &amp; Nature Protection Society">Volunteer application</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=wildlife-nature-protection-society" aria-label="View organisation Wildlife &amp; Nature Protection Society">View organisation</a>
+        <a class="card-apply" href="https://www.wnpssl.org/volunteer/" target="_blank" rel="noopener" aria-label="Volunteer application for Wildlife &amp; Nature Protection Society">Volunteer application</a>
+      </div>
     </article>
     <article class="card tone-1" id="environmental-foundation-limited" data-category="environment-wildlife" data-route="enquire" data-search="Environmental Foundation Limited Environment &amp; wildlife Rajagiriya, Western office; cases/projects nationally Rajagiriya base; national work Environmental law, policy and conservation. Enquire about research, communications and other skills-based assistance.">
       <div class="card-meta"><span class="pill">Environment &amp; wildlife</span><span class="route">Enquire</span></div>
-      <h3>Environmental Foundation Limited</h3>
+      <h3><a href="./organisation.html?id=environmental-foundation-limited">Environmental Foundation Limited</a></h3>
       <p class="location">Rajagiriya base; national work</p>
       <p class="overview">Environmental law, policy and conservation.</p>
       <details>
@@ -814,11 +980,14 @@
         </dl>
         <a class="source" href="https://www.efl.lk/" target="_blank" rel="noopener">Organisation website</a>
       </details>
-      <a class="cta" href="https://www.efl.lk/how-to-get-involved/" target="_blank" rel="noopener" aria-label="Volunteering page for Environmental Foundation Limited">Volunteering page</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=environmental-foundation-limited" aria-label="View organisation Environmental Foundation Limited">View organisation</a>
+        <a class="card-apply" href="https://www.efl.lk/how-to-get-involved/" target="_blank" rel="noopener" aria-label="Volunteering page for Environmental Foundation Limited">Volunteering page</a>
+      </div>
     </article>
     <article class="card tone-1" id="lanka-environment-fund" data-category="environment-wildlife" data-route="enquire" data-search="Lanka Environment Fund Environment &amp; wildlife Sri Lankan conservation projects; remote/office support possible Supports conservation projects nationally Funds and supports conservation organisations and initiatives. Translation, website updates, photography, events and fundraising.">
       <div class="card-meta"><span class="pill">Environment &amp; wildlife</span><span class="route">Enquire</span></div>
-      <h3>Lanka Environment Fund</h3>
+      <h3><a href="./organisation.html?id=lanka-environment-fund">Lanka Environment Fund</a></h3>
       <p class="location">Supports conservation projects nationally</p>
       <p class="overview">Funds and supports conservation organisations and initiatives.</p>
       <details>
@@ -832,11 +1001,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://www.lankaenvironmentfund.org/get-involved" target="_blank" rel="noopener" aria-label="Volunteering page for Lanka Environment Fund">Volunteering page</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=lanka-environment-fund" aria-label="View organisation Lanka Environment Fund">View organisation</a>
+        <a class="card-apply" href="https://www.lankaenvironmentfund.org/get-involved" target="_blank" rel="noopener" aria-label="Volunteering page for Lanka Environment Fund">Volunteering page</a>
+      </div>
     </article>
     <article class="card tone-1" id="sri-lanka-wildlife-conservation-society" data-category="environment-wildlife" data-route="apply" data-search="Sri Lanka Wildlife Conservation Society Environment &amp; wildlife Sri Lanka field programmes; confirm current site before booking Field placement to confirm Wildlife research and conservation involving local communities. Structured field programmes alongside conservation teams; confirm fees and eligibility.">
       <div class="card-meta"><span class="pill">Environment &amp; wildlife</span><span class="route">Apply</span></div>
-      <h3>Sri Lanka Wildlife Conservation Society</h3>
+      <h3><a href="./organisation.html?id=sri-lanka-wildlife-conservation-society">Sri Lanka Wildlife Conservation Society</a></h3>
       <p class="location">Field placement to confirm</p>
       <p class="overview">Wildlife research and conservation involving local communities.</p>
       <details>
@@ -850,11 +1022,14 @@
         </dl>
         <a class="source" href="https://slwcs.org/our-work/" target="_blank" rel="noopener">Organisation website</a>
       </details>
-      <a class="cta" href="https://slwcs.org/volunteer-sign-up/" target="_blank" rel="noopener" aria-label="Volunteer application for Sri Lanka Wildlife Conservation Society">Volunteer application</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=sri-lanka-wildlife-conservation-society" aria-label="View organisation Sri Lanka Wildlife Conservation Society">View organisation</a>
+        <a class="card-apply" href="https://slwcs.org/volunteer-sign-up/" target="_blank" rel="noopener" aria-label="Volunteer application for Sri Lanka Wildlife Conservation Society">Volunteer application</a>
+      </div>
     </article>
     <article class="card tone-1" id="wildreach-environmental-trust" data-category="environment-wildlife" data-route="enquire" data-search="WildREACH Environmental Trust Environment &amp; wildlife Sri Lanka; expedition site varies Project locations vary Wildlife research, rescue, habitat restoration and awareness. Approved fieldwork, workshops and research support.">
       <div class="card-meta"><span class="pill">Environment &amp; wildlife</span><span class="route">Enquire</span></div>
-      <h3>WildREACH Environmental Trust</h3>
+      <h3><a href="./organisation.html?id=wildreach-environmental-trust">WildREACH Environmental Trust</a></h3>
       <p class="location">Project locations vary</p>
       <p class="overview">Wildlife research, rescue, habitat restoration and awareness.</p>
       <details>
@@ -868,11 +1043,14 @@
         </dl>
         <a class="source" href="https://www.wildreach.lk/donate.html" target="_blank" rel="noopener">Organisation website</a>
       </details>
-      <a class="cta" href="https://wildreach.lk/" target="_blank" rel="noopener" aria-label="Enquire on website for WildREACH Environmental Trust">Enquire on website</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=wildreach-environmental-trust" aria-label="View organisation WildREACH Environmental Trust">View organisation</a>
+        <a class="card-apply" href="https://wildreach.lk/" target="_blank" rel="noopener" aria-label="Enquire on website for WildREACH Environmental Trust">Enquire on website</a>
+      </div>
     </article>
     <article class="card tone-1" id="rainforest-protectors-of-sri-lanka" data-category="environment-wildlife" data-route="apply" data-search="Rainforest Protectors of Sri Lanka Environment &amp; wildlife Balangoda, Sabaragamuwa base camp; rainforest work Balangoda base and rainforest projects Reforestation and conservation awareness. Planting projects, awareness sessions and coordinated field activities.">
       <div class="card-meta"><span class="pill">Environment &amp; wildlife</span><span class="route">Apply</span></div>
-      <h3>Rainforest Protectors of Sri Lanka</h3>
+      <h3><a href="./organisation.html?id=rainforest-protectors-of-sri-lanka">Rainforest Protectors of Sri Lanka</a></h3>
       <p class="location">Balangoda base and rainforest projects</p>
       <p class="overview">Reforestation and conservation awareness.</p>
       <details>
@@ -886,11 +1064,14 @@
         </dl>
         <a class="source" href="https://rainforestprotectors.org/" target="_blank" rel="noopener">Organisation website</a>
       </details>
-      <a class="cta" href="https://rainforestprotectors.org/rainforest/JoinUs.aspx?MembershipType=Volunteer" target="_blank" rel="noopener" aria-label="Volunteer application for Rainforest Protectors of Sri Lanka">Volunteer application</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=rainforest-protectors-of-sri-lanka" aria-label="View organisation Rainforest Protectors of Sri Lanka">View organisation</a>
+        <a class="card-apply" href="https://rainforestprotectors.org/rainforest/JoinUs.aspx?MembershipType=Volunteer" target="_blank" rel="noopener" aria-label="Volunteer application for Rainforest Protectors of Sri Lanka">Volunteer application</a>
+      </div>
     </article>
     <article class="card tone-2" id="animal-sos-sri-lanka" data-category="animal-welfare" data-route="enquire" data-search="Animal SOS Sri Lanka Animal welfare Southern Sri Lanka sanctuary; confirm visit address Southern Sri Lanka Sanctuary care and rehabilitation for rescued dogs and cats. Arrange suitable sanctuary assistance with the team.">
       <div class="card-meta"><span class="pill">Animal welfare</span><span class="route">Enquire</span></div>
-      <h3>Animal SOS Sri Lanka</h3>
+      <h3><a href="./organisation.html?id=animal-sos-sri-lanka">Animal SOS Sri Lanka</a></h3>
       <p class="location">Southern Sri Lanka</p>
       <p class="overview">Sanctuary care and rehabilitation for rescued dogs and cats.</p>
       <details>
@@ -904,11 +1085,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://www.animalsos-sl.com/you-can-make-a-difference" target="_blank" rel="noopener" aria-label="Volunteering page for Animal SOS Sri Lanka">Volunteering page</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=animal-sos-sri-lanka" aria-label="View organisation Animal SOS Sri Lanka">View organisation</a>
+        <a class="card-apply" href="https://www.animalsos-sl.com/you-can-make-a-difference" target="_blank" rel="noopener" aria-label="Volunteering page for Animal SOS Sri Lanka">Volunteering page</a>
+      </div>
     </article>
     <article class="card tone-2" id="embark" data-category="animal-welfare" data-route="enquire" data-search="Embark Animal welfare Sri Lanka; project/event locations vary Project locations vary Rescue, treatment, animal-welfare education and advocacy. Dog socialisation, events, fundraising, communications and approved operational support.">
       <div class="card-meta"><span class="pill">Animal welfare</span><span class="route">Enquire</span></div>
-      <h3>Embark</h3>
+      <h3><a href="./organisation.html?id=embark">Embark</a></h3>
       <p class="location">Project locations vary</p>
       <p class="overview">Rescue, treatment, animal-welfare education and advocacy.</p>
       <details>
@@ -922,11 +1106,14 @@
         </dl>
         <a class="source" href="https://embarkpassion.com/" target="_blank" rel="noopener">Organisation website</a>
       </details>
-      <a class="cta" href="https://embarkpassion.com/join-us/volunteer/" target="_blank" rel="noopener" aria-label="Volunteering page for Embark">Volunteering page</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=embark" aria-label="View organisation Embark">View organisation</a>
+        <a class="card-apply" href="https://embarkpassion.com/join-us/volunteer/" target="_blank" rel="noopener" aria-label="Volunteering page for Embark">Volunteering page</a>
+      </div>
     </article>
     <article class="card tone-2" id="tails-of-freedom" data-category="animal-welfare" data-route="apply" data-search="Tails of Freedom Animal welfare Colombo 03 administrative office; care sites to confirm Colombo administrative base; care sites vary Rescue, rehabilitation and rehoming. Register for openings in the volunteer or core team.">
       <div class="card-meta"><span class="pill">Animal welfare</span><span class="route">Apply</span></div>
-      <h3>Tails of Freedom</h3>
+      <h3><a href="./organisation.html?id=tails-of-freedom">Tails of Freedom</a></h3>
       <p class="location">Colombo administrative base; care sites vary</p>
       <p class="overview">Rescue, rehabilitation and rehoming.</p>
       <details>
@@ -940,11 +1127,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://tailsoffreedom.org/get-in-touch/" target="_blank" rel="noopener" aria-label="Volunteer application for Tails of Freedom">Volunteer application</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=tails-of-freedom" aria-label="View organisation Tails of Freedom">View organisation</a>
+        <a class="card-apply" href="https://tailsoffreedom.org/get-in-touch/" target="_blank" rel="noopener" aria-label="Volunteer application for Tails of Freedom">Volunteer application</a>
+      </div>
     </article>
     <article class="card tone-2" id="animal-welfare-protection-association" data-category="animal-welfare" data-route="enquire" data-search="Animal Welfare &amp; Protection Association Animal welfare Colombo contact; shelter location to confirm Colombo contact base Dog and cat welfare, shelter support and sterilisation. Ask about current shelter, event and fundraising opportunities.">
       <div class="card-meta"><span class="pill">Animal welfare</span><span class="route">Enquire</span></div>
-      <h3>Animal Welfare &amp; Protection Association</h3>
+      <h3><a href="./organisation.html?id=animal-welfare-protection-association">Animal Welfare &amp; Protection Association</a></h3>
       <p class="location">Colombo contact base</p>
       <p class="overview">Dog and cat welfare, shelter support and sterilisation.</p>
       <details>
@@ -958,11 +1148,14 @@
         </dl>
         <a class="source" href="https://awpasl.org/how-you-can-help/" target="_blank" rel="noopener">Organisation website</a>
       </details>
-      <a class="cta" href="https://awpasl.org/become-a-member/" target="_blank" rel="noopener" aria-label="Volunteering page for Animal Welfare &amp; Protection Association">Volunteering page</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=animal-welfare-protection-association" aria-label="View organisation Animal Welfare &amp; Protection Association">View organisation</a>
+        <a class="card-apply" href="https://awpasl.org/become-a-member/" target="_blank" rel="noopener" aria-label="Volunteering page for Animal Welfare &amp; Protection Association">Volunteering page</a>
+      </div>
     </article>
     <article class="card tone-2" id="animal-wellness-trust-sri-lanka" data-category="animal-welfare" data-route="enquire" data-search="Animal Wellness Trust Sri Lanka Animal welfare Sri Lanka sanctuary; district to confirm Sanctuary location to confirm Shelter care, feeding, vaccination and sterilisation. Feeding, cleaning, grooming and socialisation. Its listed residential programme is 18+, with a two-week minimum.">
       <div class="card-meta"><span class="pill">Animal welfare</span><span class="route">Enquire</span></div>
-      <h3>Animal Wellness Trust Sri Lanka</h3>
+      <h3><a href="./organisation.html?id=animal-wellness-trust-sri-lanka">Animal Wellness Trust Sri Lanka</a></h3>
       <p class="location">Sanctuary location to confirm</p>
       <p class="overview">Shelter care, feeding, vaccination and sterilisation.</p>
       <details>
@@ -976,11 +1169,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://www.animalwellnesstrust.org/volunteer" target="_blank" rel="noopener" aria-label="Volunteering page for Animal Wellness Trust Sri Lanka">Volunteering page</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=animal-wellness-trust-sri-lanka" aria-label="View organisation Animal Wellness Trust Sri Lanka">View organisation</a>
+        <a class="card-apply" href="https://www.animalwellnesstrust.org/volunteer" target="_blank" rel="noopener" aria-label="Volunteering page for Animal Wellness Trust Sri Lanka">Volunteering page</a>
+      </div>
     </article>
     <article class="card tone-2" id="dogs-of-ella" data-category="animal-welfare" data-route="apply" data-search="Dogs of Ella Animal welfare Ella, Uva Ella, Uva Province Dog rescue and sanctuary support. Apply through its volunteer page for approved duties.">
       <div class="card-meta"><span class="pill">Animal welfare</span><span class="route">Apply</span></div>
-      <h3>Dogs of Ella</h3>
+      <h3><a href="./organisation.html?id=dogs-of-ella">Dogs of Ella</a></h3>
       <p class="location">Ella, Uva Province</p>
       <p class="overview">Dog rescue and sanctuary support.</p>
       <details>
@@ -994,11 +1190,14 @@
         </dl>
         <a class="source" href="https://dogsofella.com/" target="_blank" rel="noopener">Organisation website</a>
       </details>
-      <a class="cta" href="https://dogsofella.com/volunteer/" target="_blank" rel="noopener" aria-label="Volunteer application for Dogs of Ella">Volunteer application</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=dogs-of-ella" aria-label="View organisation Dogs of Ella">View organisation</a>
+        <a class="card-apply" href="https://dogsofella.com/volunteer/" target="_blank" rel="noopener" aria-label="Volunteer application for Dogs of Ella">Volunteer application</a>
+      </div>
     </article>
     <article class="card tone-2" id="wecare-worldwide" data-category="animal-welfare" data-route="apply" data-search="WECare Worldwide Animal welfare Sri Lanka operations; confirm current hospital location Sri Lankan veterinary projects Veterinary-led treatment and care. Skilled veterinary roles and other openings where available.">
       <div class="card-meta"><span class="pill">Animal welfare</span><span class="route">Apply</span></div>
-      <h3>WECare Worldwide</h3>
+      <h3><a href="./organisation.html?id=wecare-worldwide">WECare Worldwide</a></h3>
       <p class="location">Sri Lankan veterinary projects</p>
       <p class="overview">Veterinary-led treatment and care.</p>
       <details>
@@ -1012,11 +1211,14 @@
         </dl>
         <a class="source" href="https://wecareworldwide.org.uk/" target="_blank" rel="noopener">Organisation website</a>
       </details>
-      <a class="cta" href="https://wecareworldwide.org.uk/volunteer-at-wecare/" target="_blank" rel="noopener" aria-label="Volunteer application for WECare Worldwide">Volunteer application</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=wecare-worldwide" aria-label="View organisation WECare Worldwide">View organisation</a>
+        <a class="card-apply" href="https://wecareworldwide.org.uk/volunteer-at-wecare/" target="_blank" rel="noopener" aria-label="Volunteer application for WECare Worldwide">Volunteer application</a>
+      </div>
     </article>
     <article class="card tone-2" id="rasee-rescue" data-category="animal-welfare" data-route="enquire" data-search="Rasee Rescue Animal welfare Vavuniya, Northern Vavuniya Animal-rescue work in Northern Sri Lanka. Contact the team about current local or visiting-volunteer arrangements.">
       <div class="card-meta"><span class="pill">Animal welfare</span><span class="route">Enquire</span></div>
-      <h3>Rasee Rescue</h3>
+      <h3><a href="./organisation.html?id=rasee-rescue">Rasee Rescue</a></h3>
       <p class="location">Vavuniya</p>
       <p class="overview">Animal-rescue work in Northern Sri Lanka.</p>
       <details>
@@ -1030,11 +1232,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://www.raseerescue.com/support" target="_blank" rel="noopener" aria-label="Volunteering page for Rasee Rescue">Volunteering page</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=rasee-rescue" aria-label="View organisation Rasee Rescue">View organisation</a>
+        <a class="card-apply" href="https://www.raseerescue.com/support" target="_blank" rel="noopener" aria-label="Volunteering page for Rasee Rescue">Volunteering page</a>
+      </div>
     </article>
     <article class="card tone-2" id="dog-passion-sri-lanka" data-category="animal-welfare" data-route="enquire" data-search="Dog Passion Sri Lanka Animal welfare Bentota/Aluthgama, Southern-Western coastal area Bentota and Aluthgama area A German association supporting dog welfare in Sri Lanka. Arrange participation directly with its local contact.">
       <div class="card-meta"><span class="pill">Animal welfare</span><span class="route">Enquire</span></div>
-      <h3>Dog Passion Sri Lanka</h3>
+      <h3><a href="./organisation.html?id=dog-passion-sri-lanka">Dog Passion Sri Lanka</a></h3>
       <p class="location">Bentota and Aluthgama area</p>
       <p class="overview">A German association supporting dog welfare in Sri Lanka.</p>
       <details>
@@ -1048,11 +1253,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://www.dogpassion-srilanka.com/en/" target="_blank" rel="noopener" aria-label="Enquire on website for Dog Passion Sri Lanka">Enquire on website</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=dog-passion-sri-lanka" aria-label="View organisation Dog Passion Sri Lanka">View organisation</a>
+        <a class="card-apply" href="https://www.dogpassion-srilanka.com/en/" target="_blank" rel="noopener" aria-label="Enquire on website for Dog Passion Sri Lanka">Enquire on website</a>
+      </div>
     </article>
     <article class="card tone-3" id="seasisters-sri-lanka" data-category="women-sport" data-route="enquire" data-search="SeaSisters Sri Lanka Women &amp; sport Sri Lanka coastal programmes; exact venue to confirm Coastal programmes Swimming, surfing, community activities and ocean education. Seasonal female swimming and surfing instructors, plus other approved support.">
       <div class="card-meta"><span class="pill">Women &amp; sport</span><span class="route">Enquire</span></div>
-      <h3>SeaSisters Sri Lanka</h3>
+      <h3><a href="./organisation.html?id=seasisters-sri-lanka">SeaSisters Sri Lanka</a></h3>
       <p class="location">Coastal programmes</p>
       <p class="overview">Swimming, surfing, community activities and ocean education.</p>
       <details>
@@ -1066,11 +1274,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://www.seasisterslk.com/getinvolved" target="_blank" rel="noopener" aria-label="Volunteering page for SeaSisters Sri Lanka">Volunteering page</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=seasisters-sri-lanka" aria-label="View organisation SeaSisters Sri Lanka">View organisation</a>
+        <a class="card-apply" href="https://www.seasisterslk.com/getinvolved" target="_blank" rel="noopener" aria-label="Volunteering page for SeaSisters Sri Lanka">Volunteering page</a>
+      </div>
     </article>
     <article class="card tone-4" id="department-of-national-zoological-gardens" data-category="public-conservation-programme" data-route="apply" data-search="Department of National Zoological Gardens Public conservation programme Sri Lanka departmental facilities; placement to confirm Departmental facilities A government programme rather than a charity. Conservation education, visitor awareness and approved animal-care support.">
       <div class="card-meta"><span class="pill">Public conservation programme</span><span class="route">Apply</span></div>
-      <h3>Department of National Zoological Gardens</h3>
+      <h3><a href="./organisation.html?id=department-of-national-zoological-gardens">Department of National Zoological Gardens</a></h3>
       <p class="location">Departmental facilities</p>
       <p class="overview">A government programme rather than a charity.</p>
       <details>
@@ -1084,11 +1295,14 @@
         </dl>
         <a class="source" href="https://nationalzoo.gov.lk/donate/" target="_blank" rel="noopener">Organisation website</a>
       </details>
-      <a class="cta" href="https://nationalzoo.gov.lk/become-a-volunteer/" target="_blank" rel="noopener" aria-label="Volunteer application for Department of National Zoological Gardens">Volunteer application</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=department-of-national-zoological-gardens" aria-label="View organisation Department of National Zoological Gardens">View organisation</a>
+        <a class="card-apply" href="https://nationalzoo.gov.lk/become-a-volunteer/" target="_blank" rel="noopener" aria-label="Volunteer application for Department of National Zoological Gardens">Volunteer application</a>
+      </div>
     </article>
     <article class="card tone-0" id="interact-clubs" data-category="youth-service-network" data-route="club" data-search="Interact clubs Youth service network Local Sri Lankan school/community clubs; enquire through Rotary Schools and local communities Rotary-supported clubs for ages **12–18**. School projects, community assistance, fundraising and environmental activities.">
       <div class="card-meta"><span class="pill">Youth service network</span><span class="route">Club</span></div>
-      <h3>Interact clubs</h3>
+      <h3><a href="./organisation.html?id=interact-clubs">Interact clubs</a></h3>
       <p class="location">Schools and local communities</p>
       <p class="overview">Rotary-supported clubs for ages **12–18**.</p>
       <details>
@@ -1102,11 +1316,14 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://www.rotary.org/get-involved/youth-programs/interact-clubs" target="_blank" rel="noopener" aria-label="Find a club for Interact clubs">Find a club</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=interact-clubs" aria-label="View organisation Interact clubs">View organisation</a>
+        <a class="card-apply" href="https://www.rotary.org/get-involved/youth-programs/interact-clubs" target="_blank" rel="noopener" aria-label="Find a club for Interact clubs">Find a club</a>
+      </div>
     </article>
     <article class="card tone-0" id="alpha-leo-clubs" data-category="youth-service-network" data-route="club" data-search="Alpha Leo clubs Youth service network Local Sri Lankan school/community clubs; enquire through Lions Schools and local communities Lions-supported clubs for ages **12–18**. Club-organised community projects, welfare activities, fundraising and environmental service.">
       <div class="card-meta"><span class="pill">Youth service network</span><span class="route">Club</span></div>
-      <h3>Alpha Leo clubs</h3>
+      <h3><a href="./organisation.html?id=alpha-leo-clubs">Alpha Leo clubs</a></h3>
       <p class="location">Schools and local communities</p>
       <p class="overview">Lions-supported clubs for ages **12–18**.</p>
       <details>
@@ -1120,7 +1337,10 @@
         </dl>
         
       </details>
-      <a class="cta" href="https://www.lionsclubs.org/en/about-us/our-membership/membership-club-types" target="_blank" rel="noopener" aria-label="Find a club for Alpha Leo clubs">Find a club</a>
+      <div class="card-actions">
+        <a class="cta" href="./organisation.html?id=alpha-leo-clubs" aria-label="View organisation Alpha Leo clubs">View organisation</a>
+        <a class="card-apply" href="https://www.lionsclubs.org/en/about-us/our-membership/membership-club-types" target="_blank" rel="noopener" aria-label="Find a club for Alpha Leo clubs">Find a club</a>
+      </div>
     </article></div>
     </section>
   </main>

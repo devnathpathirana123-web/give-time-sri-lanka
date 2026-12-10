@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2a363b">
+  <title>Volunteer organisation · Give Time</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" integrity="sha384-pmjIAcz2bAn0xukfxADbZIb3t8oRT9Sv0rvO+BR5Csr6Dhqq+nZs59P0pPKQJkEV" crossorigin="anonymous">
+  <link rel="stylesheet" href="./map.css">
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin="anonymous" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" integrity="sha384-eXVCORTRlv4FUUgS/xmOyr66XBVraen8ATNLMESp92FKXLAMiKkerixTiBvXriZr" crossorigin="anonymous" defer></script>
+  <script type="module" src="./organisation.js"></script>
+</head>
+<body>
+  <a class="skip" href="#profile">Skip to organisation</a>
+  <header class="site-header">
+    <div class="shell bar">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">✿</span> Give Time <span class="brand-region">/ Sri Lanka</span></a>
+      <nav aria-label="Main"><a href="./#map">Map</a><a href="./#directory">Directory</a></nav>
+    </div>
+  </header>
+  <main id="profile" class="shell profile">
+    <a class="back-link" href="./#directory">Back to directory</a>
+    <p id="profile-status" role="status">Loading organisation…</p>
+    <noscript><p>This page requires JavaScript. <a href="./#directory">Return to the directory</a> for volunteer links.</p></noscript>
+    <article id="organisation" hidden>
+      <header class="profile-hero">
+        <span class="pill" data-field="category"></span>
+        <h1 data-field="name"></h1>
+        <p class="profile-region" data-field="region"></p>
+        <p class="profile-summary" data-field="overview"></p>
+        <div class="profile-actions">
+          <a class="button primary" id="apply"></a>
+          <a class="button outline" id="website">Open website</a>
+        </div>
+      </header>
+      <section class="map-section profile-map-section" id="locations" aria-labelledby="map-heading">
+        <div class="section-heading"><h2 id="map-heading">Volunteer locations</h2></div>
+        <p class="map-intro" id="location-note"></p>
+        <div class="explorer" id="profile-explorer">
+          <p class="map-status" role="status" data-status></p>
+          <div class="map-layout">
+            <div class="map-station">
+              <a class="skip" href="#location-results">Skip map to location list</a>
+              <div class="live-map" aria-label="Interactive map of this organisation’s locations" data-map></div>
+              <div class="layer-switch" role="group" aria-label="Map view" data-layers hidden>
+                <button type="button" data-layer="terrain" aria-pressed="true">Terrain</button>
+                <button type="button" data-layer="satellite" aria-pressed="false">Satellite</button>
+              </div>
+              <p class="tile-status" data-tile-status hidden></p>
+            </div>
+            <div class="venue-panel" id="location-results" tabindex="-1">
+              <h3>Addresses and venues</h3>
+              <ul class="venue-list" data-venues></ul>
+            </div>
+          </div>
+          <p class="map-key"><span><i class="pin-key venue-key"></i> Venue pin</span><span><i class="pin-key area-key"></i> Approximate area</span><span>Locality data from <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a>.</span></p>
+        </div>
+      </section>
+      <section class="profile-about" id="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About the organisation</h2>
+        <dl>
+          <div><dt>Mission summary</dt><dd data-field="mission"></dd></div>
+          <div><dt>Vision summary</dt><dd data-field="vision"></dd></div>
+          <div><dt>Volunteer work</dt><dd data-field="work"></dd></div>
+          <div><dt>How to get involved</dt><dd data-field="how"></dd></div>
+          <div><dt>Eligibility and availability</dt><dd data-field="eligibility"></dd></div>
+        </dl>
+      </section>
+    </article>
+  </main>
+  <footer><div class="shell footer-inner"><p><a href="./">Give Time Sri Lanka</a> · <a href="./#directory">All organisations</a></p></div></footer>
+</body>
+</html>
