@@ -1,4 +1,9 @@
 const islandBounds = [[5.85, 79.48], [9.93, 82.00]];
+const sriLanka = {
+  bounds: islandBounds,
+  maxBounds: [[3.75, 76.5], [11.7, 85.15]],
+  minZoom: 6
+};
 const esri = 'https://server.arcgisonline.com/ArcGIS/rest/services';
 const layers = {
   terrain: {
@@ -68,7 +73,7 @@ function pinIcon(leaflet, precision, selected = false) {
   });
 }
 
-export function locationExplorer(root, locations, { profile = false, initialPlace } = {}) {
+export function locationExplorer(root, locations, { profile = false, initialPlace, region = sriLanka } = {}) {
   const panel = root.querySelector('[data-venues]');
   const status = root.querySelector('[data-status]');
   const mapBox = root.querySelector('[data-map]');
@@ -135,14 +140,14 @@ export function locationExplorer(root, locations, { profile = false, initialPlac
 
   if (canMap) {
     map = leaflet.map(mapBox, {
-      minZoom: 6,
+      minZoom: region.minZoom,
       maxZoom: 17,
-      maxBounds: [[3.75, 76.5], [11.7, 85.15]],
+      maxBounds: region.maxBounds,
       maxBoundsViscosity: 1,
       scrollWheelZoom: false,
       zoomAnimation: !matchMedia('(prefers-reduced-motion: reduce)').matches
     });
-    map.fitBounds(islandBounds);
+    map.fitBounds(region.bounds);
     const cluster = leaflet.markerClusterGroup?.({
       maxClusterRadius: 37,
       spiderfyOnMaxZoom: true,
@@ -204,6 +209,12 @@ export function locationExplorer(root, locations, { profile = false, initialPlac
     }
   }
 
+  function placeLink(place) {
+    return place.activityHref
+      ? link('View activities', place.activityHref)
+      : link('View organisation', organisationURL(place.organisation, place.id));
+  }
+
   function markerFor(place) {
     if (!place.point) return null;
     const title = place.name + ' · ' + place.organisationName + ' · ' + precisionLabel(place);
@@ -221,7 +232,7 @@ export function locationExplorer(root, locations, { profile = false, initialPlac
     popup.append(node('p', precisionLabel(place), 'popup-text'));
     const action = profile
       ? link('Open in Google Maps', mapsURL(place), true)
-      : link('View organisation', organisationURL(place.organisation, place.id));
+      : placeLink(place);
     action.className = 'popup-action';
     popup.append(action);
     marker.bindPopup(popup);
@@ -257,7 +268,7 @@ export function locationExplorer(root, locations, { profile = false, initialPlac
       if (place.source) actions.append(link('Address source', place.source, true));
       if (place.pinSource) actions.append(link('Pin source', place.pinSource, true));
     } else {
-      actions.append(link('View organisation', organisationURL(place.organisation, place.id)));
+      actions.append(placeLink(place));
     }
     item.append(actions);
     if (profile && place.note) item.append(node('p', place.note, 'venue-confirm'));
@@ -311,15 +322,17 @@ export function locationExplorer(root, locations, { profile = false, initialPlac
 
   root.querySelector('[data-all]')?.addEventListener('click', () => {
     locationRequest += 1;
-    locate.disabled = false;
-    locate.textContent = 'Use my location';
+    if (locate) {
+      locate.disabled = false;
+      locate.textContent = 'Use my location';
+    }
     search.value = '';
     inArea = undefined;
     nearby = undefined;
     if (userPin) map.removeLayer(userPin);
     if (userCircle) map.removeLayer(userCircle);
     notice = canMap ? '' : notice;
-    if (map) map.fitBounds(islandBounds);
+    if (map) map.fitBounds(region.bounds);
     render();
   });
 
@@ -341,10 +354,10 @@ export function locationExplorer(root, locations, { profile = false, initialPlac
       nearby = leaflet.latLng(coords.latitude, coords.longitude);
       search.value = '';
       inArea = undefined;
-      const onIsland = leaflet.latLngBounds(islandBounds).contains(nearby);
-      notice = onIsland ? '' : 'Your reported location is outside the Sri Lanka map area.';
+      const withinRegion = leaflet.latLngBounds(region.bounds).contains(nearby);
+      notice = withinRegion ? '' : 'Your reported location is outside the selected map area.';
       render();
-      if (!onIsland) return;
+      if (!withinRegion) return;
       userPin = leaflet.circleMarker(nearby, {
         radius: 8, color: '#fdf8f0', weight: 2, fillColor: '#2a363b', fillOpacity: 1
       }).bindTooltip('Your reported location').addTo(map);

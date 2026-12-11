@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse extracurricular activities on interactive maps of Sri Lanka and India.">
+  <meta name="theme-color" content="#2A363B">
+  <title>Activity maps · Give Time</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./activities.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" integrity="sha384-pmjIAcz2bAn0xukfxADbZIb3t8oRT9Sv0rvO+BR5Csr6Dhqq+nZs59P0pPKQJkEV" crossorigin="anonymous">
+  <link rel="stylesheet" href="./map.css">
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin="anonymous" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" integrity="sha384-eXVCORTRlv4FUUgS/xmOyr66XBVraen8ATNLMESp92FKXLAMiKkerixTiBvXriZr" crossorigin="anonymous" defer></script>
+  <script type="module" src="./activity-maps.js"></script>
+</head>
+<body>
+  <a class="skip" href="#map-page-title">Skip to activity maps</a>
+  <header class="site-header">
+    <div class="shell bar">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">✿</span> Give Time <span class="brand-region">/ Sri Lanka &amp; India</span></a>
+      <nav aria-label="Main"><a href="./#find">Activities</a><a href="./maps.html" aria-current="page">Maps</a><a href="./volunteer.html">Volunteering</a></nav>
+    </div>
+  </header>
+  <main class="activity-map-page">
+    <div class="shell">
+      <header class="finder-heading">
+        <div>
+          <h1 id="map-page-title">Activity maps</h1>
+          <p>Explore the towns and cities listed for programmes and enquiry leads.</p>
+        </div>
+        <a class="cta" id="map-results" href="./activities.html?country=both&amp;view=results&amp;all=1">View activity results</a>
+      </header>
+      <nav class="map-countries" aria-label="Countries on the map">
+        <a data-country="lk" href="?country=lk">Sri Lanka</a>
+        <a data-country="in" href="?country=in">India</a>
+        <a data-country="both" href="?country=both">Both countries</a>
+      </nav>
+      <p id="map-coverage" class="map-coverage" aria-live="polite"></p>
+    </div>
+    <section class="shell map-section" id="map" aria-labelledby="map-page-title">
+      <p class="map-intro">Search for a town, or choose a pin to see its activities.</p>
+      <div class="explorer" id="activity-map">
+        <div class="map-tools" hidden>
+          <form class="venue-search" role="search" aria-label="Find locations">
+            <label class="sr-only" for="venue-query">Town or region</label>
+            <input type="search" id="venue-query" placeholder="Town or region…" autocomplete="off">
+            <button class="button secondary" type="submit">Find places</button>
+          </form>
+          <button class="button outline" type="button" data-locate>Use my location</button>
+          <button class="button outline" type="button" data-area>Search this map area</button>
+          <button class="button outline" type="button" data-all>Show all</button>
+        </div>
+        <p class="map-status" role="status" data-status>Loading locations…</p>
+        <div class="map-layout">
+          <div class="map-station">
+            <a class="skip" href="#location-results">Skip map to location list</a>
+            <div class="live-map" aria-label="Interactive activity map of Sri Lanka and India" data-map></div>
+            <div class="layer-switch" role="group" aria-label="Map view" data-layers hidden>
+              <button type="button" data-layer="terrain" aria-pressed="true">Terrain</button>
+              <button type="button" data-layer="satellite" aria-pressed="false">Satellite</button>
+            </div>
+            <p class="tile-status" data-tile-status hidden></p>
+          </div>
+          <div class="venue-panel" id="location-results" tabindex="-1">
+            <h3>Towns and cities</h3>
+            <ul class="venue-list" data-venues></ul>
+          </div>
+        </div>
+        <p class="map-key"><span><i class="pin-key area-key"></i> Approximate town or city</span><span>Confirm the venue with the provider. Locality data from <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a>.</span></p>
+        <noscript><p class="map-status">The interactive map requires JavaScript. Use the activity results to browse listings.</p></noscript>
+      </div>
+    </section>
+  </main>
+  <footer><div class="shell footer-inner"><p><a href="./volunteer.html#map">Find volunteering near you in Sri Lanka</a></p></div></footer>
+</body>
+</html>

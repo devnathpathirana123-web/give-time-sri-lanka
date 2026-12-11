@@ -1,8 +1,5 @@
-const countries = {
-  lk: 'Sri Lanka',
-  in: 'India',
-  both: 'Sri Lanka and India'
-};
+import { countries, activityData, activityListings, matchingActivities } from './activity-data.js';
+
 const country = new URLSearchParams(location.search).get('country');
 const status = document.querySelector('#finder-status');
 const pageSize = 24;
@@ -20,12 +17,6 @@ function externalLink(label, href, className) {
   link.target = '_blank';
   link.rel = 'noopener';
   return link;
-}
-
-async function loadData(name) {
-  const response = await fetch('./data/activities-' + name + '.json');
-  if (!response.ok) throw new Error('Could not load activities');
-  return response.json();
 }
 
 function finderURL(interests, all = false) {
@@ -78,27 +69,6 @@ function renderInterests(fields, selected) {
   document.querySelector('#interests').hidden = false;
 }
 
-function leadListing(entry, code) {
-  const isIndia = code === 'in';
-  const source = isIndia ? 'https://www.ivolunteer.in/organization/' : 'https://ngosec.gov.lk/about/registered-active-ngos';
-  const search = new URLSearchParams({ searchvo_serve_with_this_org: entry.name, NoSearchCaching: 'true' });
-  return {
-    ...entry,
-    countries: [code],
-    countryLabel: countries[code],
-    type: isIndia ? 'Volunteer partner enquiry' : 'NGO enquiry lead',
-    summary: isIndia
-      ? 'Listed as an iVolunteer partner. Check its search page for current opportunities.'
-      : 'Listed in Sri Lanka’s NGO registry. Find the organisation in the registry to ask about student volunteering.',
-    eligibility: isIndia
-      ? 'The partner list leaves minimum age and international eligibility open. Check each live role.'
-      : 'The register leaves minimum age, duties and intake open. Ask about supervised student roles.',
-    timing: 'Enquire about current roles and dates.',
-    link: isIndia ? 'https://www.ivolunteer.in/search?' + search : source,
-    source
-  };
-}
-
 function activityCard(entry, fieldNames, selected) {
   const card = element('article', '', 'card activity-card' + (entry.published ? '' : ' tone-1'));
   const metadata = element('div', '', 'card-meta');
@@ -131,11 +101,7 @@ function activityCard(entry, fieldNames, selected) {
   return card;
 }
 
-function normalize(text) {
-  return text.toLowerCase().normalize('NFKD').replace(/\p{Mark}/gu, '');
-}
-
-function renderMatches(entries, fields, selected) {
+function renderMatches(entries, fields, selected, place) {
   const search = document.querySelector('#match-search');
   const type = document.querySelector('#match-type');
   const count = document.querySelector('#match-count');
@@ -151,26 +117,27 @@ function renderMatches(entries, fields, selected) {
   let page = Number(params.get('page')) || 1;
   if (!Number.isSafeInteger(page) || page < 1) page = 1;
 
-  const activeCountries = country === 'both' ? ['lk', 'in'] : [country];
-  const matches = entries.filter(entry => entry.countries.some(code => activeCountries.includes(code))
-    && (!selected.length || entry.interests.some(id => selected.includes(id))));
-  const indexed = matches.map(entry => {
-    const text = [entry.name, entry.location, entry.type, entry.countryLabel, ...entry.interests.map(id => fieldNames.get(id))];
-    return { entry, searchable: normalize(text.filter(Boolean).join(' ')) };
-  });
-
   document.querySelector('#match-interests').textContent = selected.length
     ? selected.map(id => fieldNames.get(id)).join(' · ')
     : 'All fields of interest';
   document.querySelector('#edit-interests').href = finderURL(selected);
   count.tabIndex = -1;
+  const mapLink = document.querySelector('#matches-map');
+  if (place) {
+    const filter = document.querySelector('#match-place');
+    const clear = element('a', 'Clear location');
+    const clearParams = new URLSearchParams(params);
+    clearParams.delete('place');
+    clearParams.delete('page');
+    clear.href = '?' + clearParams;
+    filter.append('Location: ' + place.name, clear);
+    filter.hidden = false;
+  }
 
   function updateResults() {
-    const words = normalize(search.value.trim()).split(/\s+/).filter(Boolean);
-    const results = indexed
-      .filter(({ entry, searchable }) => (!type.value || (entry.published ? 'published' : 'enquiry') === type.value)
-        && words.every(word => searchable.includes(word)))
-      .map(({ entry }) => entry);
+    const results = matchingActivities(entries, country, selected, fieldNames, {
+      query: search.value, kind: type.value, place: place?.id
+    });
     const totalPages = Math.max(1, Math.ceil(results.length / pageSize));
     page = Math.min(page, totalPages);
     const start = (page - 1) * pageSize;
@@ -192,6 +159,9 @@ function renderMatches(entries, fields, selected) {
       else params.delete(key);
     }
     history.replaceState(null, '', '?' + params);
+    const mapParams = new URLSearchParams(params);
+    mapParams.delete('page');
+    mapLink.href = './maps.html?' + mapParams;
   }
 
   search.addEventListener('input', () => { page = 1; updateResults(); });
@@ -212,15 +182,19 @@ try {
     status.textContent = 'Choose Sri Lanka, India or both countries to start.';
   } else {
     const params = new URLSearchParams(location.search);
-    const { fields, entries } = await loadData('catalogue');
+    const { fields, entries } = await activityData('activities-catalogue');
     const selected = fields.filter(field => params.getAll('interest').includes(field.id)).map(field => field.id);
     for (const badge of document.querySelectorAll('[data-country]')) badge.textContent = countries[country];
 
     if (params.get('view') === 'results' && (selected.length || params.get('all') === '1')) {
       document.title = 'Activity matches · Give Time';
-      const codes = country === 'both' ? ['lk', 'in'] : [country];
-      const leadGroups = await Promise.all(codes.map(async code => (await loadData(code)).map(entry => leadListing(entry, code))));
-      renderMatches(entries.concat(...leadGroups), fields, params.get('all') === '1' ? [] : selected);
+      const placeId = params.get('place');
+      const [listings, places] = await Promise.all([
+        activityListings(entries, country),
+        placeId ? activityData('activity-map-places') : {}
+      ]);
+      const place = Object.hasOwn(places, placeId) ? { ...places[placeId], id: placeId } : null;
+      renderMatches(listings, fields, params.get('all') === '1' ? [] : selected, place);
     } else {
       document.title = 'Choose interests · Give Time';
       renderInterests(fields, selected);

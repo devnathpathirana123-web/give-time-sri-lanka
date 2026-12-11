@@ -3,8 +3,6 @@
 .finder-step { font-size: .76rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
 .country-intro h1 { font-size: clamp(3rem, 6.4vw, 6.1rem); margin: .65rem 0 1.15rem; }
 .country-intro > p:not(.finder-step) { max-width: 34ch; }
-.country-links { display: flex; flex-wrap: wrap; gap: .55rem 1rem; padding-top: 1.45rem; }
-.country-links a { font-size: .88rem; font-weight: 750; }
 .country-options { padding: clamp(1.65rem, 4.5vw, 3.75rem); background: var(--peach); border-left: 1px solid var(--ink); }
 .country-options h2 { font-size: clamp(2rem, 4vw, 3.5rem); }
 .country-options > p { margin-block: .55rem 1.25rem; }
@@ -72,4 +70,23 @@
 }
 @media (max-width: 26rem) {
   .site-header .bar nav { gap: .55rem; font-size: .83rem; }
+}
+
+.activity-map-page { padding-top: .65rem; }
+.map-countries { display: flex; flex-wrap: wrap; gap: .45rem; margin-block: 0 .85rem; }
+.map-countries a, .match-actions a {
+  display: inline-flex; align-items: center; min-height: 2.65rem; padding: .45rem .75rem;
+  border: 1px solid var(--ink); border-radius: .45rem; font-size: .9rem; font-weight: 750; text-decoration: none;
+}
+.map-countries a[aria-current] { background: var(--sage); }
+.map-countries a:hover, .match-actions a:hover { text-decoration: underline; }
+.map-coverage { margin-block: .7rem 1rem; color: var(--muted); }
+.match-actions { display: flex; flex-wrap: wrap; gap: .45rem; }
+.match-actions a:last-child { background: var(--peach); }
+.finder-place { margin-block: 1rem; }
+.finder-place a { margin-left: .7rem; font-weight: 700; }
+@media (max-width: 25rem) {
+  .site-header .bar { flex-wrap: wrap; column-gap: .65rem; row-gap: 0; padding-block: .35rem; }
+  .site-header .bar nav { flex-wrap: wrap; }
+  .site-header .bar nav a { padding-block: .5rem; }
 }

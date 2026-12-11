@@ -15,7 +15,7 @@
   <header class="site-header">
     <div class="shell bar activity-bar">
       <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">✿</span> Give Time <span class="brand-region">/ Sri Lanka &amp; India</span></a>
-      <nav aria-label="Main"><a href="./#find" aria-current="page">Activities</a><a href="./#map">Map</a><a href="./#directory">Directory</a></nav>
+      <nav aria-label="Main"><a href="./#find" aria-current="page">Activities</a><a href="./maps.html">Maps</a><a href="./volunteer.html">Volunteering</a></nav>
     </div>
   </header>
   <main id="finder" class="shell finder">
@@ -63,8 +63,12 @@
             <option value="enquiry">Enquiry leads</option>
           </select>
         </label>
-        <a id="edit-interests" href="./#find">Edit interests</a>
+        <div class="match-actions">
+          <a id="edit-interests" href="./#find">Edit interests</a>
+          <a id="matches-map" href="./maps.html">View matches on map</a>
+        </div>
       </div>
+      <p id="match-place" class="finder-place" hidden></p>
       <p class="finder-caveat">Published pathways and enquiry leads come from the supplied directory. Check current intake, age and nationality rules with the provider before applying.</p>
       <p id="match-count" class="finder-status" role="status"></p>
       <div id="match-grid" class="grid activity-grid"></div>
@@ -74,8 +78,8 @@
         <button type="button" id="next-page">Next</button>
       </nav>
     </section>
-    <noscript><p>Enable JavaScript to use the activity finder. <a href="./#directory">Browse the Sri Lanka volunteer directory</a>.</p></noscript>
+    <noscript><p>Enable JavaScript to use the activity finder. <a href="./volunteer.html#directory">Browse the Sri Lanka volunteer directory</a>.</p></noscript>
   </main>
-  <footer><div class="shell footer-inner"><p><a href="./#find">Find activities</a> · <a href="./#map">Sri Lanka volunteer map</a> · <a href="./#directory">Volunteer directory</a></p></div></footer>
+  <footer><div class="shell footer-inner"><p><a href="./#find">Find activities</a> · <a href="./volunteer.html#map">Sri Lanka volunteer map</a> · <a href="./volunteer.html#directory">Volunteer directory</a></p></div></footer>
 </body>
 </html>

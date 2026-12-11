@@ -1,0 +1,2099 @@
+{
+  "lk-1236491": {
+    "name": "Malabe",
+    "region": "North Western Province",
+    "country": "lk",
+    "point": [
+      7.4726,
+      80.511
+    ]
+  },
+  "lk-1248991": {
+    "name": "Colombo",
+    "region": "Western Province",
+    "country": "lk",
+    "point": [
+      6.93548,
+      79.84868
+    ]
+  },
+  "lk-1234633": {
+    "name": "Moratuwa",
+    "region": "Western Province",
+    "country": "lk",
+    "point": [
+      6.773,
+      79.8816
+    ]
+  },
+  "lk-1250164": {
+    "name": "Battaramulla South",
+    "region": "Western Province",
+    "country": "lk",
+    "point": [
+      6.8964,
+      79.9181
+    ]
+  },
+  "lk-1241622": {
+    "name": "Kandy",
+    "region": "Central Province",
+    "country": "lk",
+    "point": [
+      7.2906,
+      80.6336
+    ]
+  },
+  "lk-1242833": {
+    "name": "Jaffna",
+    "region": "Northern Province",
+    "country": "lk",
+    "point": [
+      9.66845,
+      80.00742
+    ]
+  },
+  "lk-1236854": {
+    "name": "Maharagama",
+    "region": "Western Province",
+    "country": "lk",
+    "point": [
+      6.848,
+      79.9265
+    ]
+  },
+  "in-1259229": {
+    "name": "Pune",
+    "region": "Maharashtra",
+    "country": "in",
+    "point": [
+      18.51957,
+      73.85535
+    ]
+  },
+  "in-1275339": {
+    "name": "Mumbai",
+    "region": "Maharashtra",
+    "country": "in",
+    "point": [
+      19.07283,
+      72.88261
+    ]
+  },
+  "in-1269843": {
+    "name": "Hyderabad",
+    "region": "Telangana",
+    "country": "in",
+    "point": [
+      17.38405,
+      78.45636
+    ]
+  },
+  "in-1277333": {
+    "name": "Bengaluru",
+    "region": "Karnataka",
+    "country": "in",
+    "point": [
+      12.97194,
+      77.59369
+    ]
+  },
+  "in-1255744": {
+    "name": "Sonipat",
+    "region": "Haryana",
+    "country": "in",
+    "point": [
+      28.99478,
+      77.01937
+    ]
+  },
+  "in-1279233": {
+    "name": "Ahmedabad",
+    "region": "Gujarat",
+    "country": "in",
+    "point": [
+      23.02579,
+      72.58727
+    ]
+  },
+  "in-1264527": {
+    "name": "Chennai",
+    "region": "Tamil Nadu",
+    "country": "in",
+    "point": [
+      13.08784,
+      80.27847
+    ]
+  },
+  "in-1275004": {
+    "name": "Kolkata",
+    "region": "West Bengal",
+    "country": "in",
+    "point": [
+      22.56263,
+      88.36304
+    ]
+  },
+  "in-1273294": {
+    "name": "Delhi",
+    "region": "National Capital Territory of Delhi",
+    "country": "in",
+    "point": [
+      28.65195,
+      77.23149
+    ]
+  },
+  "in-1271476": {
+    "name": "Guwahati",
+    "region": "Assam",
+    "country": "in",
+    "point": [
+      26.1844,
+      91.7458
+    ]
+  },
+  "in-1277029": {
+    "name": "Barddhaman",
+    "region": "West Bengal",
+    "country": "in",
+    "point": [
+      23.25572,
+      87.85691
+    ]
+  },
+  "in-1265873": {
+    "name": "Kozhikode",
+    "region": "Kerala",
+    "country": "in",
+    "point": [
+      11.24802,
+      75.7804
+    ]
+  },
+  "in-1264733": {
+    "name": "Lucknow",
+    "region": "Uttar Pradesh",
+    "country": "in",
+    "point": [
+      26.83928,
+      80.92313
+    ]
+  },
+  "in-1273313": {
+    "name": "Dehradun",
+    "region": "Uttarakhand",
+    "country": "in",
+    "point": [
+      30.32443,
+      78.03392
+    ]
+  },
+  "in-1254163": {
+    "name": "Thiruvananthapuram",
+    "region": "Kerala",
+    "country": "in",
+    "point": [
+      8.4855,
+      76.94924
+    ]
+  },
+  "in-1265555": {
+    "name": "Kuppam",
+    "region": "Andhra Pradesh",
+    "country": "in",
+    "point": [
+      12.74931,
+      78.34189
+    ]
+  },
+  "in-1260086": {
+    "name": "Patna",
+    "region": "Bihar",
+    "country": "in",
+    "point": [
+      25.59408,
+      85.13563
+    ]
+  },
+  "in-1262180": {
+    "name": "Nagpur",
+    "region": "Maharashtra",
+    "country": "in",
+    "point": [
+      21.14631,
+      79.08491
+    ]
+  },
+  "in-8690167": {
+    "name": "Kalimpong, Kruketi",
+    "region": "West Bengal",
+    "country": "in",
+    "point": [
+      27.05623,
+      88.46207
+    ]
+  },
+  "in-1259693": {
+    "name": "Pilani",
+    "region": "Rajasthan",
+    "country": "in",
+    "point": [
+      28.36725,
+      75.60352
+    ]
+  },
+  "in-1254360": {
+    "name": "Tirupati",
+    "region": "Andhra Pradesh",
+    "country": "in",
+    "point": [
+      13.63551,
+      79.41989
+    ]
+  },
+  "in-1270752": {
+    "name": "Kalaburagi",
+    "region": "Karnataka",
+    "country": "in",
+    "point": [
+      17.33583,
+      76.83757
+    ]
+  },
+  "in-1275841": {
+    "name": "Bhopal",
+    "region": "Madhya Pradesh",
+    "country": "in",
+    "point": [
+      23.25469,
+      77.40289
+    ]
+  },
+  "in-1254361": {
+    "name": "Tirunelveli",
+    "region": "Tamil Nadu",
+    "country": "in",
+    "point": [
+      8.72742,
+      77.6838
+    ]
+  },
+  "in-1267911": {
+    "name": "Kapurthala Town",
+    "region": "Punjab",
+    "country": "in",
+    "point": [
+      31.38011,
+      75.38105
+    ]
+  },
+  "in-1256525": {
+    "name": "Siliguri",
+    "region": "West Bengal",
+    "country": "in",
+    "point": [
+      26.71004,
+      88.42851
+    ]
+  },
+  "in-1256523": {
+    "name": "Shillong",
+    "region": "Meghalaya",
+    "country": "in",
+    "point": [
+      25.56892,
+      91.88313
+    ]
+  },
+  "in-1272552": {
+    "name": "Dimapur",
+    "region": "Nagaland",
+    "country": "in",
+    "point": [
+      25.91174,
+      93.7217
+    ]
+  },
+  "in-1275817": {
+    "name": "Bhubaneswar",
+    "region": "Odisha",
+    "country": "in",
+    "point": [
+      20.27241,
+      85.83385
+    ]
+  },
+  "in-1271631": {
+    "name": "Gangtok",
+    "region": "Sikkim",
+    "country": "in",
+    "point": [
+      27.32574,
+      88.61216
+    ]
+  },
+  "in-1279290": {
+    "name": "Agartala",
+    "region": "Tripura",
+    "country": "in",
+    "point": [
+      23.83605,
+      91.27939
+    ]
+  },
+  "in-1279186": {
+    "name": "Aizawl",
+    "region": "Mizoram",
+    "country": "in",
+    "point": [
+      23.72894,
+      92.71791
+    ]
+  },
+  "in-1272881": {
+    "name": "Dharampur",
+    "region": "Gujarat",
+    "country": "in",
+    "point": [
+      20.53693,
+      73.17368
+    ]
+  },
+  "in-1269655": {
+    "name": "Itanagar",
+    "region": "Arunachal Pradesh",
+    "country": "in",
+    "point": [
+      27.08694,
+      93.60987
+    ]
+  },
+  "in-1272625": {
+    "name": "Digha",
+    "region": "West Bengal",
+    "country": "in",
+    "point": [
+      21.62776,
+      87.51965
+    ]
+  },
+  "in-1269771": {
+    "name": "Imphal",
+    "region": "Manipur",
+    "country": "in",
+    "point": [
+      24.80805,
+      93.9442
+    ]
+  },
+  "in-1260607": {
+    "name": "Panjim",
+    "region": "Goa",
+    "country": "in",
+    "point": [
+      15.49574,
+      73.82624
+    ]
+  },
+  "in-1259163": {
+    "name": "Puruliya",
+    "region": "West Bengal",
+    "country": "in",
+    "point": [
+      23.33062,
+      86.36303
+    ]
+  },
+  "in-1273865": {
+    "name": "Coimbatore",
+    "region": "Tamil Nadu",
+    "country": "in",
+    "point": [
+      11.00555,
+      76.96612
+    ]
+  },
+  "in-1254388": {
+    "name": "Tiruchirappalli",
+    "region": "Tamil Nadu",
+    "country": "in",
+    "point": [
+      10.8155,
+      78.69651
+    ]
+  },
+  "in-1256436": {
+    "name": "Sholapur",
+    "region": "Maharashtra",
+    "country": "in",
+    "point": [
+      17.67152,
+      75.91044
+    ]
+  },
+  "in-1260784": {
+    "name": "Palampur",
+    "region": "Himachal Pradesh",
+    "country": "in",
+    "point": [
+      32.11453,
+      76.55681
+    ]
+  },
+  "in-1259425": {
+    "name": "Puducherry",
+    "region": "Union Territory of Puducherry",
+    "country": "in",
+    "point": [
+      11.93381,
+      79.82979
+    ]
+  },
+  "in-1268820": {
+    "name": "Jorhat",
+    "region": "Assam",
+    "country": "in",
+    "point": [
+      26.75751,
+      94.20306
+    ]
+  },
+  "in-1271439": {
+    "name": "Gaya",
+    "region": "Bihar",
+    "country": "in",
+    "point": [
+      24.79686,
+      85.00385
+    ]
+  },
+  "in-1263780": {
+    "name": "Mangaluru",
+    "region": "Karnataka",
+    "country": "in",
+    "point": [
+      12.91723,
+      74.85603
+    ]
+  },
+  "in-1278974": {
+    "name": "Almora",
+    "region": "Uttarakhand",
+    "country": "in",
+    "point": [
+      29.59713,
+      79.65911
+    ]
+  },
+  "in-1259385": {
+    "name": "Port Blair",
+    "region": "Union Territory of Andaman and Nicobar Islands",
+    "country": "in",
+    "point": [
+      11.66613,
+      92.74635
+    ]
+  },
+  "in-1269515": {
+    "name": "Jaipur",
+    "region": "Rajasthan",
+    "country": "in",
+    "point": [
+      26.91962,
+      75.78781
+    ]
+  },
+  "in-1258526": {
+    "name": "Ranchi",
+    "region": "Jharkhand",
+    "country": "in",
+    "point": [
+      23.34316,
+      85.3094
+    ]
+  },
+  "in-1258932": {
+    "name": "Rajamahendravaram",
+    "region": "Andhra Pradesh",
+    "country": "in",
+    "point": [
+      17.00517,
+      81.77784
+    ]
+  },
+  "in-1252948": {
+    "name": "Warangal",
+    "region": "Telangana",
+    "country": "in",
+    "point": [
+      18.0,
+      79.58333
+    ]
+  },
+  "in-1272780": {
+    "name": "Dhenkanal",
+    "region": "Odisha",
+    "country": "in",
+    "point": [
+      20.65744,
+      85.59693
+    ]
+  },
+  "in-8986322": {
+    "name": "Kurukshetra",
+    "region": "Haryana",
+    "country": "in",
+    "point": [
+      29.9657,
+      76.837
+    ]
+  },
+  "lk-1248423": {
+    "name": "Dehiwala",
+    "region": "Western Province",
+    "country": "lk",
+    "point": [
+      6.85626,
+      79.86159
+    ]
+  },
+  "lk-1246007": {
+    "name": "Gampaha",
+    "region": "Western Province",
+    "country": "lk",
+    "point": [
+      7.0897,
+      79.9925
+    ]
+  },
+  "lk-1232783": {
+    "name": "Nuwara Eliya",
+    "region": "Central Province",
+    "country": "lk",
+    "point": [
+      6.97078,
+      80.78286
+    ]
+  },
+  "lk-1227037": {
+    "name": "Tangalle",
+    "region": "Southern Province",
+    "country": "lk",
+    "point": [
+      6.02338,
+      80.79738
+    ]
+  },
+  "lk-1231121": {
+    "name": "Pannipitiya",
+    "region": "Western Province",
+    "country": "lk",
+    "point": [
+      6.8462,
+      79.9448
+    ]
+  },
+  "lk-1229293": {
+    "name": "Puttalam",
+    "region": "North Western Province",
+    "country": "lk",
+    "point": [
+      8.0362,
+      79.8283
+    ]
+  },
+  "lk-1235846": {
+    "name": "Matara",
+    "region": "Southern Province",
+    "country": "lk",
+    "point": [
+      5.94851,
+      80.53528
+    ]
+  },
+  "lk-11610999": {
+    "name": "Kadawatha",
+    "region": "Western Province",
+    "country": "lk",
+    "point": [
+      7.0009,
+      79.95012
+    ]
+  },
+  "lk-1246294": {
+    "name": "Galle",
+    "region": "Southern Province",
+    "country": "lk",
+    "point": [
+      6.0461,
+      80.2103
+    ]
+  },
+  "lk-1229106": {
+    "name": "Rajagiriya",
+    "region": "Western Province",
+    "country": "lk",
+    "point": [
+      6.9174,
+      79.8896
+    ]
+  },
+  "lk-1228793": {
+    "name": "Ratmalana",
+    "region": "Western Province",
+    "country": "lk",
+    "point": [
+      6.8175,
+      79.8672
+    ]
+  },
+  "lk-1232807": {
+    "name": "Nugegoda",
+    "region": "Western Province",
+    "country": "lk",
+    "point": [
+      6.8735,
+      79.8899
+    ]
+  },
+  "lk-1231410": {
+    "name": "Panadura",
+    "region": "Western Province",
+    "country": "lk",
+    "point": [
+      6.7132,
+      79.9026
+    ]
+  },
+  "lk-1250615": {
+    "name": "Badulla",
+    "region": "Province of Uva",
+    "country": "lk",
+    "point": [
+      6.9802,
+      81.0577
+    ]
+  },
+  "lk-1252160": {
+    "name": "Akkaraipattu",
+    "region": "Eastern Province",
+    "country": "lk",
+    "point": [
+      7.2165,
+      81.8538
+    ]
+  },
+  "lk-1251459": {
+    "name": "Ampara",
+    "region": "Eastern Province",
+    "country": "lk",
+    "point": [
+      7.29754,
+      81.68202
+    ]
+  },
+  "lk-1249605": {
+    "name": "Boralesgamuwa South",
+    "region": "Western Province",
+    "country": "lk",
+    "point": [
+      6.8382,
+      79.9104
+    ]
+  },
+  "lk-1230224": {
+    "name": "Piliyandala",
+    "region": "Western Province",
+    "country": "lk",
+    "point": [
+      6.7999,
+      79.9249
+    ]
+  },
+  "lk-1244596": {
+    "name": "Hatton",
+    "region": "Central Province",
+    "country": "lk",
+    "point": [
+      6.8916,
+      80.5955
+    ]
+  },
+  "lk-1244926": {
+    "name": "Hambantota",
+    "region": "Southern Province",
+    "country": "lk",
+    "point": [
+      6.1241,
+      81.1185
+    ]
+  },
+  "lk-1233369": {
+    "name": "Negombo",
+    "region": "Western Province",
+    "country": "lk",
+    "point": [
+      7.2083,
+      79.8358
+    ]
+  },
+  "lk-1242110": {
+    "name": "Kalmunai",
+    "region": "Eastern Province",
+    "country": "lk",
+    "point": [
+      7.40902,
+      81.83472
+    ]
+  },
+  "lk-1240622": {
+    "name": "Kelaniya",
+    "region": "Western Province",
+    "country": "lk",
+    "point": [
+      6.9553,
+      79.922
+    ]
+  },
+  "lk-1224688": {
+    "name": "Meda Wadduwa",
+    "region": "Western Province",
+    "country": "lk",
+    "point": [
+      6.6686,
+      79.9253
+    ]
+  },
+  "lk-1237980": {
+    "name": "Kurunegala",
+    "region": "North Western Province",
+    "country": "lk",
+    "point": [
+      7.4839,
+      80.3683
+    ]
+  },
+  "lk-1224085": {
+    "name": "Wattala",
+    "region": "Western Province",
+    "country": "lk",
+    "point": [
+      6.98918,
+      79.89167
+    ]
+  },
+  "lk-1230604": {
+    "name": "Pelmadulla",
+    "region": "Sabaragamuwa Province",
+    "country": "lk",
+    "point": [
+      6.6222,
+      80.541
+    ]
+  },
+  "lk-1234569": {
+    "name": "Dehiwala-Mount Lavinia",
+    "region": "Western Province",
+    "country": "lk",
+    "point": [
+      6.84019,
+      79.87116
+    ]
+  },
+  "lk-1228056": {
+    "name": "Seeduwa",
+    "region": "Western Province",
+    "country": "lk",
+    "point": [
+      7.1305,
+      79.8871
+    ]
+  },
+  "lk-1247018": {
+    "name": "Embilipitiya",
+    "region": "Sabaragamuwa Province",
+    "country": "lk",
+    "point": [
+      6.34389,
+      80.84889
+    ]
+  },
+  "lk-1244178": {
+    "name": "Hikkaduwa",
+    "region": "Southern Province",
+    "country": "lk",
+    "point": [
+      6.1407,
+      80.1012
+    ]
+  },
+  "lk-1234808": {
+    "name": "Monaragala",
+    "region": "Province of Uva",
+    "country": "lk",
+    "point": [
+      6.8714,
+      81.3487
+    ]
+  },
+  "lk-1251574": {
+    "name": "Ambalangoda",
+    "region": "Southern Province",
+    "country": "lk",
+    "point": [
+      6.2355,
+      80.0538
+    ]
+  },
+  "lk-1223738": {
+    "name": "Weligama",
+    "region": "Southern Province",
+    "country": "lk",
+    "point": [
+      5.97501,
+      80.42968
+    ]
+  },
+  "lk-1226371": {
+    "name": "Tissamaharama",
+    "region": "Southern Province",
+    "country": "lk",
+    "point": [
+      6.2765,
+      81.2865
+    ]
+  },
+  "lk-1226260": {
+    "name": "Trincomalee",
+    "region": "Eastern Province",
+    "country": "lk",
+    "point": [
+      8.5778,
+      81.2289
+    ]
+  },
+  "lk-1243867": {
+    "name": "Horana South",
+    "region": "Western Province",
+    "country": "lk",
+    "point": [
+      6.7159,
+      80.0626
+    ]
+  },
+  "lk-1235855": {
+    "name": "Matale",
+    "region": "Central Province",
+    "country": "lk",
+    "point": [
+      7.4698,
+      80.6217
+    ]
+  },
+  "lk-1225018": {
+    "name": "Vavuniya",
+    "region": "Northern Province",
+    "country": "lk",
+    "point": [
+      8.7514,
+      80.4971
+    ]
+  },
+  "lk-1248749": {
+    "name": "Dambulla",
+    "region": "Central Province",
+    "country": "lk",
+    "point": [
+      7.86,
+      80.65167
+    ]
+  },
+  "lk-1250161": {
+    "name": "Batticaloa",
+    "region": "Eastern Province",
+    "country": "lk",
+    "point": [
+      7.7102,
+      81.6924
+    ]
+  },
+  "lk-1236694": {
+    "name": "Maho",
+    "region": "North Western Province",
+    "country": "lk",
+    "point": [
+      7.825,
+      80.27496
+    ]
+  },
+  "lk-1248158": {
+    "name": "Devinuwara",
+    "region": "Southern Province",
+    "country": "lk",
+    "point": [
+      5.92825,
+      80.5888
+    ]
+  },
+  "lk-1251081": {
+    "name": "Anuradhapura",
+    "region": "North Central Province",
+    "country": "lk",
+    "point": [
+      8.31223,
+      80.41306
+    ]
+  },
+  "lk-1236150": {
+    "name": "Mannar",
+    "region": "Northern Province",
+    "country": "lk",
+    "point": [
+      8.98945,
+      79.87842
+    ]
+  },
+  "lk-1229126": {
+    "name": "Ragama",
+    "region": "Western Province",
+    "country": "lk",
+    "point": [
+      7.0292,
+      79.917
+    ]
+  },
+  "lk-8714455": {
+    "name": "Kiribathgoda",
+    "region": "Western Province",
+    "country": "lk",
+    "point": [
+      6.79981,
+      79.88428
+    ]
+  },
+  "lk-1235000": {
+    "name": "Minuwangoda",
+    "region": "Western Province",
+    "country": "lk",
+    "point": [
+      7.1663,
+      79.9533
+    ]
+  },
+  "lk-1234393": {
+    "name": "Mullaittivu",
+    "region": "Northern Province",
+    "country": "lk",
+    "point": [
+      9.268,
+      80.815
+    ]
+  },
+  "lk-1462565": {
+    "name": "Kattankudy",
+    "region": "Eastern Province",
+    "country": "lk",
+    "point": [
+      7.6824,
+      81.7334
+    ]
+  },
+  "lk-8225257": {
+    "name": "Kantale",
+    "region": "Eastern Province",
+    "country": "lk",
+    "point": [
+      8.35,
+      81.0003
+    ]
+  },
+  "lk-1250500": {
+    "name": "Balangoda",
+    "region": "Sabaragamuwa Province",
+    "country": "lk",
+    "point": [
+      6.6466,
+      80.7007
+    ]
+  },
+  "lk-1240669": {
+    "name": "Kekirawa",
+    "region": "North Central Province",
+    "country": "lk",
+    "point": [
+      8.0385,
+      80.5941
+    ]
+  },
+  "lk-1243936": {
+    "name": "Homagama",
+    "region": "Western Province",
+    "country": "lk",
+    "point": [
+      6.844,
+      80.0024
+    ]
+  },
+  "lk-1240723": {
+    "name": "Kegalle",
+    "region": "Sabaragamuwa Province",
+    "country": "lk",
+    "point": [
+      7.2523,
+      80.3436
+    ]
+  },
+  "lk-1249145": {
+    "name": "Chilaw",
+    "region": "North Western Province",
+    "country": "lk",
+    "point": [
+      7.57583,
+      79.79528
+    ]
+  },
+  "lk-1240372": {
+    "name": "Kilinochchi",
+    "region": "Northern Province",
+    "country": "lk",
+    "point": [
+      9.3961,
+      80.3982
+    ]
+  },
+  "lk-1229901": {
+    "name": "Polonnaruwa",
+    "region": "North Central Province",
+    "country": "lk",
+    "point": [
+      7.93965,
+      81.00274
+    ]
+  },
+  "lk-1230486": {
+    "name": "Kinniya",
+    "region": "Eastern Province",
+    "country": "lk",
+    "point": [
+      8.49852,
+      81.18317
+    ]
+  },
+  "lk-1250308": {
+    "name": "Bandarawela",
+    "region": "Province of Uva",
+    "country": "lk",
+    "point": [
+      6.8334,
+      80.9853
+    ]
+  },
+  "lk-1240465": {
+    "name": "Kesbewa",
+    "region": "Western Province",
+    "country": "lk",
+    "point": [
+      6.7914,
+      79.9378
+    ]
+  },
+  "lk-1228730": {
+    "name": "Ratnapura",
+    "region": "Sabaragamuwa Province",
+    "country": "lk",
+    "point": [
+      6.6858,
+      80.4036
+    ]
+  },
+  "lk-1232950": {
+    "name": "Nittambuwa",
+    "region": "Western Province",
+    "country": "lk",
+    "point": [
+      7.1426,
+      80.0938
+    ]
+  },
+  "in-1261481": {
+    "name": "New Delhi",
+    "region": "National Capital Territory of Delhi",
+    "country": "in",
+    "point": [
+      28.62137,
+      77.2148
+    ]
+  },
+  "in-1270498": {
+    "name": "Haldwani",
+    "region": "Uttarakhand",
+    "country": "in",
+    "point": [
+      29.22254,
+      79.5286
+    ]
+  },
+  "in-1254661": {
+    "name": "Thane",
+    "region": "Maharashtra",
+    "country": "in",
+    "point": [
+      19.19704,
+      72.96355
+    ]
+  },
+  "in-1266960": {
+    "name": "Kharar",
+    "region": "Punjab",
+    "country": "in",
+    "point": [
+      30.74632,
+      76.64689
+    ]
+  },
+  "in-1260728": {
+    "name": "Palakkad",
+    "region": "Kerala",
+    "country": "in",
+    "point": [
+      10.77319,
+      76.65366
+    ]
+  },
+  "in-1267934": {
+    "name": "Kapasan",
+    "region": "Rajasthan",
+    "country": "in",
+    "point": [
+      24.8894,
+      74.31667
+    ]
+  },
+  "in-1271308": {
+    "name": "Ghaziabad",
+    "region": "Uttar Pradesh",
+    "country": "in",
+    "point": [
+      28.66535,
+      77.43915
+    ]
+  },
+  "in-7279746": {
+    "name": "Noida",
+    "region": "Uttar Pradesh",
+    "country": "in",
+    "point": [
+      28.58,
+      77.33
+    ]
+  },
+  "in-1278718": {
+    "name": "Amravati",
+    "region": "Maharashtra",
+    "country": "in",
+    "point": [
+      20.93333,
+      77.75
+    ]
+  },
+  "in-1254331": {
+    "name": "Tiruvallur",
+    "region": "Tamil Nadu",
+    "country": "in",
+    "point": [
+      13.14376,
+      79.90889
+    ]
+  },
+  "in-1261731": {
+    "name": "Nashik",
+    "region": "Maharashtra",
+    "country": "in",
+    "point": [
+      19.99727,
+      73.79096
+    ]
+  },
+  "in-1270642": {
+    "name": "Gurugram",
+    "region": "Haryana",
+    "country": "in",
+    "point": [
+      28.4601,
+      77.02635
+    ]
+  },
+  "in-1276917": {
+    "name": "Barkot",
+    "region": "Uttarakhand",
+    "country": "in",
+    "point": [
+      30.80861,
+      78.20596
+    ]
+  },
+  "in-1274746": {
+    "name": "Chandigarh",
+    "region": "Union Territory of Chandigarh",
+    "country": "in",
+    "point": [
+      30.73629,
+      76.7884
+    ]
+  },
+  "in-1263214": {
+    "name": "Meerut",
+    "region": "Uttar Pradesh",
+    "country": "in",
+    "point": [
+      28.98002,
+      77.70636
+    ]
+  },
+  "in-1262412": {
+    "name": "Murshidabad",
+    "region": "West Bengal",
+    "country": "in",
+    "point": [
+      24.1839,
+      88.27171
+    ]
+  },
+  "in-1270164": {
+    "name": "Hazaribagh",
+    "region": "Jharkhand",
+    "country": "in",
+    "point": [
+      23.99241,
+      85.36162
+    ]
+  },
+  "in-1264520": {
+    "name": "Madurantakam",
+    "region": "Tamil Nadu",
+    "country": "in",
+    "point": [
+      12.51167,
+      79.88485
+    ]
+  },
+  "in-1277013": {
+    "name": "Bareilly",
+    "region": "Uttar Pradesh",
+    "country": "in",
+    "point": [
+      28.36678,
+      79.43167
+    ]
+  },
+  "in-1253184": {
+    "name": "Vijayawada",
+    "region": "Andhra Pradesh",
+    "country": "in",
+    "point": [
+      16.50745,
+      80.6466
+    ]
+  },
+  "in-1253166": {
+    "name": "Villupuram",
+    "region": "Tamil Nadu",
+    "country": "in",
+    "point": [
+      11.93975,
+      79.49244
+    ]
+  },
+  "in-1267978": {
+    "name": "Kantabanji",
+    "region": "Odisha",
+    "country": "in",
+    "point": [
+      20.46709,
+      82.92042
+    ]
+  },
+  "in-1266486": {
+    "name": "Kishangarh",
+    "region": "Rajasthan",
+    "country": "in",
+    "point": [
+      26.59006,
+      74.85397
+    ]
+  },
+  "in-6954929": {
+    "name": "Greater Noida",
+    "region": "Uttar Pradesh",
+    "country": "in",
+    "point": [
+      28.49615,
+      77.53601
+    ]
+  },
+  "in-1279259": {
+    "name": "Agra",
+    "region": "Uttar Pradesh",
+    "country": "in",
+    "point": [
+      27.18333,
+      78.01667
+    ]
+  },
+  "in-1273909": {
+    "name": "Churachandpur",
+    "region": "Manipur",
+    "country": "in",
+    "point": [
+      24.33353,
+      93.66999
+    ]
+  },
+  "in-1271951": {
+    "name": "Faridabad",
+    "region": "Haryana",
+    "country": "in",
+    "point": [
+      28.41124,
+      77.31316
+    ]
+  },
+  "in-1266436": {
+    "name": "Koch Bihar",
+    "region": "West Bengal",
+    "country": "in",
+    "point": [
+      26.32539,
+      89.44508
+    ]
+  },
+  "in-1278994": {
+    "name": "Prayagraj",
+    "region": "Uttar Pradesh",
+    "country": "in",
+    "point": [
+      25.44478,
+      81.84322
+    ]
+  },
+  "in-1265491": {
+    "name": "Kurnool",
+    "region": "Andhra Pradesh",
+    "country": "in",
+    "point": [
+      15.82887,
+      78.03602
+    ]
+  },
+  "in-1267115": {
+    "name": "Khalilabad",
+    "region": "Uttar Pradesh",
+    "country": "in",
+    "point": [
+      26.77268,
+      83.07179
+    ]
+  },
+  "in-1278335": {
+    "name": "Arvi",
+    "region": "Maharashtra",
+    "country": "in",
+    "point": [
+      20.99585,
+      78.22914
+    ]
+  },
+  "in-1260730": {
+    "name": "Palghar",
+    "region": "Maharashtra",
+    "country": "in",
+    "point": [
+      19.69693,
+      72.76543
+    ]
+  },
+  "in-1278946": {
+    "name": "Alwar",
+    "region": "Rajasthan",
+    "country": "in",
+    "point": [
+      27.56246,
+      76.625
+    ]
+  },
+  "in-1253986": {
+    "name": "Udaipur",
+    "region": "Rajasthan",
+    "country": "in",
+    "point": [
+      24.58584,
+      73.71346
+    ]
+  },
+  "in-1260022": {
+    "name": "Pawni",
+    "region": "Maharashtra",
+    "country": "in",
+    "point": [
+      20.79229,
+      79.63644
+    ]
+  },
+  "in-1253977": {
+    "name": "Udalguri",
+    "region": "Assam",
+    "country": "in",
+    "point": [
+      26.75367,
+      92.10215
+    ]
+  },
+  "in-1274430": {
+    "name": "Chengalpattu",
+    "region": "Tamil Nadu",
+    "country": "in",
+    "point": [
+      12.69184,
+      79.97661
+    ]
+  },
+  "in-1253405": {
+    "name": "Varanasi",
+    "region": "Uttar Pradesh",
+    "country": "in",
+    "point": [
+      25.31668,
+      83.01041
+    ]
+  },
+  "in-6992326": {
+    "name": "Mohali",
+    "region": "Punjab",
+    "country": "in",
+    "point": [
+      30.67995,
+      76.72211
+    ]
+  },
+  "in-1253914": {
+    "name": "Ujjain",
+    "region": "Madhya Pradesh",
+    "country": "in",
+    "point": [
+      23.18239,
+      75.77643
+    ]
+  },
+  "in-1274984": {
+    "name": "Canning",
+    "region": "West Bengal",
+    "country": "in",
+    "point": [
+      22.31399,
+      88.66508
+    ]
+  },
+  "in-1256922": {
+    "name": "Secunderabad",
+    "region": "Telangana",
+    "country": "in",
+    "point": [
+      17.50427,
+      78.54263
+    ]
+  },
+  "in-1263862": {
+    "name": "Mandi",
+    "region": "Himachal Pradesh",
+    "country": "in",
+    "point": [
+      31.71194,
+      76.93273
+    ]
+  },
+  "in-1276100": {
+    "name": "Bharuch",
+    "region": "Gujarat",
+    "country": "in",
+    "point": [
+      21.69482,
+      72.9805
+    ]
+  },
+  "in-1256949": {
+    "name": "Sawai Madhopur",
+    "region": "Rajasthan",
+    "country": "in",
+    "point": [
+      26.02301,
+      76.34408
+    ]
+  },
+  "in-1278862": {
+    "name": "Ambajogai",
+    "region": "Maharashtra",
+    "country": "in",
+    "point": [
+      18.73312,
+      76.38616
+    ]
+  },
+  "in-1253952": {
+    "name": "Udupi",
+    "region": "Karnataka",
+    "country": "in",
+    "point": [
+      13.33467,
+      74.74617
+    ]
+  },
+  "in-1260577": {
+    "name": "Panchgani",
+    "region": "Maharashtra",
+    "country": "in",
+    "point": [
+      17.92449,
+      73.8008
+    ]
+  },
+  "in-1270583": {
+    "name": "Gwalior",
+    "region": "Madhya Pradesh",
+    "country": "in",
+    "point": [
+      26.22983,
+      78.17337
+    ]
+  },
+  "in-1253367": {
+    "name": "Vasco da Gama",
+    "region": "Goa",
+    "country": "in",
+    "point": [
+      15.39585,
+      73.81568
+    ]
+  },
+  "in-1270454": {
+    "name": "Hamirpur",
+    "region": "Himachal Pradesh",
+    "country": "in",
+    "point": [
+      31.68411,
+      76.52506
+    ]
+  },
+  "in-1261977": {
+    "name": "Nanded",
+    "region": "Maharashtra",
+    "country": "in",
+    "point": [
+      19.16023,
+      77.31497
+    ]
+  },
+  "in-1271715": {
+    "name": "Gandhinagar",
+    "region": "Gujarat",
+    "country": "in",
+    "point": [
+      23.21667,
+      72.68333
+    ]
+  },
+  "in-1265014": {
+    "name": "Latur",
+    "region": "Maharashtra",
+    "country": "in",
+    "point": [
+      18.39721,
+      76.56784
+    ]
+  },
+  "in-1262321": {
+    "name": "Mysuru",
+    "region": "Karnataka",
+    "country": "in",
+    "point": [
+      12.29791,
+      76.63925
+    ]
+  },
+  "in-1272818": {
+    "name": "Dharwad",
+    "region": "Karnataka",
+    "country": "in",
+    "point": [
+      15.46005,
+      75.00778
+    ]
+  },
+  "in-10453216": {
+    "name": "Jagadhari",
+    "region": "Maharashtra",
+    "country": "in",
+    "point": [
+      20.79729,
+      78.42308
+    ]
+  },
+  "in-1275539": {
+    "name": "Beed",
+    "region": "Maharashtra",
+    "country": "in",
+    "point": [
+      18.98921,
+      75.75634
+    ]
+  },
+  "in-1252942": {
+    "name": "Wardha",
+    "region": "Maharashtra",
+    "country": "in",
+    "point": [
+      20.73933,
+      78.59784
+    ]
+  },
+  "in-1259064": {
+    "name": "Raebareli",
+    "region": "Uttar Pradesh",
+    "country": "in",
+    "point": [
+      26.2309,
+      81.23315
+    ]
+  },
+  "in-1278685": {
+    "name": "Anand",
+    "region": "Gujarat",
+    "country": "in",
+    "point": [
+      22.55251,
+      72.9552
+    ]
+  },
+  "in-1264521": {
+    "name": "Madurai",
+    "region": "Tamil Nadu",
+    "country": "in",
+    "point": [
+      9.919,
+      78.11953
+    ]
+  },
+  "in-8133395": {
+    "name": "Kharghar",
+    "region": "Maharashtra",
+    "country": "in",
+    "point": [
+      19.04979,
+      73.07024
+    ]
+  },
+  "in-1278710": {
+    "name": "Amritsar",
+    "region": "Punjab",
+    "country": "in",
+    "point": [
+      31.62234,
+      74.87534
+    ]
+  },
+  "in-1276856": {
+    "name": "Barshi",
+    "region": "Maharashtra",
+    "country": "in",
+    "point": [
+      18.23454,
+      75.69275
+    ]
+  },
+  "in-1263814": {
+    "name": "Mandya",
+    "region": "Karnataka",
+    "country": "in",
+    "point": [
+      12.5223,
+      76.89746
+    ]
+  },
+  "in-1269300": {
+    "name": "Jamshedpur",
+    "region": "Jharkhand",
+    "country": "in",
+    "point": [
+      22.80278,
+      86.18545
+    ]
+  },
+  "in-6690108": {
+    "name": "Panchkula",
+    "region": "Haryana",
+    "country": "in",
+    "point": [
+      30.69461,
+      76.8504
+    ]
+  },
+  "in-1268561": {
+    "name": "Kakinada",
+    "region": "Andhra Pradesh",
+    "country": "in",
+    "point": [
+      16.96036,
+      82.23809
+    ]
+  },
+  "in-1260454": {
+    "name": "Panna",
+    "region": "Madhya Pradesh",
+    "country": "in",
+    "point": [
+      24.72094,
+      80.18772
+    ]
+  },
+  "in-13157091": {
+    "name": "Mithapur",
+    "region": "Gujarat",
+    "country": "in",
+    "point": [
+      22.41414,
+      69.00885
+    ]
+  },
+  "in-1253967": {
+    "name": "Udayagiri",
+    "region": "Andhra Pradesh",
+    "country": "in",
+    "point": [
+      14.87538,
+      79.30861
+    ]
+  },
+  "in-1271976": {
+    "name": "Fyzabad",
+    "region": "Uttar Pradesh",
+    "country": "in",
+    "point": [
+      26.77549,
+      82.15018
+    ]
+  },
+  "in-1253468": {
+    "name": "Valsad",
+    "region": "Gujarat",
+    "country": "in",
+    "point": [
+      20.61013,
+      72.93428
+    ]
+  },
+  "in-1273708": {
+    "name": "Dahanu",
+    "region": "Maharashtra",
+    "country": "in",
+    "point": [
+      19.96778,
+      72.71263
+    ]
+  },
+  "in-1275701": {
+    "name": "Vijayapura",
+    "region": "Karnataka",
+    "country": "in",
+    "point": [
+      16.82442,
+      75.71537
+    ]
+  },
+  "in-1273241": {
+    "name": "Deoghar",
+    "region": "Jharkhand",
+    "country": "in",
+    "point": [
+      24.48983,
+      86.69902
+    ]
+  },
+  "in-1269668": {
+    "name": "Islampur",
+    "region": "Maharashtra",
+    "country": "in",
+    "point": [
+      17.04789,
+      74.27021
+    ]
+  },
+  "in-1279159": {
+    "name": "Ajmer",
+    "region": "Rajasthan",
+    "country": "in",
+    "point": [
+      26.4521,
+      74.63867
+    ]
+  },
+  "in-1272013": {
+    "name": "Erode",
+    "region": "Tamil Nadu",
+    "country": "in",
+    "point": [
+      11.3428,
+      77.72741
+    ]
+  },
+  "in-1270927": {
+    "name": "Gorakhpur",
+    "region": "Uttar Pradesh",
+    "country": "in",
+    "point": [
+      26.76628,
+      83.36889
+    ]
+  },
+  "in-1276832": {
+    "name": "Baruipur",
+    "region": "West Bengal",
+    "country": "in",
+    "point": [
+      22.36544,
+      88.4325
+    ]
+  },
+  "in-1253573": {
+    "name": "Vadodara",
+    "region": "Gujarat",
+    "country": "in",
+    "point": [
+      22.29941,
+      73.20812
+    ]
+  },
+  "in-1259652": {
+    "name": "Pimpri",
+    "region": "Maharashtra",
+    "country": "in",
+    "point": [
+      18.62292,
+      73.80696
+    ]
+  },
+  "in-1273368": {
+    "name": "Davangere",
+    "region": "Karnataka",
+    "country": "in",
+    "point": [
+      14.46693,
+      75.92694
+    ]
+  },
+  "in-1276574": {
+    "name": "Bela",
+    "region": "Uttar Pradesh",
+    "country": "in",
+    "point": [
+      25.92058,
+      81.99629
+    ]
+  },
+  "in-1273802": {
+    "name": "Cuddalore",
+    "region": "Tamil Nadu",
+    "country": "in",
+    "point": [
+      11.75617,
+      79.76693
+    ]
+  },
+  "in-1262562": {
+    "name": "Mulbagal",
+    "region": "Karnataka",
+    "country": "in",
+    "point": [
+      13.16352,
+      78.39346
+    ]
+  },
+  "in-1266049": {
+    "name": "Kota",
+    "region": "Rajasthan",
+    "country": "in",
+    "point": [
+      25.18254,
+      75.83907
+    ]
+  },
+  "in-1270668": {
+    "name": "Guntur",
+    "region": "Andhra Pradesh",
+    "country": "in",
+    "point": [
+      16.29974,
+      80.45729
+    ]
+  },
+  "in-1267461": {
+    "name": "Katol",
+    "region": "Maharashtra",
+    "country": "in",
+    "point": [
+      21.27388,
+      78.5858
+    ]
+  },
+  "in-1278715": {
+    "name": "Amreli",
+    "region": "Gujarat",
+    "country": "in",
+    "point": [
+      21.59983,
+      71.21169
+    ]
+  },
+  "in-1267995": {
+    "name": "Kanpur",
+    "region": "Uttar Pradesh",
+    "country": "in",
+    "point": [
+      26.46523,
+      80.34975
+    ]
+  },
+  "in-1261705": {
+    "name": "Natham",
+    "region": "Tamil Nadu",
+    "country": "in",
+    "point": [
+      10.22776,
+      78.22969
+    ]
+  },
+  "in-10568390": {
+    "name": "Munshiganj",
+    "region": "Uttar Pradesh",
+    "country": "in",
+    "point": [
+      26.74949,
+      81.1549
+    ]
+  },
+  "in-1253079": {
+    "name": "Vrindavan",
+    "region": "Uttar Pradesh",
+    "country": "in",
+    "point": [
+      27.58105,
+      77.69662
+    ]
+  },
+  "in-1258797": {
+    "name": "Rajsamand",
+    "region": "Rajasthan",
+    "country": "in",
+    "point": [
+      25.07145,
+      73.8798
+    ]
+  },
+  "in-1258178": {
+    "name": "Rewari",
+    "region": "Haryana",
+    "country": "in",
+    "point": [
+      28.199,
+      76.6183
+    ]
+  },
+  "in-1270577": {
+    "name": "Gyalshing",
+    "region": "Sikkim",
+    "country": "in",
+    "point": [
+      27.28952,
+      88.25764
+    ]
+  },
+  "in-6692784": {
+    "name": "Sanjay Nagar",
+    "region": "Karnataka",
+    "country": "in",
+    "point": [
+      13.03525,
+      77.57721
+    ]
+  },
+  "in-1277157": {
+    "name": "Bara Banki",
+    "region": "Uttar Pradesh",
+    "country": "in",
+    "point": [
+      26.92384,
+      81.17927
+    ]
+  },
+  "in-1253102": {
+    "name": "Visakhapatnam",
+    "region": "Andhra Pradesh",
+    "country": "in",
+    "point": [
+      17.68009,
+      83.20161
+    ]
+  },
+  "in-1262995": {
+    "name": "Mirzapur",
+    "region": "Uttar Pradesh",
+    "country": "in",
+    "point": [
+      25.1449,
+      82.56534
+    ]
+  },
+  "in-1273810": {
+    "name": "Covelong",
+    "region": "Tamil Nadu",
+    "country": "in",
+    "point": [
+      12.78653,
+      80.25065
+    ]
+  },
+  "in-1279017": {
+    "name": "Aligarh",
+    "region": "Uttar Pradesh",
+    "country": "in",
+    "point": [
+      27.88145,
+      78.07464
+    ]
+  },
+  "in-1269407": {
+    "name": "Jalgaon",
+    "region": "Maharashtra",
+    "country": "in",
+    "point": [
+      21.00292,
+      75.56602
+    ]
+  },
+  "in-1272832": {
+    "name": "Dharamsala",
+    "region": "Himachal Pradesh",
+    "country": "in",
+    "point": [
+      32.22006,
+      76.32013
+    ]
+  },
+  "in-1273780": {
+    "name": "Cuttack",
+    "region": "Odisha",
+    "country": "in",
+    "point": [
+      20.46497,
+      85.87927
+    ]
+  }
+}
