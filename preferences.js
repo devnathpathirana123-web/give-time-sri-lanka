@@ -6,6 +6,9 @@ const count = document.querySelector('#interest-count');
 const error = document.querySelector('#interest-error');
 const params = new URLSearchParams(location.search);
 const selected = params.getAll('interest');
+for (const radio of form.elements.country) {
+  if (radio.value === params.get('country')) radio.checked = true;
+}
 
 function updateCount() {
   const total = form.querySelectorAll('input[name="interest"]:checked').length;
@@ -33,9 +36,6 @@ try {
     content.append(title, hint);
     label.append(checkbox, content);
     grid.append(label);
-  }
-  for (const radio of form.elements.country) {
-    if (radio.value === params.get('country')) radio.checked = true;
   }
   updateCount();
   form.addEventListener('change', updateCount);
