@@ -3,10 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore 60 Sri Lankan volunteer opportunities, from local community projects to wildlife conservation.">
+  <meta name="description" content="Find extracurricular programmes in Sri Lanka and India, and explore the Sri Lanka volunteer map and directory.">
   <meta name="theme-color" content="#2A363B">
-  <title>Give Time · Sri Lanka Volunteer Directory</title>
+  <title>Give Time · Find extracurricular activities</title>
   <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./activities.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" integrity="sha384-pmjIAcz2bAn0xukfxADbZIb3t8oRT9Sv0rvO+BR5Csr6Dhqq+nZs59P0pPKQJkEV" crossorigin="anonymous">
   <link rel="stylesheet" href="./map.css">
@@ -16,25 +17,29 @@
   <script type="module" src="./landing.js"></script>
 </head>
 <body>
-  <a class="skip" href="#directory">Skip to directory</a>
+  <a class="skip" href="#find">Skip to activity finder</a>
   <header class="site-header">
     <div class="shell bar">
-      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">✿</span> Give Time <span class="brand-region">/ Sri Lanka</span></a>
-      <nav aria-label="Main"><a href="#map">Map</a><a href="#directory">Directory</a><a href="#about">About</a></nav>
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">✿</span> Give Time <span class="brand-region">/ Sri Lanka &amp; India</span></a>
+      <nav aria-label="Main"><a href="#find" aria-current="page">Activities</a><a href="#map">Map</a><a href="#directory">Directory</a></nav>
     </div>
   </header>
   <main>
-    <section class="hero shell">
-      <div class="hero-copy">
-        <div class="eyebrow"><span></span> SRI LANKA VOLUNTEER DIRECTORY</div>
-        <h1>Give your time.<br><em>Find your cause.</em></h1>
-        <p>Explore 60 organisations and community programmes across Sri Lanka. Find a cause you care about and see how to get involved.</p>
-        <div class="hero-actions"><a class="hero-link" href="#map">Explore the map</a><a class="hero-directory" href="#directory">Browse opportunities</a></div>
+    <section class="country-hero shell" id="find" aria-labelledby="country-title">
+      <div class="country-intro">
+        <p class="finder-step">Step 1 of 2</p>
+        <h1 id="country-title">Find an activity<br><em>that fits.</em></h1>
+        <p>Explore competitions, clubs, learning programmes and volunteering in Sri Lanka and India.</p>
+        <div class="country-links"><a href="#map">Sri Lanka volunteer map</a><a href="#directory">Volunteer directory</a></div>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <span class="art-petal petal-one"></span><span class="art-petal petal-two"></span>
-        <span class="art-petal petal-three"></span><span class="art-petal petal-four"></span>
-        <span class="art-center"></span>
+      <div class="country-options">
+        <h2>Where can you take part?</h2>
+        <p>Choose where you can participate, then pick your interests.</p>
+        <div class="country-list">
+          <a class="country-choice" href="./activities.html?country=lk"><strong>Sri Lanka</strong><span>717 listings</span></a>
+          <a class="country-choice" href="./activities.html?country=in"><strong>India</strong><span>1,096 listings</span></a>
+          <a class="country-choice" href="./activities.html?country=both"><strong>Both countries</strong><span>1,811 listings</span></a>
+        </div>
       </div>
     </section>
     <section class="shell map-section" id="map" aria-labelledby="map-heading">
@@ -1346,7 +1351,7 @@
   </main>
   <footer id="about">
     <div class="shell footer-inner">
-      <h2>About this directory</h2>
+      <h2>About the volunteer directory</h2>
       <p>Mission and vision summaries describe each organisation’s work and purpose in plain language. Volunteer openings, eligibility and programme fees can change. Confirm the details with the organisation before making plans.</p>
     </div>
   </footer>
