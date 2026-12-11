@@ -8,6 +8,11 @@
   <title>Activities · Give Time</title>
   <link rel="stylesheet" href="./style.css">
   <link rel="stylesheet" href="./activities.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" integrity="sha384-pmjIAcz2bAn0xukfxADbZIb3t8oRT9Sv0rvO+BR5Csr6Dhqq+nZs59P0pPKQJkEV" crossorigin="anonymous">
+  <link rel="stylesheet" href="./map.css">
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin="anonymous" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" integrity="sha384-eXVCORTRlv4FUUgS/xmOyr66XBVraen8ATNLMESp92FKXLAMiKkerixTiBvXriZr" crossorigin="anonymous" defer></script>
   <script type="module" src="./activities.js"></script>
 </head>
 <body>
@@ -19,32 +24,7 @@
     </div>
   </header>
   <main id="finder" class="shell finder">
-    <a class="finder-back" href="./#find">Change country</a>
-    <p id="finder-status" class="finder-status" role="status">Loading activities…</p>
-    <section id="interests" hidden>
-      <div class="finder-heading">
-        <div>
-          <p class="finder-step">Step 2 of 2</p>
-          <h1>What interests you?</h1>
-          <p>Select as many fields as you like. We’ll show listings that match any of them.</p>
-        </div>
-        <p class="finder-country" data-country></p>
-      </div>
-      <form id="interest-form" action="./activities.html" method="get">
-        <input type="hidden" name="country">
-        <input type="hidden" name="view" value="results">
-        <fieldset class="interest-fields" aria-describedby="interest-error">
-          <legend class="finder-visually-hidden">Fields of interest</legend>
-          <div class="interest-grid" id="interest-grid"></div>
-        </fieldset>
-        <p id="interest-error" class="finder-error" role="alert" hidden>Choose at least one interest, or browse all listings.</p>
-        <div class="finder-form-actions">
-          <p id="interest-count" role="status">0 selected</p>
-          <button class="cta" type="submit">Show matching activities</button>
-          <a id="browse-all" href="./#find">Browse all for this selection</a>
-        </div>
-      </form>
-    </section>
+    <p id="finder-status" class="finder-status" role="status">Loading activities and map…</p>
     <section id="matches" hidden>
       <div class="finder-heading">
         <div>
@@ -64,19 +44,47 @@
           </select>
         </label>
         <div class="match-actions">
-          <a id="edit-interests" href="./#find">Edit interests</a>
-          <a id="matches-map" href="./maps.html">View matches on map</a>
+          <a id="edit-interests" href="./#find">Edit preferences</a>
+          <a id="matches-map" href="./maps.html">Open full map</a>
         </div>
       </div>
       <p id="match-place" class="finder-place" hidden></p>
       <p class="finder-caveat">Published pathways and enquiry leads come from the supplied directory. Check current intake, age and nationality rules with the provider before applying.</p>
-      <p id="match-count" class="finder-status" role="status"></p>
-      <div id="match-grid" class="grid activity-grid"></div>
-      <nav class="finder-pages" id="match-pages" aria-label="Results pages" hidden>
-        <button type="button" id="prev-page">Previous</button>
-        <p id="page-label"></p>
-        <button type="button" id="next-page">Next</button>
-      </nav>
+      <div class="match-content">
+        <section class="match-map" aria-labelledby="match-map-heading">
+          <h2 id="match-map-heading">Map of matches</h2>
+          <p id="match-map-coverage" class="map-coverage" aria-live="polite"></p>
+          <div class="explorer" id="match-explorer">
+            <p class="map-status" role="status" data-status></p>
+            <div class="map-layout">
+              <div class="map-station">
+                <a class="skip" href="#matched-listings">Skip map to matching activities</a>
+                <div class="live-map" aria-label="Map of matching activities" data-map></div>
+                <div class="layer-switch" role="group" aria-label="Map view" data-layers hidden>
+                  <button type="button" data-layer="terrain" aria-pressed="true">Terrain</button>
+                  <button type="button" data-layer="satellite" aria-pressed="false">Satellite</button>
+                </div>
+                <p class="tile-status" data-tile-status hidden></p>
+              </div>
+              <div class="venue-panel">
+                <h3>Towns and cities</h3>
+                <ul class="venue-list" data-venues></ul>
+              </div>
+            </div>
+            <p class="map-key"><span><i class="pin-key area-key"></i> Approximate town or city</span><span>Locality data from <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a>.</span></p>
+          </div>
+        </section>
+        <section id="matched-listings" aria-labelledby="match-list-heading">
+          <h2 id="match-list-heading">Matching activities</h2>
+          <p id="match-count" class="finder-status" role="status"></p>
+          <div id="match-grid" class="grid activity-grid"></div>
+          <nav class="finder-pages" id="match-pages" aria-label="Results pages" hidden>
+            <button type="button" id="prev-page">Previous</button>
+            <p id="page-label"></p>
+            <button type="button" id="next-page">Next</button>
+          </nav>
+        </section>
+      </div>
     </section>
     <noscript><p>Enable JavaScript to use the activity finder. <a href="./volunteer.html#directory">Browse the Sri Lanka volunteer directory</a>.</p></noscript>
   </main>

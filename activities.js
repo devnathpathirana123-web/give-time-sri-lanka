@@ -1,4 +1,6 @@
 import { countries, activityData, activityListings, matchingActivities } from './activity-data.js';
+import { locationExplorer } from './map.js';
+import { activityMapLocations, activityRegions } from './activity-map-view.js';
 
 const country = new URLSearchParams(location.search).get('country');
 const status = document.querySelector('#finder-status');
@@ -19,54 +21,11 @@ function externalLink(label, href, className) {
   return link;
 }
 
-function finderURL(interests, all = false) {
-  const params = new URLSearchParams({ country });
-  if (all) {
-    params.set('view', 'results');
-    params.set('all', '1');
-  } else {
-    for (const interest of interests) params.append('interest', interest);
-  }
-  return './activities.html?' + params;
-}
-
-function renderInterests(fields, selected) {
-  const form = document.querySelector('#interest-form');
-  form.elements.country.value = country;
-  const grid = document.querySelector('#interest-grid');
-  for (const field of fields) {
-    const label = element('label', '', 'interest-choice');
-    const checkbox = element('input');
-    checkbox.type = 'checkbox';
-    checkbox.name = 'interest';
-    checkbox.value = field.id;
-    checkbox.checked = selected.includes(field.id);
-    const text = element('span');
-    text.append(element('strong', field.name), element('small', field.description));
-    label.append(checkbox, text);
-    grid.append(label);
-  }
-  document.querySelector('#browse-all').href = finderURL([], true);
-  const count = document.querySelector('#interest-count');
-  const error = document.querySelector('#interest-error');
-  const checkboxes = [...grid.querySelectorAll('input')];
-
-  function updateCount() {
-    const total = checkboxes.filter(checkbox => checkbox.checked).length;
-    count.textContent = total + ' selected';
-    if (total) error.hidden = true;
-    return total;
-  }
-
-  updateCount();
-  form.addEventListener('change', updateCount);
-  form.addEventListener('submit', event => {
-    if (updateCount()) return;
-    event.preventDefault();
-    error.hidden = false;
-    checkboxes[0].focus();
-  });
-  document.querySelector('#interests').hidden = false;
+function preferencesURL(interests) {
+  const params = new URLSearchParams();
+  if (Object.hasOwn(countries, country)) params.set('country', country);
+  for (const interest of interests) params.append('interest', interest);
+  return './' + (params.size ? '?' + params : '') + '#find';
 }
 
 function activityCard(entry, fieldNames, selected) {
@@ -101,7 +60,7 @@ function activityCard(entry, fieldNames, selected) {
   return card;
 }
 
-function renderMatches(entries, fields, selected, place) {
+function renderMatches(entries, fields, selected, placeIndex, place) {
   const search = document.querySelector('#match-search');
   const type = document.querySelector('#match-type');
   const count = document.querySelector('#match-count');
@@ -120,9 +79,18 @@ function renderMatches(entries, fields, selected, place) {
   document.querySelector('#match-interests').textContent = selected.length
     ? selected.map(id => fieldNames.get(id)).join(' · ')
     : 'All fields of interest';
-  document.querySelector('#edit-interests').href = finderURL(selected);
+  document.querySelector('#edit-interests').href = preferencesURL(selected);
   count.tabIndex = -1;
   const mapLink = document.querySelector('#matches-map');
+  const mapRoot = document.querySelector('#match-explorer');
+  const coverage = document.querySelector('#match-map-coverage');
+  let updateMapLocations;
+  function cityLink(_code, id) {
+    const next = new URLSearchParams(params);
+    next.set('place', id);
+    next.delete('page');
+    return '?' + next;
+  }
   if (place) {
     const filter = document.querySelector('#match-place');
     const clear = element('a', 'Clear location');
@@ -134,7 +102,7 @@ function renderMatches(entries, fields, selected, place) {
     filter.hidden = false;
   }
 
-  function updateResults() {
+  function updateResults({ refreshMap = true } = {}) {
     const results = matchingActivities(entries, country, selected, fieldNames, {
       query: search.value, kind: type.value, place: place?.id
     });
@@ -162,6 +130,22 @@ function renderMatches(entries, fields, selected, place) {
     const mapParams = new URLSearchParams(params);
     mapParams.delete('page');
     mapLink.href = './maps.html?' + mapParams;
+
+    if (refreshMap && placeIndex) {
+      const { locations, mappedCount } = activityMapLocations(results, placeIndex, country, cityLink);
+      coverage.textContent = mappedCount
+        ? `${mappedCount.toLocaleString('en')} of ${results.length.toLocaleString('en')} matches have a mapped town or city.`
+        : 'No matches have a mapped town or city for these filters.';
+      if (updateMapLocations) {
+        updateMapLocations(locations);
+      } else {
+        updateMapLocations = locationExplorer(mapRoot, locations, {
+          region: activityRegions[country],
+          initialPlace: place?.id,
+          showEmptyMap: true
+        });
+      }
+    }
   }
 
   search.addEventListener('input', () => { page = 1; updateResults(); });
@@ -169,37 +153,41 @@ function renderMatches(entries, fields, selected, place) {
   for (const [button, delta] of [[previous, -1], [next, 1]]) {
     button.addEventListener('click', () => {
       page += delta;
-      updateResults();
+      updateResults({ refreshMap: false });
       count.focus();
     });
   }
-  updateResults();
   document.querySelector('#matches').hidden = false;
+  if (!placeIndex) {
+    mapRoot.hidden = true;
+    coverage.textContent = 'Map data could not load. The matching activities are still available.';
+  }
+  updateResults();
 }
 
 try {
-  if (!Object.hasOwn(countries, country)) {
-    status.textContent = 'Choose Sri Lanka, India or both countries to start.';
+  const params = new URLSearchParams(location.search);
+  const wantsResults = params.get('view') === 'results';
+  if (!Object.hasOwn(countries, country) || !wantsResults) {
+    location.replace(preferencesURL(params.getAll('interest')));
   } else {
-    const params = new URLSearchParams(location.search);
     const { fields, entries } = await activityData('activities-catalogue');
     const selected = fields.filter(field => params.getAll('interest').includes(field.id)).map(field => field.id);
-    for (const badge of document.querySelectorAll('[data-country]')) badge.textContent = countries[country];
-
-    if (params.get('view') === 'results' && (selected.length || params.get('all') === '1')) {
-      document.title = 'Activity matches · Give Time';
-      const placeId = params.get('place');
-      const [listings, places] = await Promise.all([
-        activityListings(entries, country),
-        placeId ? activityData('activity-map-places') : {}
-      ]);
-      const place = Object.hasOwn(places, placeId) ? { ...places[placeId], id: placeId } : null;
-      renderMatches(listings, fields, params.get('all') === '1' ? [] : selected, place);
+    const all = params.get('all') === '1';
+    if (!selected.length && !all) {
+      location.replace(preferencesURL([]));
     } else {
-      document.title = 'Choose interests · Give Time';
-      renderInterests(fields, selected);
+      document.title = 'Activity matches · Give Time';
+      document.querySelector('[data-country]').textContent = countries[country];
+      const placeId = params.get('place');
+      const [listings, placeIndex] = await Promise.all([
+        activityListings(entries, country),
+        activityData('activity-map-places').catch(() => null)
+      ]);
+      const place = placeIndex && Object.hasOwn(placeIndex, placeId) ? { ...placeIndex[placeId], id: placeId } : null;
+      renderMatches(listings, fields, all ? [] : selected, placeIndex, place);
+      status.hidden = true;
     }
-    status.hidden = true;
   }
 } catch (error) {
   console.error(error);

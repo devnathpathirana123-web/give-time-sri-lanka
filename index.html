@@ -9,6 +9,7 @@
   <link rel="stylesheet" href="./style.css">
   <link rel="stylesheet" href="./activities.css">
   <script src="./home.js" defer></script>
+  <script type="module" src="./preferences.js"></script>
 </head>
 <body>
   <a class="skip" href="#find">Skip to activity finder</a>
@@ -19,21 +20,37 @@
     </div>
   </header>
   <main>
-    <section class="country-hero shell" id="find" aria-labelledby="country-title">
-      <div class="country-intro">
-        <p class="finder-step">Step 1 of 2</p>
-        <h1 id="country-title">Find an activity<br><em>that fits.</em></h1>
-        <p>Explore competitions, clubs, learning programmes and volunteering in Sri Lanka and India.</p>
-      </div>
-      <div class="country-options">
-        <h2>Where can you take part?</h2>
-        <p>Choose where you can participate, then pick your interests.</p>
-        <div class="country-list">
-          <a class="country-choice" href="./activities.html?country=lk"><strong>Sri Lanka</strong><span>717 listings</span></a>
-          <a class="country-choice" href="./activities.html?country=in"><strong>India</strong><span>1,096 listings</span></a>
-          <a class="country-choice" href="./activities.html?country=both"><strong>Both countries</strong><span>1,811 listings</span></a>
+    <section class="shell finder preference-page" id="find" aria-labelledby="country-title">
+      <header class="finder-heading">
+        <div>
+          <h1 id="country-title">Find an activity that fits</h1>
+          <p>Choose where you can take part and what interests you to see matching activities and their map.</p>
         </div>
-      </div>
+      </header>
+      <form id="interest-form" action="./activities.html" method="get">
+        <input type="hidden" name="view" value="results">
+        <fieldset class="interest-fields preference-countries">
+          <legend>Where can you take part?</legend>
+          <div class="interest-grid">
+            <label class="interest-choice"><input type="radio" name="country" value="lk" required><span><strong>Sri Lanka</strong><small>717 listings</small></span></label>
+            <label class="interest-choice"><input type="radio" name="country" value="in"><span><strong>India</strong><small>1,096 listings</small></span></label>
+            <label class="interest-choice"><input type="radio" name="country" value="both"><span><strong>Both countries</strong><small>1,811 listings</small></span></label>
+          </div>
+        </fieldset>
+        <fieldset class="interest-fields" aria-describedby="interest-hint interest-error">
+          <legend>What interests you?</legend>
+          <p id="interest-hint">Choose as many fields as you like.</p>
+          <p id="interest-status" class="finder-status" role="status">Loading interests…</p>
+          <div class="interest-grid" id="interest-grid"></div>
+        </fieldset>
+        <p id="interest-error" class="finder-error" role="alert" hidden>Choose at least one interest, or browse all activities in your selected country.</p>
+        <div class="finder-form-actions" id="preference-actions" hidden>
+          <button class="cta" type="submit">Show activities and map</button>
+          <button class="all-activities" type="submit" name="all" value="1">Browse all activities</button>
+          <p id="interest-count" role="status">0 interests selected</p>
+        </div>
+      </form>
+      <noscript><p>Enable JavaScript to use the activity finder. <a href="./volunteer.html">Browse the Sri Lanka volunteer directory</a>.</p></noscript>
     </section>
   </main>
 </body>

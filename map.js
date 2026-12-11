@@ -73,7 +73,7 @@ function pinIcon(leaflet, precision, selected = false) {
   });
 }
 
-export function locationExplorer(root, locations, { profile = false, initialPlace, region = sriLanka } = {}) {
+export function locationExplorer(root, locations, { profile = false, initialPlace, region = sriLanka, showEmptyMap = false } = {}) {
   const panel = root.querySelector('[data-venues]');
   const status = root.querySelector('[data-status]');
   const mapBox = root.querySelector('[data-map]');
@@ -81,17 +81,21 @@ export function locationExplorer(root, locations, { profile = false, initialPlac
   const layerSwitch = root.querySelector('[data-layers]');
   const tileStatus = root.querySelector('[data-tile-status]');
   const leaflet = window.L;
-  const mapped = locations.filter(place => place.point);
-  const canMap = Boolean(leaflet && mapped.length);
+  let mapped = locations.filter(place => place.point);
+  const canMap = Boolean(leaflet && (mapped.length || showEmptyMap));
   const search = root.querySelector('input[type="search"]');
   const areaButton = root.querySelector('[data-area]');
   const locate = root.querySelector('[data-locate]');
-  const places = locations.map(place => ({
-    ...place,
-    searchable: normalize([
-      place.name, place.address, place.locality, place.organisationName
-    ].filter(Boolean).join(' '))
-  }));
+  let places = searchablePlaces(locations);
+
+  function searchablePlaces(items) {
+    return items.map(place => ({
+      ...place,
+      searchable: normalize([
+        place.name, place.address, place.locality, place.organisationName
+      ].filter(Boolean).join(' '))
+    }));
+  }
   const markers = new Map();
   const rows = new Map();
   let map;
@@ -286,9 +290,8 @@ export function locationExplorer(root, locations, { profile = false, initialPlac
       results = results.map(place => [distance(place), place]).sort((a, b) => a[0] - b[0]).map(([, place]) => place);
     }
     rows.clear();
-    panel.replaceChildren(...(results.length ? results.map(renderRow) : [
-      node('li', profile ? 'No public location is listed.' : 'No locations match. Try a nearby town or show all.', 'venue-empty')
-    ]));
+    const empty = profile ? 'No public location is listed.' : 'No matching locations are mapped.';
+    panel.replaceChildren(...(results.length ? results.map(renderRow) : [node('li', empty, 'venue-empty')]));
     if (map) {
       markers.clear();
       markersLayer.clearLayers();
@@ -377,7 +380,7 @@ export function locationExplorer(root, locations, { profile = false, initialPlac
     }, { timeout: 9000, maximumAge: 120000 });
   });
 
-  render({ fit: profile });
+  render({ fit: profile || Boolean(initialPlace) });
   if (initialPlace) {
     const place = places.find(location => location.id === initialPlace);
     if (place) {
@@ -385,4 +388,10 @@ export function locationExplorer(root, locations, { profile = false, initialPlac
       else markSelected(place, true);
     }
   }
+
+  return function updateLocations(items) {
+    places = searchablePlaces(items);
+    mapped = items.filter(place => place.point);
+    render();
+  };
 }
